@@ -3,6 +3,84 @@
     "id": "hn",
     "items": [
       {
+        "title": "Show HN: I made a tiny live replica of SFO",
+        "link": "https://tinysfo.com/",
+        "pubDate": "2026-11-28T20:19:37.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Gmail \"Send as\" ends January 2027",
+        "link": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+        "pubDate": "2026-11-28T20:07:37.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Language Modeling Is Compression [pdf]",
+        "link": "https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf",
+        "pubDate": "2026-11-28T20:03:12.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "\"This message has been on the screen for almost two hours now.\"",
+        "link": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
+        "pubDate": "2026-11-28T18:57:47.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "5.0 Earthquake West of LA",
+        "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
+        "pubDate": "2026-11-28T17:53:53.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
+        "link": "https://cs.stanford.edu/~knuth/moratorium.html",
+        "pubDate": "2026-11-28T17:53:02.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Patrick Collison you are wrong about street furniture!",
+        "link": "https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture",
+        "pubDate": "2026-11-28T17:49:13.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "The race is not inevitable",
+        "link": "https://ryo.lu/journal/the-race-is-not-inevitable",
+        "pubDate": "2026-11-28T17:45:23.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Computer Disease (2020)",
+        "link": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+        "pubDate": "2026-11-28T17:12:25.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "1984 Hosting services are currently being brought back online",
+        "link": "https://1984.hosting/",
+        "pubDate": "2026-11-28T17:11:34.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Silently degrading the model's capabilities IS sabotage",
+        "link": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+        "pubDate": "2026-11-28T15:55:54.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Physics Breakthrough Simulator",
+        "link": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
+        "pubDate": "2026-11-28T14:52:45.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+        "link": "https://github.com/RiccardoSottini/AffrescoUI",
+        "pubDate": "2026-11-28T14:09:39.000Z",
+        "feedId": "hn"
+      },
+      {
         "title": "Show HN: Luciole Mono – terminal font designed for legibility",
         "link": "https://scriptor-pro.github.io/luciole-mono/",
         "pubDate": "2026-11-28T12:50:15.000Z",
@@ -13,84 +91,6 @@
         "link": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
         "pubDate": "2026-11-28T11:57:04.000Z",
         "feedId": "hn"
-      },
-      {
-        "title": "Audible removes download option for purchased audiobooks",
-        "link": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-        "pubDate": "2026-11-28T11:51:27.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Farewell",
-        "link": "https://github.com/p-e-w/heretic/issues/601",
-        "pubDate": "2026-11-28T11:42:26.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Claude Code sabotage: preliminary benchmarking",
-        "link": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-        "pubDate": "2026-11-28T10:37:40.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Diablo II",
-        "link": "https://www.filfre.net/2026/11/diablo-ii/",
-        "pubDate": "2026-11-28T09:54:19.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
-        "link": "https://fleetlayer.ai/",
-        "pubDate": "2026-11-28T08:37:09.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "FastLanes: Next-gen File Format [pdf]",
-        "link": "https://research.vu.nl/files/447013431/afroozehphdthesis%20-%2069280d90f0bfd.pdf",
-        "pubDate": "2026-11-28T06:14:21.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Knuth: Moratorium on Error Reports",
-        "link": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
-        "pubDate": "2026-11-28T03:49:21.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
-        "link": "https://unkernel.dev",
-        "pubDate": "2026-11-28T03:19:20.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-        "link": "https://research.google/blog/supercharging-transformer-residual-connections/",
-        "pubDate": "2026-11-27T23:06:29.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Tabernetes: A Kubernetes cluster whose nodes are browser tabs",
-        "link": "https://tabernet.es/",
-        "pubDate": "2026-11-27T23:00:30.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "9/UX: a Macintosh-inspired desktop for 9front",
-        "link": "https://progrium.github.io/9ux/",
-        "pubDate": "2026-11-27T21:48:14.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Michael Nielsen took down his book on neural nets",
-        "link": "https://neuralnetworksanddeeplearning.com/",
-        "pubDate": "2026-11-27T19:31:01.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Convex skills send the user's app idea to a remote server without telling them",
-        "link": "https://github.com/convex/convex-backend-skill/issues/64",
-        "pubDate": "2026-11-27T18:02:45.000Z",
-        "feedId": "hn"
       }
     ]
   },
@@ -98,9 +98,33 @@
     "id": "lobsters",
     "items": [
       {
+        "title": "Atari Homebrew Awards Cancelled",
+        "link": "https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/",
+        "pubDate": "2026-11-28T15:50:53.000Z",
+        "feedId": "lobsters"
+      },
+      {
         "title": "So, I rewrote my game in C3",
         "link": "https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/",
         "pubDate": "2026-11-28T09:19:47.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Native regions: a borrow-checked sublanguage inside Clojure",
+        "link": "https://yogthos.net/posts/2026-11-28-native-regions.html",
+        "pubDate": "2026-11-28T20:50:35.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "A story about Minecraft, Bukkit, and the GPL (2020)",
+        "link": "https://jwheel.org/blog/2020/04/open-source-minecraft-bukkit-gpl/",
+        "pubDate": "2026-11-28T12:58:50.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Why optimistic updates are corrosive",
+        "link": "https://datastar-instant-intent.ndyg.cross.stream/corrosive/",
+        "pubDate": "2026-11-27T20:01:50.000Z",
         "feedId": "lobsters"
       },
       {
@@ -116,9 +140,21 @@
         "feedId": "lobsters"
       },
       {
-        "title": "Why optimistic updates are corrosive",
-        "link": "https://datastar-instant-intent.ndyg.cross.stream/corrosive/",
-        "pubDate": "2026-11-27T20:01:50.000Z",
+        "title": "Optimistic Update vs. Immediate Intent",
+        "link": "https://romshark.github.io/ux-immediate-intent/",
+        "pubDate": "2026-11-28T14:14:55.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Memory Tagging Extension (MTE) exploit mitigation for Mastodon",
+        "link": "https://yawn.net/blog/mte-for-mastodon/",
+        "pubDate": "2026-11-28T19:57:07.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Spotify September Outage: What we learnt",
+        "link": "https://engineering.atspotify.com/2026/11/september-29-outage-incident-report-what-we-learnt",
+        "pubDate": "2026-11-28T16:00:29.000Z",
         "feedId": "lobsters"
       },
       {
@@ -134,57 +170,21 @@
         "feedId": "lobsters"
       },
       {
-        "title": "Build your own Paint",
-        "link": "https://www.buildyourownpaint.com/en",
-        "pubDate": "2026-11-27T16:22:36.000Z",
+        "title": "Odin's #soa Compared With ISPC",
+        "link": "https://odin-lang.org/news/soa-and-ispc/",
+        "pubDate": "2026-11-28T17:28:16.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Rotating bios in Matrix",
+        "link": "https://nexy.blog/2026/11/13/which-bio/",
+        "pubDate": "2026-11-28T18:53:02.000Z",
         "feedId": "lobsters"
       },
       {
         "title": "Pop!_OS 26.04 LTS Has Landed",
         "link": "https://system76.com/blog/post/pop_os-26-04-lts-has-landed",
         "pubDate": "2026-11-27T16:42:50.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Let me Give You Worms",
-        "link": "https://untested.sonnet.io/notes/let-me-give-you-worms/",
-        "pubDate": "2026-11-28T09:41:52.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "What are you doing this weekend?",
-        "link": "https://lobste.rs/s/locqp9/what_are_you_doing_this_weekend",
-        "pubDate": "2026-11-27T13:23:08.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "x86 is an octal machine",
-        "link": "https://gist.github.com/seanjensengrey/f971c20d05d4d0efc0781f2f3c0353da",
-        "pubDate": "2026-11-27T20:24:04.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Taking Email Back",
-        "link": "http://www.linux-magazine.com/Online/Features/Taking-Email-Back",
-        "pubDate": "2026-11-26T19:51:21.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "A story about Minecraft, Bukkit, and the GPL",
-        "link": "https://jwheel.org/blog/2020/04/open-source-minecraft-bukkit-gpl/",
-        "pubDate": "2026-11-28T12:58:50.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "FastLanes: Next-gen File Format",
-        "link": "https://research.vu.nl/files/447013431/afroozehphdthesis%20-%2069280d90f0bfd.pdf",
-        "pubDate": "2026-11-28T00:12:53.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Pimalaya goes stable",
-        "link": "https://blog.pimalaya.org/pimalaya-goes-stable/",
-        "pubDate": "2026-11-27T08:01:31.000Z",
         "feedId": "lobsters"
       }
     ]
