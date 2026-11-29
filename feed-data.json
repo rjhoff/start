@@ -3,9 +3,57 @@
     "id": "hn",
     "items": [
       {
-        "title": "Aschenbrenner's Situational Awareness Tells Investors It Lost 65% in 3rd Quarter",
-        "link": "https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797",
-        "pubDate": "2026-11-29T00:57:07.000Z",
+        "title": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
+        "link": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
+        "pubDate": "2026-11-29T08:41:43.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Get a Cable Modem Go to Jail (1999)",
+        "link": "http://telecom.csail.mit.edu/judy-sammel.html",
+        "pubDate": "2026-11-29T08:37:49.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+        "link": "https://arxiv.org/abs/2609.37693",
+        "pubDate": "2026-11-29T06:58:25.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
+        "link": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
+        "pubDate": "2026-11-29T05:43:28.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Show HN: RK3588 QEMU emulator running unmodified Armbian images",
+        "link": "https://github.com/petabyt/clanker-rkqemu",
+        "pubDate": "2026-11-29T04:52:21.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Hacker Laws",
+        "link": "https://github.com/dwmkerr/hacker-laws",
+        "pubDate": "2026-11-29T03:42:13.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Attention Kmart shoppers – music played over the store PA",
+        "link": "https://www.attentionshoppers.net/",
+        "pubDate": "2026-11-29T02:24:23.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+        "link": "https://adamgreenough.net/blog/wordpress-php-versions/",
+        "pubDate": "2026-11-29T01:14:32.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Cryptography Incident Review Group",
+        "link": "https://cirg.org/",
+        "pubDate": "2026-11-29T01:10:45.000Z",
         "feedId": "hn"
       },
       {
@@ -15,21 +63,9 @@
         "feedId": "hn"
       },
       {
-        "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
-        "link": "https://github.com/Zabaca/peat",
-        "pubDate": "2026-11-28T22:39:20.000Z",
-        "feedId": "hn"
-      },
-      {
         "title": "PocketBase has moved off GitHub",
         "link": "https://github.com/pocketbase/pocketbase/issues/7872",
         "pubDate": "2026-11-28T22:12:15.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
-        "link": "https://trost.co/venndetta/",
-        "pubDate": "2026-11-28T21:47:13.000Z",
         "feedId": "hn"
       },
       {
@@ -45,12 +81,6 @@
         "feedId": "hn"
       },
       {
-        "title": "Werner Vogels' Tech predictions for 2027 and beyond",
-        "link": "https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html",
-        "pubDate": "2026-11-28T20:47:38.000Z",
-        "feedId": "hn"
-      },
-      {
         "title": "Show HN: I made a tiny live replica of SFO",
         "link": "https://tinysfo.com/",
         "pubDate": "2026-11-28T20:19:37.000Z",
@@ -61,36 +91,6 @@
         "link": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
         "pubDate": "2026-11-28T20:07:37.000Z",
         "feedId": "hn"
-      },
-      {
-        "title": "Language Modeling Is Compression [pdf]",
-        "link": "https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf",
-        "pubDate": "2026-11-28T20:03:12.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Show HN: Pippin – Message your agents from any device",
-        "link": "https://pippin.chat",
-        "pubDate": "2026-11-28T18:17:58.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
-        "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
-        "pubDate": "2026-11-28T17:53:53.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Computer Disease (2020)",
-        "link": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
-        "pubDate": "2026-11-28T17:12:25.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Silently degrading the model's capabilities is sabotage",
-        "link": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
-        "pubDate": "2026-11-28T15:55:54.000Z",
-        "feedId": "hn"
       }
     ]
   },
@@ -98,15 +98,33 @@
     "id": "lobsters",
     "items": [
       {
+        "title": "Knuth: Moratorium on Bug Reports",
+        "link": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
+        "pubDate": "2026-11-28T21:55:08.000Z",
+        "feedId": "lobsters"
+      },
+      {
         "title": "Atari Homebrew Awards Cancelled",
         "link": "https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/",
         "pubDate": "2026-11-28T15:50:53.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "Knuth: Moratorium on Bug Reports",
-        "link": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
-        "pubDate": "2026-11-28T21:55:08.000Z",
+        "title": "BugStage - Git web server and discussions board for single-maintainers",
+        "link": "https://bugstage.dev",
+        "pubDate": "2026-11-29T03:00:00.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "How I came to write THAT paper with Leslie Lamport",
+        "link": "https://lawrencecpaulson.github.io/2026/08/21/Lamport.html",
+        "pubDate": "2026-11-29T04:29:21.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Verified Garbage: An experimental formally verified cryptography library",
+        "link": "https://verified-garbage.dev/posts/announcing-verified-garbage/",
+        "pubDate": "2026-11-29T00:41:34.000Z",
         "feedId": "lobsters"
       },
       {
@@ -128,9 +146,15 @@
         "feedId": "lobsters"
       },
       {
-        "title": "A story about Minecraft, Bukkit, and the GPL (2020)",
-        "link": "https://jwheel.org/blog/2020/04/open-source-minecraft-bukkit-gpl/",
-        "pubDate": "2026-11-28T12:58:50.000Z",
+        "title": "AT Protocol Spaces: A Field Guide",
+        "link": "https://atproto.how/atproto-spaces-field-guide",
+        "pubDate": "2026-11-29T07:49:03.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Minimum Square Partridge Packing with MiniZinc",
+        "link": "https://zayenz.se/blog/post/minimizing-partridge-packing/",
+        "pubDate": "2026-11-29T10:40:52.000Z",
         "feedId": "lobsters"
       },
       {
@@ -140,51 +164,27 @@
         "feedId": "lobsters"
       },
       {
-        "title": "Why optimistic updates are corrosive",
-        "link": "https://datastar-instant-intent.ndyg.cross.stream/corrosive/",
-        "pubDate": "2026-11-27T20:01:50.000Z",
+        "title": "So You Want to Build a Mainstream Formally Verifiable Language",
+        "link": "https://danilafe.com/blog/verifiable_language/",
+        "pubDate": "2026-11-29T06:21:04.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "Hard Drive pricing has gotten bad",
-        "link": "https://blog.ktz.me/black-friday-hard-drive-prices-are-messed-up/",
-        "pubDate": "2026-11-27T16:15:23.000Z",
+        "title": "Opus 5.5 and Fable 5.2 made my overoptimized Rust code even more overoptimized",
+        "link": "https://minimaxir.com/2026/11/opus-fable/",
+        "pubDate": "2026-11-29T10:26:16.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "Objections to .php application being published on ICANN site",
-        "link": "https://pub.roddie.digital/3n3aavxi6hc2g",
-        "pubDate": "2026-11-27T18:16:09.000Z",
+        "title": "A story about Minecraft, Bukkit, and the GPL (2020)",
+        "link": "https://jwheel.org/blog/2020/04/open-source-minecraft-bukkit-gpl/",
+        "pubDate": "2026-11-28T12:58:50.000Z",
         "feedId": "lobsters"
       },
       {
         "title": "Rotating bios in Matrix",
         "link": "https://nexy.blog/2026/11/13/which-bio/",
         "pubDate": "2026-11-28T18:53:02.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Spotify September Outage: What we learnt",
-        "link": "https://engineering.atspotify.com/2026/11/september-29-outage-incident-report-what-we-learnt",
-        "pubDate": "2026-11-28T16:00:29.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Subset Park: Shorthands",
-        "link": "https://blog.zdsmith.com/series/shorthands.html",
-        "pubDate": "2026-11-28T17:56:39.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Odin's #soa Compared With ISPC",
-        "link": "https://odin-lang.org/news/soa-and-ispc/",
-        "pubDate": "2026-11-28T17:28:16.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Tiny Hat: a new Linux distro dedicated to retro gamedev",
-        "link": "https://roboticoverlords.org/tinyhat",
-        "pubDate": "2026-11-27T09:11:13.000Z",
         "feedId": "lobsters"
       }
     ]
