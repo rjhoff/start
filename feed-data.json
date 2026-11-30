@@ -1,98 +1,8 @@
 {
   "hn": {
     "id": "hn",
-    "items": [
-      {
-        "title": "Eve's Revenge: What If AI Breaks RSA?",
-        "link": "https://niyikiza.com/posts/eves-revenge/",
-        "pubDate": "2026-11-30T00:23:09.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "The US Lock of the Web: Let's Talk about Let's Encrypt",
-        "link": "https://ache.one/notes/the-us-lock-of-the-web",
-        "pubDate": "2026-11-29T23:54:57.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Claude and I found a dwarf planet candidate",
-        "link": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-        "pubDate": "2026-11-29T23:39:37.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Porting Old Llamasoft Games to iOS",
-        "link": "https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/",
-        "pubDate": "2026-11-29T23:37:49.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Cyanobacterium can adapt to simulated Martian conditions",
-        "link": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
-        "pubDate": "2026-11-29T23:36:54.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Self-hosted software development factory",
-        "link": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
-        "pubDate": "2026-11-29T23:36:19.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Increased Capacity Amplifies Direction",
-        "link": "https://oak.ninja/blog/2026/11/29/increased-capacity-amplifies-direction.html",
-        "pubDate": "2026-11-29T23:32:07.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Post-Quantum Encryption Adoption",
-        "link": "https://radar.cloudflare.com/post-quantum",
-        "pubDate": "2026-11-29T23:31:48.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Show HN: A 300k-line Zig desktop environment with its own compositor,GUI toolkit",
-        "link": "https://github.com/oxydizer/rediwm",
-        "pubDate": "2026-11-29T23:12:16.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Are atmospheric CO2 levels lowering our intelligence and making us anxious?",
-        "link": "https://www.researchgate.net/publication/328781907_Are_increasing_atmospheric_carbon_dioxide_levels_lowering_our_intelligence_and_making_us_anxious",
-        "pubDate": "2026-11-29T23:03:10.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Banned from Google?",
-        "link": "https://bannedfromgoogle.com/",
-        "pubDate": "2026-11-29T23:02:27.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "The End of Robot Learning and the Last Research Agenda",
-        "link": "https://vedder.io/misc/end_of_robot_learning.html",
-        "pubDate": "2026-11-29T21:48:10.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
-        "link": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
-        "pubDate": "2026-11-29T19:54:02.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Why I can't sell you a €1 email inbox",
-        "link": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
-        "pubDate": "2026-11-29T18:35:02.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
-        "link": "https://ailately.com/articles/chip-smuggling-route-to-china",
-        "pubDate": "2026-11-29T18:28:11.000Z",
-        "feedId": "hn"
-      }
-    ]
+    "error": "The operation was aborted due to timeout",
+    "items": []
   },
   "lobsters": {
     "id": "lobsters",
@@ -116,45 +26,15 @@
         "feedId": "lobsters"
       },
       {
+        "title": "“This message has been on the screen for almost two hours now.”",
+        "link": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
+        "pubDate": "2026-11-30T03:38:45.000Z",
+        "feedId": "lobsters"
+      },
+      {
         "title": "A decades-old bug in Knuth's long division",
         "link": "https://kolja.rs/algorithm-d/",
         "pubDate": "2026-11-29T18:48:55.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "I wrote a (free) book on Quantum Computing for Software Engineers",
-        "link": "https://leanpub.com/quantum-computing-for-software-engineers",
-        "pubDate": "2026-11-29T13:00:30.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Knuth: Moratorium on Bug Reports",
-        "link": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
-        "pubDate": "2026-11-28T21:55:08.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Go proposal tracker",
-        "link": "https://antonz.org/go-proposals/",
-        "pubDate": "2026-11-29T13:12:06.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "A `fork(2)` in the road",
-        "link": "https://brandur.org/fragments/fork-in-the-road",
-        "pubDate": "2026-11-29T23:37:27.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "An exhaustive review of design tool hover areas",
-        "link": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas",
-        "pubDate": "2026-11-29T16:16:40.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "BugStage - Git web server and discussions board for single-maintainers",
-        "link": "https://bugstage.dev",
-        "pubDate": "2026-11-29T03:00:00.000Z",
         "feedId": "lobsters"
       },
       {
@@ -170,21 +50,51 @@
         "feedId": "lobsters"
       },
       {
-        "title": "Atari Homebrew Awards Cancelled",
-        "link": "https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/",
-        "pubDate": "2026-11-28T15:50:53.000Z",
+        "title": "You can use Touch ID for sudo",
+        "link": "https://modulovalue.com/blog/touch-id-for-sudo/",
+        "pubDate": "2026-11-30T09:30:27.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "Verified Garbage: An experimental formally verified cryptography library",
-        "link": "https://verified-garbage.dev/posts/announcing-verified-garbage/",
-        "pubDate": "2026-11-29T00:41:34.000Z",
+        "title": "Advent of Code 2026",
+        "link": "https://adventofcode.com/2026/",
+        "pubDate": "2026-11-30T10:16:45.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "How I came to write THAT paper with Leslie Lamport",
-        "link": "https://lawrencecpaulson.github.io/2026/08/21/Lamport.html",
-        "pubDate": "2026-11-29T04:29:21.000Z",
+        "title": "I wrote a (free) book on Quantum Computing for Software Engineers",
+        "link": "https://leanpub.com/quantum-computing-for-software-engineers",
+        "pubDate": "2026-11-29T13:00:30.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Go proposal tracker",
+        "link": "https://antonz.org/go-proposals/",
+        "pubDate": "2026-11-29T13:12:06.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Knuth: Moratorium on Bug Reports",
+        "link": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
+        "pubDate": "2026-11-28T21:55:08.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "A `fork(2)` in the road",
+        "link": "https://brandur.org/fragments/fork-in-the-road",
+        "pubDate": "2026-11-29T23:37:27.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "If you want failover to work, use it often",
+        "link": "https://bencane.com/posts/2026-11-25-failover-often/",
+        "pubDate": "2026-11-29T18:55:41.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "An exhaustive review of design tool hover areas",
+        "link": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas",
+        "pubDate": "2026-11-29T16:16:40.000Z",
         "feedId": "lobsters"
       }
     ]
@@ -288,6 +198,24 @@
     "id": "axios",
     "items": [
       {
+        "title": "Trump to Axios: Israel shouldn't attack Iran before new government is formed",
+        "link": "https://www.axios.com/2026/11/30/trump-netanyahu-iran-strikes-new-government",
+        "pubDate": "2026-11-30T10:41:05.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "Dems' coming border war",
+        "link": "https://www.axios.com/2026/11/30/democrats-border-immigration-asylum",
+        "pubDate": "2026-11-30T10:20:05.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "Jensen Huang got his CEO job back. Now he has to survive Capitol Hill.",
+        "link": "https://www.axios.com/2026/11/30/inside-this-weeks-jensen-palooza-on-the-hill",
+        "pubDate": "2026-11-30T10:15:04.000Z",
+        "feedId": "axios"
+      },
+      {
         "title": "Under pressure from U.S., Israel approves Gaza peace force deployment",
         "link": "https://www.axios.com/2026/11/29/israel-approves-deployment-gaza-international-force",
         "pubDate": "2026-11-29T22:32:09.000Z",
@@ -358,30 +286,18 @@
         "link": "https://www.axios.com/2026/11/26/medicare-for-all-pros-and-cons",
         "pubDate": "2026-11-26T12:00:05.000Z",
         "feedId": "axios"
-      },
-      {
-        "title": "Cookbook GPT: When AI becomes a Thanksgiving sous-chef",
-        "link": "https://www.axios.com/2026/11/26/ai-thanksgiving-meals-chefs",
-        "pubDate": "2026-11-26T11:00:04.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Macy's Thanksgiving parade postponed for the first time in the event's history",
-        "link": "https://www.axios.com/2026/11/25/macys-thanksgiving-parade-2026-balloons-weather",
-        "pubDate": "2026-11-25T21:28:25.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "\"The flashing red lights couldn't be brighter\": Democrats demand new restrictions on AI",
-        "link": "https://www.axios.com/2026/11/25/democrats-ai-safety-restrictions-openai-anthropic-axios",
-        "pubDate": "2026-11-25T20:19:21.000Z",
-        "feedId": "axios"
       }
     ]
   },
   "longreads": {
     "id": "longreads",
     "items": [
+      {
+        "title": "My Booker Year",
+        "link": "https://longreads.com/2026/11/30/patricia-lockwood-judge-booker-prizes-rat-tail/",
+        "pubDate": "2026-11-30T11:00:00.000Z",
+        "feedId": "longreads"
+      },
       {
         "title": "The Bombmaker Next Door",
         "link": "https://longreads.com/2026/11/26/the-bombmaker-next-door/",
@@ -464,12 +380,6 @@
         "title": "The Parents Who Never Stop Tracking Their Kids",
         "link": "https://longreads.com/2026/11/19/kids-surveillance-location-tracking/",
         "pubDate": "2026-11-19T12:00:00.000Z",
-        "feedId": "longreads"
-      },
-      {
-        "title": "Give a Fig: A Reading List on Sweet, Wild, Mad Fruits",
-        "link": "https://longreads.com/2026/11/19/fruits-reading-list-kanya-kanchana/",
-        "pubDate": "2026-11-19T11:00:00.000Z",
         "feedId": "longreads"
       }
     ]
