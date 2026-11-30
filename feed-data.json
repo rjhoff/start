@@ -3,15 +3,81 @@
     "id": "hn",
     "items": [
       {
-        "title": "A curated selection of Arc-inspired browsers",
-        "link": "https://arclikes.com",
-        "pubDate": "2026-11-29T18:35:45.000Z",
+        "title": "Eve's Revenge: What If AI Breaks RSA?",
+        "link": "https://niyikiza.com/posts/eves-revenge/",
+        "pubDate": "2026-11-30T00:23:09.000Z",
         "feedId": "hn"
       },
       {
-        "title": "Show HN: Flat fee inference limited by speed, not tokens",
-        "link": "https://wideband.dev/app?promo=HACKERNEWS",
-        "pubDate": "2026-11-29T18:35:17.000Z",
+        "title": "The US Lock of the Web: Let's Talk about Let's Encrypt",
+        "link": "https://ache.one/notes/the-us-lock-of-the-web",
+        "pubDate": "2026-11-29T23:54:57.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Claude and I found a dwarf planet candidate",
+        "link": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+        "pubDate": "2026-11-29T23:39:37.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Porting Old Llamasoft Games to iOS",
+        "link": "https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/",
+        "pubDate": "2026-11-29T23:37:49.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Cyanobacterium can adapt to simulated Martian conditions",
+        "link": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
+        "pubDate": "2026-11-29T23:36:54.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Self-hosted software development factory",
+        "link": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
+        "pubDate": "2026-11-29T23:36:19.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Increased Capacity Amplifies Direction",
+        "link": "https://oak.ninja/blog/2026/11/29/increased-capacity-amplifies-direction.html",
+        "pubDate": "2026-11-29T23:32:07.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Post-Quantum Encryption Adoption",
+        "link": "https://radar.cloudflare.com/post-quantum",
+        "pubDate": "2026-11-29T23:31:48.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Show HN: A 300k-line Zig desktop environment with its own compositor,GUI toolkit",
+        "link": "https://github.com/oxydizer/rediwm",
+        "pubDate": "2026-11-29T23:12:16.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Are atmospheric CO2 levels lowering our intelligence and making us anxious?",
+        "link": "https://www.researchgate.net/publication/328781907_Are_increasing_atmospheric_carbon_dioxide_levels_lowering_our_intelligence_and_making_us_anxious",
+        "pubDate": "2026-11-29T23:03:10.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Banned from Google?",
+        "link": "https://bannedfromgoogle.com/",
+        "pubDate": "2026-11-29T23:02:27.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "The End of Robot Learning and the Last Research Agenda",
+        "link": "https://vedder.io/misc/end_of_robot_learning.html",
+        "pubDate": "2026-11-29T21:48:10.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+        "link": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+        "pubDate": "2026-11-29T19:54:02.000Z",
         "feedId": "hn"
       },
       {
@@ -24,72 +90,6 @@
         "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
         "link": "https://ailately.com/articles/chip-smuggling-route-to-china",
         "pubDate": "2026-11-29T18:28:11.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Have You Tried Using Your Agent?",
-        "link": "https://blog.jim-nielsen.com/2026/have-you-tried-your-agent/",
-        "pubDate": "2026-11-29T18:04:50.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Underrated reasons to be thankful VI",
-        "link": "https://dynomight.net/thanks-6/",
-        "pubDate": "2026-11-29T18:03:47.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Nearly 2B credentials exposed in a publicly accessible database",
-        "link": "https://www.expressvpn.com/research/2billion-credentials-exposed",
-        "pubDate": "2026-11-29T17:26:09.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
-        "link": "https://arxiv.org/abs/2611.27425",
-        "pubDate": "2026-11-29T17:12:02.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "If you want failover to work well, use it often",
-        "link": "https://bencane.com/posts/2026-11-25-failover-often/",
-        "pubDate": "2026-11-29T17:02:54.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Spectral imaging through time – Elad Orbach",
-        "link": "https://eladorbach.com/writing/rolling-shutter-multispectral/",
-        "pubDate": "2026-11-29T16:37:15.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Salesforce: Turning a Freescale Dev Board into a Macintosh",
-        "link": "https://bbenchoff.com/pages/Salesforce.html",
-        "pubDate": "2026-11-29T16:32:52.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
-        "link": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
-        "pubDate": "2026-11-29T16:24:27.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "A portable SCTP userland stack",
-        "link": "https://github.com/sctplab/usrsctp",
-        "pubDate": "2026-11-29T15:51:41.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "I Like Working on Hard Problems",
-        "link": "https://riccardobusetti.me/posts/why-i-like-working-on-hard-problems",
-        "pubDate": "2026-11-29T14:43:03.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Your family should have a shared two-factor authentication code",
-        "link": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
-        "pubDate": "2026-11-29T13:02:00.000Z",
         "feedId": "hn"
       }
     ]
@@ -104,9 +104,21 @@
         "feedId": "lobsters"
       },
       {
+        "title": "Why I can't sell you a €1 email inbox",
+        "link": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+        "pubDate": "2026-11-29T20:18:12.000Z",
+        "feedId": "lobsters"
+      },
+      {
         "title": "Would you reconsider your Tufte CSS sidenotes?",
         "link": "https://kyo.iroiro.party/en/posts/why-not-tufte-css/",
         "pubDate": "2026-11-29T16:39:03.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "A decades-old bug in Knuth's long division",
+        "link": "https://kolja.rs/algorithm-d/",
+        "pubDate": "2026-11-29T18:48:55.000Z",
         "feedId": "lobsters"
       },
       {
@@ -128,39 +140,9 @@
         "feedId": "lobsters"
       },
       {
-        "title": "A decades-old bug in Knuth's long division",
-        "link": "https://kolja.rs/algorithm-d/",
-        "pubDate": "2026-11-29T18:48:55.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "BugStage - Git web server and discussions board for single-maintainers",
-        "link": "https://bugstage.dev",
-        "pubDate": "2026-11-29T03:00:00.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Atari Homebrew Awards Cancelled",
-        "link": "https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/",
-        "pubDate": "2026-11-28T15:50:53.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "How I came to write THAT paper with Leslie Lamport",
-        "link": "https://lawrencecpaulson.github.io/2026/08/21/Lamport.html",
-        "pubDate": "2026-11-29T04:29:21.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Verified Garbage: An experimental formally verified cryptography library",
-        "link": "https://verified-garbage.dev/posts/announcing-verified-garbage/",
-        "pubDate": "2026-11-29T00:41:34.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Everyone Here Is a Person",
-        "link": "https://fireborn.mataroa.blog/blog/everyone-here-is-a-person/",
-        "pubDate": "2026-11-29T15:22:30.000Z",
+        "title": "A `fork(2)` in the road",
+        "link": "https://brandur.org/fragments/fork-in-the-road",
+        "pubDate": "2026-11-29T23:37:27.000Z",
         "feedId": "lobsters"
       },
       {
@@ -170,21 +152,39 @@
         "feedId": "lobsters"
       },
       {
-        "title": "Minimum Square Partridge Packing with MiniZinc",
-        "link": "https://zayenz.se/blog/post/minimizing-partridge-packing/",
-        "pubDate": "2026-11-29T10:40:52.000Z",
+        "title": "BugStage - Git web server and discussions board for single-maintainers",
+        "link": "https://bugstage.dev",
+        "pubDate": "2026-11-29T03:00:00.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "If you want failover to work, use it often",
-        "link": "https://bencane.com/posts/2026-11-25-failover-often/",
-        "pubDate": "2026-11-29T18:55:41.000Z",
+        "title": "Gram 3.6.1 released",
+        "link": "https://gram-editor.com/posts/release-3.6.1/",
+        "pubDate": "2026-11-29T23:39:30.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "Native regions: a borrow-checked sublanguage inside Clojure",
-        "link": "https://yogthos.net/posts/2026-11-28-native-regions.html",
-        "pubDate": "2026-11-28T20:50:35.000Z",
+        "title": "I ported my Vulkan game engine to macOS in one day",
+        "link": "https://gamesbymason.com/blog/2026/porting-nyc-to-macos/",
+        "pubDate": "2026-11-29T22:36:51.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Atari Homebrew Awards Cancelled",
+        "link": "https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/",
+        "pubDate": "2026-11-28T15:50:53.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Verified Garbage: An experimental formally verified cryptography library",
+        "link": "https://verified-garbage.dev/posts/announcing-verified-garbage/",
+        "pubDate": "2026-11-29T00:41:34.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "How I came to write THAT paper with Leslie Lamport",
+        "link": "https://lawrencecpaulson.github.io/2026/08/21/Lamport.html",
+        "pubDate": "2026-11-29T04:29:21.000Z",
         "feedId": "lobsters"
       }
     ]
@@ -288,6 +288,18 @@
     "id": "axios",
     "items": [
       {
+        "title": "Under pressure from U.S., Israel approves Gaza peace force deployment",
+        "link": "https://www.axios.com/2026/11/29/israel-approves-deployment-gaza-international-force",
+        "pubDate": "2026-11-29T22:32:09.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "Spain ousts Europe's leading left-wing voice",
+        "link": "https://www.axios.com/2026/11/29/spain-election-sanchez-far-right-europe-firewall",
+        "pubDate": "2026-11-29T22:24:13.000Z",
+        "feedId": "axios"
+      },
+      {
         "title": "Jensen Huang and the \"cult of the founder\"",
         "link": "https://www.axios.com/2026/11/29/jensen-huang-and-the-cult-of-the-founder",
         "pubDate": "2026-11-29T13:46:55.000Z",
@@ -363,18 +375,6 @@
         "title": "\"The flashing red lights couldn't be brighter\": Democrats demand new restrictions on AI",
         "link": "https://www.axios.com/2026/11/25/democrats-ai-safety-restrictions-openai-anthropic-axios",
         "pubDate": "2026-11-25T20:19:21.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Anthropic CEO pushes back on Axios reporting on AI and free will",
-        "link": "https://www.axios.com/2026/11/25/anthropic-dario-amodei-ai-free-will-contro-axios",
-        "pubDate": "2026-11-25T19:28:00.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Scoop: Kushner urges Netanyahu to make good on Gaza commitments",
-        "link": "https://www.axios.com/2026/11/25/kushner-presses-netanyahu-gaza-peace-plan",
-        "pubDate": "2026-11-25T18:16:26.000Z",
         "feedId": "axios"
       }
     ]
