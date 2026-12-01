@@ -1,58 +1,106 @@
 {
   "hn": {
     "id": "hn",
-    "error": "The operation was aborted due to timeout",
-    "items": []
+    "items": [
+      {
+        "title": "GPT-6 Astra sabotages AI safety efforts",
+        "link": "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/",
+        "pubDate": "2026-12-01T00:22:15.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Advent of Puzzles – An advent calendar with 25 logic puzzles",
+        "link": "https://adventofpuzzles.io/",
+        "pubDate": "2026-12-01T00:01:11.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+        "link": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+        "pubDate": "2026-11-30T23:00:42.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Best Buy will officially sell physical media in stores again",
+        "link": "https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/",
+        "pubDate": "2026-11-30T22:58:26.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
+        "link": "https://cirg.org/statements/1/?dedupe",
+        "pubDate": "2026-11-30T22:55:32.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Opus 5.5 is the most condescending model",
+        "link": "https://micjm.com/blog/opus-5.5-most-condescending/",
+        "pubDate": "2026-11-30T22:54:47.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
+        "link": "https://bel.belfortlabs.com/",
+        "pubDate": "2026-11-30T22:27:19.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "ItaliaCiv",
+        "link": "https://italiaciv.it/",
+        "pubDate": "2026-11-30T22:18:48.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Usb2shell: Root on Linux from a USB Plug-In",
+        "link": "https://usb2shell.com/",
+        "pubDate": "2026-11-30T21:26:04.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Behringer shuts down its German development center after 37 Years",
+        "link": "https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html",
+        "pubDate": "2026-11-30T20:35:08.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "CrowdGPT – A Collaboratively Trained AI",
+        "link": "https://www.crowdgpt.net/",
+        "pubDate": "2026-11-30T19:48:01.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Show HN: Device, a free open-source DAW for Mac, Windows and Linux",
+        "link": "https://devicedaw.github.io/",
+        "pubDate": "2026-11-30T19:18:14.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Philip Emanuel Weidmann, developer of Heretic, found dead",
+        "link": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/",
+        "pubDate": "2026-11-30T19:15:22.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "People must remain in control of the future",
+        "link": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+        "pubDate": "2026-11-30T18:49:06.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "A 5090 has more transistors than existed on the planet in 1972",
+        "link": "https://piyh.github.io/transistor-history-vs-flagship-devices/",
+        "pubDate": "2026-11-30T18:28:15.000Z",
+        "feedId": "hn"
+      }
+    ]
   },
   "lobsters": {
     "id": "lobsters",
     "items": [
       {
-        "title": "Post-quantum cryptography is breaking government censors",
-        "link": "https://xetera.dev/article/post-quantum-crypto-is-breaking-gov-censors",
-        "pubDate": "2026-11-29T17:12:33.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Why I can't sell you a €1 email inbox",
-        "link": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
-        "pubDate": "2026-11-29T20:18:12.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Would you reconsider your Tufte CSS sidenotes?",
-        "link": "https://kyo.iroiro.party/en/posts/why-not-tufte-css/",
-        "pubDate": "2026-11-29T16:39:03.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "“This message has been on the screen for almost two hours now.”",
-        "link": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
-        "pubDate": "2026-11-30T03:38:45.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "A decades-old bug in Knuth's long division",
-        "link": "https://kolja.rs/algorithm-d/",
-        "pubDate": "2026-11-29T18:48:55.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Gram 3.6.1 released",
-        "link": "https://gram-editor.com/posts/release-3.6.1/",
-        "pubDate": "2026-11-29T23:39:30.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "I ported my Vulkan game engine to macOS in one day",
-        "link": "https://gamesbymason.com/blog/2026/porting-nyc-to-macos/",
-        "pubDate": "2026-11-29T22:36:51.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "You can use Touch ID for sudo",
-        "link": "https://modulovalue.com/blog/touch-id-for-sudo/",
-        "pubDate": "2026-11-30T09:30:27.000Z",
+        "title": "Roc version 0.1.0, eight years in the making",
+        "link": "https://rtfeldman.com/roc-0.1.0",
+        "pubDate": "2026-11-30T12:52:37.000Z",
         "feedId": "lobsters"
       },
       {
@@ -62,39 +110,81 @@
         "feedId": "lobsters"
       },
       {
-        "title": "I wrote a (free) book on Quantum Computing for Software Engineers",
-        "link": "https://leanpub.com/quantum-computing-for-software-engineers",
-        "pubDate": "2026-11-29T13:00:30.000Z",
+        "title": "Now It Can Be Told",
+        "link": "https://scottaaronson.blog/?p=10405",
+        "pubDate": "2026-11-30T20:51:01.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "Go proposal tracker",
-        "link": "https://antonz.org/go-proposals/",
-        "pubDate": "2026-11-29T13:12:06.000Z",
+        "title": "A Better UTF-8 Automaton",
+        "link": "https://orlp.net/blog/utf8-dfa/",
+        "pubDate": "2026-11-30T16:55:17.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "Knuth: Moratorium on Bug Reports",
-        "link": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
-        "pubDate": "2026-11-28T21:55:08.000Z",
+        "title": "Why I can't sell you a €1 email inbox",
+        "link": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+        "pubDate": "2026-11-29T20:18:12.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "A `fork(2)` in the road",
-        "link": "https://brandur.org/fragments/fork-in-the-road",
-        "pubDate": "2026-11-29T23:37:27.000Z",
+        "title": "Carnegie Mellon's School of Computer Science is putting full classroom lectures from its faculty on YouTube for free",
+        "link": "https://www.cs.cmu.edu/learn/index",
+        "pubDate": "2026-11-30T16:40:55.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "If you want failover to work, use it often",
-        "link": "https://bencane.com/posts/2026-11-25-failover-often/",
-        "pubDate": "2026-11-29T18:55:41.000Z",
+        "title": "Post-quantum cryptography is breaking government censors",
+        "link": "https://xetera.dev/article/post-quantum-crypto-is-breaking-gov-censors",
+        "pubDate": "2026-11-29T17:12:33.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "An exhaustive review of design tool hover areas",
-        "link": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas",
-        "pubDate": "2026-11-29T16:16:40.000Z",
+        "title": "“This message has been on the screen for almost two hours now.”",
+        "link": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
+        "pubDate": "2026-11-30T03:38:45.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Uncovering Hidden TCP Throttling in the Linux Kernel",
+        "link": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution",
+        "pubDate": "2026-11-30T15:52:24.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "My website is now its own social media account",
+        "link": "https://stephanhagemann.com/posts/2026-10-15-17-42-00-my-website-is-its-own-social-media-account",
+        "pubDate": "2026-11-30T11:25:14.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "You can use Touch ID for sudo",
+        "link": "https://modulovalue.com/blog/touch-id-for-sudo/",
+        "pubDate": "2026-11-30T09:30:27.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "The Math Behind Counter-Strike Surfing",
+        "link": "https://healeycodes.com/the-math-behind-counter-strike-surfing",
+        "pubDate": "2026-11-30T13:58:44.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Would you reconsider your Tufte CSS sidenotes?",
+        "link": "https://kyo.iroiro.party/en/posts/why-not-tufte-css/",
+        "pubDate": "2026-11-29T16:39:03.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Advent of Proof 2026 Edition",
+        "link": "https://typesig.pl/2026/11/21/advent-of-proof-2026.html",
+        "pubDate": "2026-11-30T22:07:15.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "What are you doing this week?",
+        "link": "https://lobste.rs/s/pupf4s/what_are_you_doing_this_week",
+        "pubDate": "2026-11-30T09:50:46.000Z",
         "feedId": "lobsters"
       }
     ]
@@ -103,93 +193,93 @@
     "id": "arstechnica",
     "items": [
       {
+        "title": "VMware migration reduces Romanoff Renovations IT costs by 40 percent",
+        "link": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
+        "pubDate": "2026-11-30T23:29:26.000Z",
+        "feedId": "arstechnica"
+      },
+      {
+        "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
+        "link": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+        "pubDate": "2026-11-30T22:19:21.000Z",
+        "feedId": "arstechnica"
+      },
+      {
+        "title": "China’s new export rules may block US access to robotics hardware",
+        "link": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+        "pubDate": "2026-11-30T22:07:30.000Z",
+        "feedId": "arstechnica"
+      },
+      {
+        "title": "Apple launches its first (RED) products in three years",
+        "link": "https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/",
+        "pubDate": "2026-11-30T21:27:12.000Z",
+        "feedId": "arstechnica"
+      },
+      {
+        "title": "Amazon takes another shot at productivity software, this time with AI agents",
+        "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+        "pubDate": "2026-11-30T20:13:36.000Z",
+        "feedId": "arstechnica"
+      },
+      {
+        "title": "The best Black Friday deals Ars could find, updated for Cyber Monday",
+        "link": "https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/",
+        "pubDate": "2026-11-30T19:45:37.000Z",
+        "feedId": "arstechnica"
+      },
+      {
+        "title": "Trump FCC chair shrugs off ABC's court win, vows to keep punishing TV networks",
+        "link": "https://arstechnica.com/tech-policy/2026/11/trump-fcc-chair-shrugs-off-abcs-court-win-vows-to-keep-punishing-tv-networks/",
+        "pubDate": "2026-11-30T19:38:05.000Z",
+        "feedId": "arstechnica"
+      },
+      {
+        "title": "Nvidia pressured to release Trump transcript before Congress grills Jensen Huang",
+        "link": "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/",
+        "pubDate": "2026-11-30T18:28:09.000Z",
+        "feedId": "arstechnica"
+      },
+      {
+        "title": "The Star Wars: Starfighter teaser is finally here",
+        "link": "https://arstechnica.com/culture/2026/11/the-star-wars-starfighter-teaser-is-finally-here/",
+        "pubDate": "2026-11-30T18:18:28.000Z",
+        "feedId": "arstechnica"
+      },
+      {
+        "title": "Google announces expansion of SMS verification to unlock suspended accounts",
+        "link": "https://arstechnica.com/google/2026/11/google-announces-expansion-of-sms-verification-to-unlock-suspended-accounts/",
+        "pubDate": "2026-11-30T17:39:34.000Z",
+        "feedId": "arstechnica"
+      },
+      {
+        "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+        "link": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+        "pubDate": "2026-11-30T17:22:08.000Z",
+        "feedId": "arstechnica"
+      },
+      {
+        "title": "F1 in Qatar: You can tell this track was made for motorbikes",
+        "link": "https://arstechnica.com/cars/2026/11/f1-in-qatar-you-can-tell-this-track-was-made-for-motorbikes/",
+        "pubDate": "2026-11-30T16:31:39.000Z",
+        "feedId": "arstechnica"
+      },
+      {
+        "title": "OpenAI says Apple is trying to crush its hardware ambitions",
+        "link": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
+        "pubDate": "2026-11-30T14:40:03.000Z",
+        "feedId": "arstechnica"
+      },
+      {
+        "title": "After 15 months with GrapheneOS, I won't go back to stock Android",
+        "link": "https://arstechnica.com/gadgets/2026/11/after-15-months-with-grapheneos-i-wont-go-back-to-stock-android/",
+        "pubDate": "2026-11-30T12:00:18.000Z",
+        "feedId": "arstechnica"
+      },
+      {
         "title": "Review: VisionQuest is a satisfying end to WandaVision trilogy",
         "link": "https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/",
         "pubDate": "2026-11-29T18:23:27.000Z",
-        "feedId": "arstechnica"
-      },
-      {
-        "title": "2026 Kindle Paperwhite review: Page-turn buttons are back, for a price",
-        "link": "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/",
-        "pubDate": "2026-11-28T12:00:20.000Z",
-        "feedId": "arstechnica"
-      },
-      {
-        "title": "The best Black Friday deals Ars could find",
-        "link": "https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/",
-        "pubDate": "2026-11-27T17:05:37.000Z",
-        "feedId": "arstechnica"
-      },
-      {
-        "title": "Intel faced a choice: Give Trump 10% or face the consequences",
-        "link": "https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/",
-        "pubDate": "2026-11-27T12:05:01.000Z",
-        "feedId": "arstechnica"
-      },
-      {
-        "title": "Books, bikes, and The Burbs: These are Ars staff’s holiday gift picks for 2026",
-        "link": "https://arstechnica.com/shopping/2026/11/books-bikes-and-the-burbs-these-are-ars-staffs-holiday-gift-picks-for-2026/",
-        "pubDate": "2026-11-27T11:30:04.000Z",
-        "feedId": "arstechnica"
-      },
-      {
-        "title": "Volvo's big batteries: We drive its updated 2028 plug-in hybrids",
-        "link": "https://arstechnica.com/cars/2026/11/volvos-big-batteries-we-drive-its-updated-2028-plug-in-hybrids/",
-        "pubDate": "2026-11-27T08:00:53.000Z",
-        "feedId": "arstechnica"
-      },
-      {
-        "title": "Ford unveils the GT41 as it hopes to win Le Mans again",
-        "link": "https://arstechnica.com/cars/2026/11/ford-unveils-the-gt41-as-it-hopes-to-win-le-mans-again/",
-        "pubDate": "2026-11-26T18:00:29.000Z",
-        "feedId": "arstechnica"
-      },
-      {
-        "title": "Draining peatlands is responsible for a few percent of our global warming",
-        "link": "https://arstechnica.com/science/2026/11/draining-peatlands-is-responsible-for-a-few-percent-of-our-global-warming/",
-        "pubDate": "2026-11-26T12:15:42.000Z",
-        "feedId": "arstechnica"
-      },
-      {
-        "title": "From minimalist to maximalist: Ars staffers show off their home offices",
-        "link": "https://arstechnica.com/features/2026/11/from-minimalist-to-maximalist-ars-staffers-show-off-their-home-offices/",
-        "pubDate": "2026-11-26T12:00:14.000Z",
-        "feedId": "arstechnica"
-      },
-      {
-        "title": "European spacecraft finds chaotic scene after asteroid deflection experiment",
-        "link": "https://arstechnica.com/space/2026/11/europes-hera-mission-returns-to-the-chaotic-scene-of-a-cosmic-smashup/",
-        "pubDate": "2026-11-25T22:36:45.000Z",
-        "feedId": "arstechnica"
-      },
-      {
-        "title": "Google search alternative Kagi launches Gmail rival",
-        "link": "https://arstechnica.com/gadgets/2026/11/google-search-alternative-kagi-launches-gmail-rival/",
-        "pubDate": "2026-11-25T20:57:09.000Z",
-        "feedId": "arstechnica"
-      },
-      {
-        "title": "Backblaze explains why it's sharing customer information with advertisers",
-        "link": "https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/",
-        "pubDate": "2026-11-25T18:38:29.000Z",
-        "feedId": "arstechnica"
-      },
-      {
-        "title": "The FCC has authorized SpaceX to deploy 1 million satellites",
-        "link": "https://arstechnica.com/space/2026/11/the-fcc-has-authorized-spacex-to-deploy-1-million-satellites/",
-        "pubDate": "2026-11-25T18:22:38.000Z",
-        "feedId": "arstechnica"
-      },
-      {
-        "title": "Ladybird browser's first downloadable alpha is surprisingly capable",
-        "link": "https://arstechnica.com/gadgets/2026/11/ladybirds-new-alpha-shows-theres-life-beyond-chromium/",
-        "pubDate": "2026-11-25T17:33:30.000Z",
-        "feedId": "arstechnica"
-      },
-      {
-        "title": "Etsy clarifies AI terms after seller backlash",
-        "link": "https://arstechnica.com/tech-policy/2026/11/etsy-clarifies-ai-terms-after-seller-backlash/",
-        "pubDate": "2026-11-25T17:12:57.000Z",
         "feedId": "arstechnica"
       }
     ]
@@ -198,9 +288,57 @@
     "id": "axios",
     "items": [
       {
+        "title": "Jim Jordan faces a revolt from his own Freedom Caucus",
+        "link": "https://www.axios.com/2026/12/01/jim-jordan-house-freedom-caucus-rules-vote",
+        "pubDate": "2026-12-01T00:36:40.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "Exclusive: New FBI program targets AI cyberattacks",
+        "link": "https://www.axios.com/2026/11/30/fbi-program-ai-cyberattacks",
+        "pubDate": "2026-11-30T22:32:40.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "What's at stake in the Supreme Court's review of AR-15 bans",
+        "link": "https://www.axios.com/2026/11/30/supreme-court-ar-15-assault-weapons-bans",
+        "pubDate": "2026-11-30T21:28:10.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "Anthropic CEO delays model training, urges AI guardrails",
+        "link": "https://www.axios.com/2026/11/30/new-essay-pacing-ai-delay",
+        "pubDate": "2026-11-30T20:12:21.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "House Democrats fume as GOP cuts Intelligence Committee out of Jensen Huang briefing",
+        "link": "https://www.axios.com/2026/11/30/jensen-huang-briefing-intelligence-committee-gop",
+        "pubDate": "2026-11-30T18:55:21.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "What a wobbling stock market means for Fed rate hikes",
+        "link": "https://www.axios.com/2026/11/30/ai-fed-rates-monetary-policy",
+        "pubDate": "2026-11-30T16:55:13.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "Tax the rich takes off, sort of",
+        "link": "https://www.axios.com/2026/11/27/state-income-taxes-high-earners",
+        "pubDate": "2026-11-30T15:03:22.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "SAT, college aid hub probes possible cyberattack",
+        "link": "https://www.axios.com/2026/11/30/college-board-possible-cyberattack-ai",
+        "pubDate": "2026-11-30T14:17:11.000Z",
+        "feedId": "axios"
+      },
+      {
         "title": "Trump to Axios: Israel shouldn't attack Iran before new government is formed",
         "link": "https://www.axios.com/2026/11/30/trump-netanyahu-iran-strikes-new-government",
-        "pubDate": "2026-11-30T10:41:05.000Z",
+        "pubDate": "2026-11-30T11:58:55.000Z",
         "feedId": "axios"
       },
       {
@@ -238,60 +376,24 @@
         "link": "https://www.axios.com/2026/11/29/church-collection-plate-economies-digital",
         "pubDate": "2026-11-29T11:45:08.000Z",
         "feedId": "axios"
-      },
-      {
-        "title": "Rumors swirl that AI models have already cracked math secrets too dangerous to publish",
-        "link": "https://www.axios.com/2026/11/28/ai-math-breakthroughs-encryption-p-vs-np",
-        "pubDate": "2026-11-28T13:34:50.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Congress grapples with sexual misconduct",
-        "link": "https://www.axios.com/2026/11/28/congress-sexual-misconduct-house-ethics",
-        "pubDate": "2026-11-28T11:15:07.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Vance and Rubio learn the price of loyalty to Trump",
-        "link": "https://www.axios.com/2026/11/27/vance-rubio-trump-downside-2028",
-        "pubDate": "2026-11-27T12:06:15.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "America's new bargain hunt",
-        "link": "https://www.axios.com/2026/11/27/consumer-spending-cheap-retail",
-        "pubDate": "2026-11-27T10:30:07.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Black Friday's frenzy gives way to \"Black November\"",
-        "link": "https://www.axios.com/2026/11/27/black-friday-online-holiday-deals-cyber-monday",
-        "pubDate": "2026-11-27T10:10:11.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Trump demands investigation into GDP data revisions",
-        "link": "https://www.axios.com/2026/11/26/trump-gdp-investigation-economy-statistics",
-        "pubDate": "2026-11-26T16:29:25.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Musk makes $18 billion SpaceX stock pledge for every kid in America",
-        "link": "https://www.axios.com/2026/11/26/musk-spacex-shares-trump-accounts",
-        "pubDate": "2026-11-26T15:54:15.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "The pros and cons of Medicare for All",
-        "link": "https://www.axios.com/2026/11/26/medicare-for-all-pros-and-cons",
-        "pubDate": "2026-11-26T12:00:05.000Z",
-        "feedId": "axios"
       }
     ]
   },
   "longreads": {
     "id": "longreads",
     "items": [
+      {
+        "title": "Fact-Checking the Hollywood Star Tours",
+        "link": "https://longreads.com/2026/11/30/fact-checking-hollywood-star-tours/",
+        "pubDate": "2026-11-30T17:47:39.000Z",
+        "feedId": "longreads"
+      },
+      {
+        "title": "GTA VI Is a Birder’s Paradise",
+        "link": "https://longreads.com/2026/11/30/gta-vi-is-a-birders-paradise/",
+        "pubDate": "2026-11-30T12:00:00.000Z",
+        "feedId": "longreads"
+      },
       {
         "title": "My Booker Year",
         "link": "https://longreads.com/2026/11/30/patricia-lockwood-judge-booker-prizes-rat-tail/",
@@ -368,18 +470,6 @@
         "title": "We the Vloggers",
         "link": "https://longreads.com/2026/11/19/we-the-vloggers/",
         "pubDate": "2026-11-19T15:09:16.000Z",
-        "feedId": "longreads"
-      },
-      {
-        "title": "In the Wilds of the Yukon, a Novelist Faces Herself",
-        "link": "https://longreads.com/2026/11/19/maggie-shipstead-adventure/",
-        "pubDate": "2026-11-19T13:00:00.000Z",
-        "feedId": "longreads"
-      },
-      {
-        "title": "The Parents Who Never Stop Tracking Their Kids",
-        "link": "https://longreads.com/2026/11/19/kids-surveillance-location-tracking/",
-        "pubDate": "2026-11-19T12:00:00.000Z",
         "feedId": "longreads"
       }
     ]
