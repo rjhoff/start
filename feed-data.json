@@ -3,6 +3,66 @@
     "id": "hn",
     "items": [
       {
+        "title": "California to require businesses to provide customers with human support",
+        "link": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+        "pubDate": "2026-12-05T08:00:58.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Google Play Integrity locks out alternative operating systems",
+        "link": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+        "pubDate": "2026-12-05T06:44:19.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "NSA, NIST, and post-quantum cryptography",
+        "link": "https://blog.cr.yp.to/20220805-nsa.html",
+        "pubDate": "2026-12-05T06:29:36.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Pipedream Cybersecurity Incident",
+        "link": "https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE",
+        "pubDate": "2026-12-05T05:43:42.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "FreeHand",
+        "link": "https://microsoft.github.io/FreeHand/",
+        "pubDate": "2026-12-05T05:29:40.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
+        "link": "https://bspicesim.com/",
+        "pubDate": "2026-12-05T04:52:49.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "What broke when I enabled PQC for Git and SSH",
+        "link": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
+        "pubDate": "2026-12-05T04:34:53.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+        "link": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+        "pubDate": "2026-12-05T01:56:13.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Tinybrowser: A browser running directly in the browser",
+        "link": "https://tinybrowser.ericc.ch/",
+        "pubDate": "2026-12-05T01:48:41.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+        "link": "https://andonlabs.com/evals/mmm-bench",
+        "pubDate": "2026-12-05T01:02:50.000Z",
+        "feedId": "hn"
+      },
+      {
         "title": "My OpenAI Dot made a discovery without me asking",
         "link": "https://echo.ls/dots-cwc/",
         "pubDate": "2026-12-05T00:32:42.000Z",
@@ -15,21 +75,9 @@
         "feedId": "hn"
       },
       {
-        "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
-        "link": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
-        "pubDate": "2026-12-04T22:12:40.000Z",
-        "feedId": "hn"
-      },
-      {
         "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
         "link": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
         "pubDate": "2026-12-04T22:01:24.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Post-Quantum GitHub SSH",
-        "link": "https://bauer.codes/post/2026/12/post-quantum-github-ssh/",
-        "pubDate": "2026-12-04T21:29:43.000Z",
         "feedId": "hn"
       },
       {
@@ -39,57 +87,9 @@
         "feedId": "hn"
       },
       {
-        "title": "Minimax M4 Benchmarks on Artificial Analysis",
-        "link": "https://artificialanalysis.ai/models/minimax-m4",
-        "pubDate": "2026-12-04T20:35:27.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "C64 3D first person game written in assembly by an LLM",
-        "link": "https://github.com/needlestack/lest-c64",
-        "pubDate": "2026-12-04T19:33:25.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Measuring model capabilities for pacing the frontier",
-        "link": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
-        "pubDate": "2026-12-04T19:32:35.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Rust (game) is being rewritten in C#",
-        "link": "https://rust.facepunch.com/news/skin-deep#RustEngine",
-        "pubDate": "2026-12-04T18:57:46.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Darling: Steam, WebKit and the Road to Mac OS 9",
-        "link": "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/",
-        "pubDate": "2026-12-04T18:28:08.000Z",
-        "feedId": "hn"
-      },
-      {
         "title": "Our next chapter: Thunderbird Technologies Corporation",
         "link": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
         "pubDate": "2026-12-04T18:12:51.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Claude still falls for old jailbreak exploits",
-        "link": "https://spectrum.ieee.org/anthropic-ipo-security",
-        "pubDate": "2026-12-04T18:03:19.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Open Source Volumetric Capture",
-        "link": "https://ritmps.github.io/chumps/",
-        "pubDate": "2026-12-04T18:01:59.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Rare books destroyed in truck crash, upending Oakland man's future",
-        "link": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
-        "pubDate": "2026-12-04T17:56:12.000Z",
         "feedId": "hn"
       }
     ]
@@ -104,9 +104,51 @@
         "feedId": "lobsters"
       },
       {
+        "title": "ASCII Validation from 2.5 to 114 GB/s with SIMD",
+        "link": "https://modulovalue.com/blog/vectorizing-ascii-decoding/",
+        "pubDate": "2026-12-05T02:27:35.000Z",
+        "feedId": "lobsters"
+      },
+      {
         "title": "An OS with no threads - The Actor Model",
         "link": "https://www.timdbg.com/posts/dbgos-actor-model/",
         "pubDate": "2026-12-04T12:13:36.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Snapshot tests in Gleam: smarter testing, less work",
+        "link": "https://youtu.be/0eosFpn0ywo?is=CDIjpVUtGJiHU2DW",
+        "pubDate": "2026-12-05T07:20:33.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Software purpose built for Nix",
+        "link": "https://fzakaria.com/2026/12/04/software-purpose-built-for-nix",
+        "pubDate": "2026-12-05T07:57:55.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Package Conflict Management and Build System Documentation",
+        "link": "https://ziglang.org/devlog/2026/#2026-12-04",
+        "pubDate": "2026-12-04T21:50:51.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Easy Anti-Cheat for Linux v2 Brings Fortnite to Linux in Beta",
+        "link": "https://onlineservices.epicgames.com/news/eac-linux-v2-brings-fortnite-to-linux-in-beta",
+        "pubDate": "2026-12-04T21:30:04.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "The future of Lume",
+        "link": "https://lume.land/blog/posts/lume-4/",
+        "pubDate": "2026-12-04T18:05:06.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "luaj, an implementation of Lua for JVM/J2ME",
+        "link": "http://luaj.org/luaj/3.0/README.html",
+        "pubDate": "2026-12-04T21:08:11.000Z",
         "feedId": "lobsters"
       },
       {
@@ -128,45 +170,9 @@
         "feedId": "lobsters"
       },
       {
-        "title": "Package Conflict Management and Build System Documentation",
-        "link": "https://ziglang.org/devlog/2026/#2026-12-04",
-        "pubDate": "2026-12-04T21:50:51.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "The future of Lume",
-        "link": "https://lume.land/blog/posts/lume-4/",
-        "pubDate": "2026-12-04T18:05:06.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "How I almost found the eMudhra d=4 Private Key",
-        "link": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
-        "pubDate": "2026-12-03T22:33:57.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "An interactive reading of the leaked Windows XP source code",
-        "link": "https://lr0.org/blog/p/winxp/",
-        "pubDate": "2026-12-03T19:04:00.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Easy Anti-Cheat for Linux v2 Brings Fortnite to Linux in Beta",
-        "link": "https://onlineservices.epicgames.com/news/eac-linux-v2-brings-fortnite-to-linux-in-beta",
-        "pubDate": "2026-12-04T21:30:04.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "1.1.1.1 is a palindrome",
-        "link": "https://cachebag.sh/journal/palindrome/",
-        "pubDate": "2026-12-03T13:56:27.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "luaj, an implementation of Lua for JVM/J2ME",
-        "link": "http://luaj.org/luaj/3.0/README.html",
-        "pubDate": "2026-12-04T21:08:11.000Z",
+        "title": "A Statement on Replacing Ed25519, and on Quantum-Secure polyproto",
+        "link": "https://polyproto.org/blog/2026/12/04/pqc-situation",
+        "pubDate": "2026-12-04T21:51:50.000Z",
         "feedId": "lobsters"
       },
       {
@@ -176,15 +182,9 @@
         "feedId": "lobsters"
       },
       {
-        "title": "Odin Just Broke Its ABI (On Purpose)",
-        "link": "https://youtu.be/OC0j7A2hn3A",
-        "pubDate": "2026-12-04T09:24:24.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "NixOS 26.11 released",
-        "link": "https://nixos.org/blog/announcements/2026/nixos-2611/",
-        "pubDate": "2026-12-03T10:40:52.000Z",
+        "title": "Rust, Post-Quantum Cryptography, and You",
+        "link": "https://rustfoundation.org/media/rust-post-quantum-cryptography-and-you/",
+        "pubDate": "2026-12-05T08:24:22.000Z",
         "feedId": "lobsters"
       }
     ]
@@ -288,15 +288,21 @@
     "id": "axios",
     "items": [
       {
-        "title": "China space weapons test puts spotlight on Trump's Golden Dome",
-        "link": "https://www.axios.com/2026/12/05/china-reportedly-fired-satellite-weapon-space",
-        "pubDate": "2026-12-05T01:11:14.000Z",
+        "title": "Trump picks his third White House press secretary this term",
+        "link": "https://www.axios.com/2026/12/05/trump-mike-waltz-white-house-press-secretary",
+        "pubDate": "2026-12-05T05:08:35.000Z",
         "feedId": "axios"
       },
       {
         "title": "U.S. F-16 goes down near Hormuz, pilot rescued by drone boat",
         "link": "https://www.axios.com/2026/12/05/f-16-downed-iran-hormuz-usv",
-        "pubDate": "2026-12-05T00:00:42.000Z",
+        "pubDate": "2026-12-05T01:46:23.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "China space weapons test puts spotlight on Trump's Golden Dome",
+        "link": "https://www.axios.com/2026/12/05/china-reportedly-fired-satellite-weapon-space",
+        "pubDate": "2026-12-05T01:11:14.000Z",
         "feedId": "axios"
       },
       {
@@ -369,12 +375,6 @@
         "title": "Bill Gates warns major cyberattacks could become a weekly reality",
         "link": "https://www.axios.com/2026/12/04/ai-risks-bill-gates-microsoft-cyberattacks",
         "pubDate": "2026-12-04T02:04:25.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Exclusive: Rep-elect Wiener urges \"very strong action\" on AI in new Congress",
-        "link": "https://www.axios.com/2026/12/03/scott-wiener-rep-elect-ai",
-        "pubDate": "2026-12-03T23:52:28.000Z",
         "feedId": "axios"
       }
     ]
