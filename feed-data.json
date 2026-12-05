@@ -3,7 +3,79 @@
     "id": "hn",
     "items": [
       {
-        "title": "Anthropic's Claude Still Falls for Old Jailbreak Exploits",
+        "title": "My OpenAI Dot made a discovery without me asking",
+        "link": "https://echo.ls/dots-cwc/",
+        "pubDate": "2026-12-05T00:32:42.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+        "link": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+        "pubDate": "2026-12-04T22:28:51.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+        "link": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
+        "pubDate": "2026-12-04T22:12:40.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+        "link": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+        "pubDate": "2026-12-04T22:01:24.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Post-Quantum GitHub SSH",
+        "link": "https://bauer.codes/post/2026/12/post-quantum-github-ssh/",
+        "pubDate": "2026-12-04T21:29:43.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "I just heard from a reliable source that ECC P-256 was broken",
+        "link": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+        "pubDate": "2026-12-04T21:25:29.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Minimax M4 Benchmarks on Artificial Analysis",
+        "link": "https://artificialanalysis.ai/models/minimax-m4",
+        "pubDate": "2026-12-04T20:35:27.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "C64 3D first person game written in assembly by an LLM",
+        "link": "https://github.com/needlestack/lest-c64",
+        "pubDate": "2026-12-04T19:33:25.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Measuring model capabilities for pacing the frontier",
+        "link": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+        "pubDate": "2026-12-04T19:32:35.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Rust (game) is being rewritten in C#",
+        "link": "https://rust.facepunch.com/news/skin-deep#RustEngine",
+        "pubDate": "2026-12-04T18:57:46.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Darling: Steam, WebKit and the Road to Mac OS 9",
+        "link": "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/",
+        "pubDate": "2026-12-04T18:28:08.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Our next chapter: Thunderbird Technologies Corporation",
+        "link": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
+        "pubDate": "2026-12-04T18:12:51.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Claude still falls for old jailbreak exploits",
         "link": "https://spectrum.ieee.org/anthropic-ipo-security",
         "pubDate": "2026-12-04T18:03:19.000Z",
         "feedId": "hn"
@@ -15,81 +87,9 @@
         "feedId": "hn"
       },
       {
-        "title": "Google, Mozilla kicking out P-256 in wake of mystery cryptographic algo weakness",
-        "link": "https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707",
-        "pubDate": "2026-12-04T17:59:22.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Rare books destroyed in freakish truck crash, upending Oakland man's future",
+        "title": "Rare books destroyed in truck crash, upending Oakland man's future",
         "link": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
         "pubDate": "2026-12-04T17:56:12.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Into which trinitarian heresy hath ye fallen?",
-        "link": "https://blesswrong.com",
-        "pubDate": "2026-12-04T17:48:54.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Acute Effects of Fasting on Cognitive Performance: A Systematic Review",
-        "link": "https://psycnet.apa.org/fulltext/2026-76741-001.html",
-        "pubDate": "2026-12-04T17:31:39.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Icewind Dale",
-        "link": "https://www.filfre.net/2026/12/icewind-dale/",
-        "pubDate": "2026-12-04T17:08:25.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "I pen plotted secp256k1 (Bitcoin's elliptic curve)",
-        "link": "https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve",
-        "pubDate": "2026-12-04T16:47:29.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "AI Victory Conditions",
-        "link": "https://cottageindustry.ai/p/victory-conditions",
-        "pubDate": "2026-12-04T16:42:32.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "The spectrum between coding and vibe coding",
-        "link": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
-        "pubDate": "2026-12-04T16:33:53.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Where Does the Fourier Transform Come From?",
-        "link": "https://fasterik.net/blog/where-does-the-fourier-transform-come-from/",
-        "pubDate": "2026-12-04T16:03:22.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
-        "link": "https://github.com/weavon/weavon",
-        "pubDate": "2026-12-04T16:03:19.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-        "link": "https://an.dywa.ng/ecc.html",
-        "pubDate": "2026-12-04T16:00:11.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "HN Jobs Trends",
-        "link": "https://hnjobs.mathieularose.com/",
-        "pubDate": "2026-12-04T15:57:57.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
-        "link": "https://cleanyour.tv",
-        "pubDate": "2026-12-04T15:44:29.000Z",
         "feedId": "hn"
       }
     ]
@@ -97,6 +97,12 @@
   "lobsters": {
     "id": "lobsters",
     "items": [
+      {
+        "title": "Post-Quantum GitHub SSH",
+        "link": "https://bauer.codes/post/2026/12/post-quantum-github-ssh/",
+        "pubDate": "2026-12-04T20:34:00.000Z",
+        "feedId": "lobsters"
+      },
       {
         "title": "An OS with no threads - The Actor Model",
         "link": "https://www.timdbg.com/posts/dbgos-actor-model/",
@@ -122,6 +128,18 @@
         "feedId": "lobsters"
       },
       {
+        "title": "Package Conflict Management and Build System Documentation",
+        "link": "https://ziglang.org/devlog/2026/#2026-12-04",
+        "pubDate": "2026-12-04T21:50:51.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "The future of Lume",
+        "link": "https://lume.land/blog/posts/lume-4/",
+        "pubDate": "2026-12-04T18:05:06.000Z",
+        "feedId": "lobsters"
+      },
+      {
         "title": "How I almost found the eMudhra d=4 Private Key",
         "link": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
         "pubDate": "2026-12-03T22:33:57.000Z",
@@ -134,45 +152,27 @@
         "feedId": "lobsters"
       },
       {
+        "title": "Easy Anti-Cheat for Linux v2 Brings Fortnite to Linux in Beta",
+        "link": "https://onlineservices.epicgames.com/news/eac-linux-v2-brings-fortnite-to-linux-in-beta",
+        "pubDate": "2026-12-04T21:30:04.000Z",
+        "feedId": "lobsters"
+      },
+      {
         "title": "1.1.1.1 is a palindrome",
         "link": "https://cachebag.sh/journal/palindrome/",
         "pubDate": "2026-12-03T13:56:27.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "NixOS 26.11 released",
-        "link": "https://nixos.org/blog/announcements/2026/nixos-2611/",
-        "pubDate": "2026-12-03T10:40:52.000Z",
+        "title": "luaj, an implementation of Lua for JVM/J2ME",
+        "link": "http://luaj.org/luaj/3.0/README.html",
+        "pubDate": "2026-12-04T21:08:11.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "from paper to screen: HarfBuzz and the shaping of digital text",
-        "link": "https://behdad.org/doc/from-paper-to-screen.pdf",
-        "pubDate": "2026-12-04T03:32:54.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "I can’t type Hindustani into my terminal emulator, and that makes me very sad",
-        "link": "https://ankursethi.com/blog/terminal-emulators-complex-scripts/",
-        "pubDate": "2026-12-03T20:56:06.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Formally verifying Erlang/Elixir programs with embedded Lean proofs",
-        "link": "https://dashbit.co/blog/formally-verifying-erlang-elixir-programs-with-lean",
-        "pubDate": "2026-12-04T04:33:51.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "The Demise of Deno",
-        "link": "https://kitsonkelly.com/posts/demise-of-deno",
-        "pubDate": "2026-12-03T15:23:49.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "The future of Lume",
-        "link": "https://lume.land/blog/posts/lume-4/",
-        "pubDate": "2026-12-04T18:05:06.000Z",
+        "title": "Towards Proof of Authorship",
+        "link": "https://evancz.dev/towards-proof-of-authorship",
+        "pubDate": "2026-12-04T20:27:31.000Z",
         "feedId": "lobsters"
       },
       {
@@ -182,9 +182,9 @@
         "feedId": "lobsters"
       },
       {
-        "title": "Interview with Dov Alperin from Materialize on (streaming) databases",
-        "link": "https://theconsensus.dev/p/2026/12/02/interview-with-dov-alperin-of-materialize.html?focus=1",
-        "pubDate": "2026-12-03T18:47:42.000Z",
+        "title": "NixOS 26.11 released",
+        "link": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+        "pubDate": "2026-12-03T10:40:52.000Z",
         "feedId": "lobsters"
       }
     ]
@@ -192,6 +192,48 @@
   "arstechnica": {
     "id": "arstechnica",
     "items": [
+      {
+        "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+        "link": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+        "pubDate": "2026-12-04T22:52:03.000Z",
+        "feedId": "arstechnica"
+      },
+      {
+        "title": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
+        "link": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/",
+        "pubDate": "2026-12-04T22:14:15.000Z",
+        "feedId": "arstechnica"
+      },
+      {
+        "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
+        "link": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
+        "pubDate": "2026-12-04T21:12:07.000Z",
+        "feedId": "arstechnica"
+      },
+      {
+        "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+        "link": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+        "pubDate": "2026-12-04T20:37:49.000Z",
+        "feedId": "arstechnica"
+      },
+      {
+        "title": "Chrome will stop trusting popular HTTPS certificates in March",
+        "link": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
+        "pubDate": "2026-12-04T20:09:20.000Z",
+        "feedId": "arstechnica"
+      },
+      {
+        "title": "Ars Live: How to make sure AI benefits society",
+        "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+        "pubDate": "2026-12-04T19:48:39.000Z",
+        "feedId": "arstechnica"
+      },
+      {
+        "title": "Trump bafflingly wants MMR vaccine split; FDA is bafflingly pursuing it: Report",
+        "link": "https://arstechnica.com/health/2026/12/report-fda-actually-discussing-trumps-bonkers-idea-to-split-mmr-vaccine/",
+        "pubDate": "2026-12-04T19:39:23.000Z",
+        "feedId": "arstechnica"
+      },
       {
         "title": "The European Space Agency is seeking its own human spaceflight program",
         "link": "https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/",
@@ -239,48 +281,6 @@
         "link": "https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/",
         "pubDate": "2026-12-03T22:27:30.000Z",
         "feedId": "arstechnica"
-      },
-      {
-        "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
-        "link": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
-        "pubDate": "2026-12-03T21:38:30.000Z",
-        "feedId": "arstechnica"
-      },
-      {
-        "title": "Two intact royal tombs discovered in Guatemalan jungle",
-        "link": "https://arstechnica.com/science/2026/12/two-intact-royal-tombs-discovered-in-guatemalan-jungle/",
-        "pubDate": "2026-12-03T20:35:00.000Z",
-        "feedId": "arstechnica"
-      },
-      {
-        "title": "The Apollo 11 memorabilia hiding in Rocky for 50 years",
-        "link": "https://arstechnica.com/space/2026/12/the-apollo-11-memorabilia-hiding-in-rocky-for-50-years/",
-        "pubDate": "2026-12-03T20:22:32.000Z",
-        "feedId": "arstechnica"
-      },
-      {
-        "title": "Google gives Googlebook OS some much-needed attention in big December update",
-        "link": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/",
-        "pubDate": "2026-12-03T20:01:42.000Z",
-        "feedId": "arstechnica"
-      },
-      {
-        "title": "Ukraine’s robot missions and Russian war casualties both reach record highs",
-        "link": "https://arstechnica.com/gadgets/2026/12/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs/",
-        "pubDate": "2026-12-03T19:50:34.000Z",
-        "feedId": "arstechnica"
-      },
-      {
-        "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
-        "link": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
-        "pubDate": "2026-12-03T19:28:02.000Z",
-        "feedId": "arstechnica"
-      },
-      {
-        "title": "Republican senator disrupts Ted Cruz attempt to stack FCC with Republicans",
-        "link": "https://arstechnica.com/tech-policy/2026/12/republican-senator-disrupts-ted-cruz-attempt-to-stack-fcc-with-republicans/",
-        "pubDate": "2026-12-03T19:17:46.000Z",
-        "feedId": "arstechnica"
       }
     ]
   },
@@ -288,21 +288,63 @@
     "id": "axios",
     "items": [
       {
+        "title": "China space weapons test puts spotlight on Trump's Golden Dome",
+        "link": "https://www.axios.com/2026/12/05/china-reportedly-fired-satellite-weapon-space",
+        "pubDate": "2026-12-05T01:11:14.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "U.S. F-16 goes down near Hormuz, pilot rescued by drone boat",
+        "link": "https://www.axios.com/2026/12/05/f-16-downed-iran-hormuz-usv",
+        "pubDate": "2026-12-05T00:00:42.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "Jeffries creates a kitchen Cabinet of close allies",
+        "link": "https://www.axios.com/2026/12/04/jeffries-house-democrats-delbene-horsford-dccc",
+        "pubDate": "2026-12-04T19:45:20.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "Supreme Court clears way for first U.S. military execution in 65 years",
+        "link": "https://www.axios.com/2026/12/04/supreme-court-fort-hood-execution-nidal-hasan",
+        "pubDate": "2026-12-04T19:44:49.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "How one GOP senator got Trump to stop tilting at windmills",
+        "link": "https://www.axios.com/2026/12/04/shelly-moore-capito-trump-wind-windmills",
+        "pubDate": "2026-12-04T19:44:39.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "Merz to tell Holocaust survivors he is \"deeply ashamed\" of rising antisemitism in Germany",
+        "link": "https://www.axios.com/2026/12/04/friedrich-merz-ashamed-antisemitism-germany",
+        "pubDate": "2026-12-04T19:42:10.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "Exclusive: Dan Holler, Rubio's \"indispensable\" adviser, leaving State Dept.",
+        "link": "https://www.axios.com/2026/12/04/marco-rubio-state-department-dan-holler",
+        "pubDate": "2026-12-04T19:26:20.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "Trump can proceed with Kennedy Center closure — but not its renaming",
+        "link": "https://www.axios.com/2026/12/04/trump-kennedy-center-two-year-closure",
+        "pubDate": "2026-12-04T19:24:37.000Z",
+        "feedId": "axios"
+      },
+      {
         "title": "Trump critic John Bolton gets six months behind bars",
         "link": "https://www.axios.com/2026/12/04/john-bolton-sentenced-six-months-classified-information",
-        "pubDate": "2026-12-04T18:38:59.000Z",
+        "pubDate": "2026-12-04T18:59:21.000Z",
         "feedId": "axios"
       },
       {
         "title": "Scoop: Vance meets Qatari, Emirati officials to coordinate Iran outreach",
         "link": "https://www.axios.com/2026/12/04/vance-qatar-uae-mediate-iran-war",
         "pubDate": "2026-12-04T18:30:04.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Trump can proceed with Kennedy Center closure — but not its renaming",
-        "link": "https://www.axios.com/2026/12/04/trump-kennedy-center-two-year-closure",
-        "pubDate": "2026-12-04T18:09:53.000Z",
         "feedId": "axios"
       },
       {
@@ -333,48 +375,6 @@
         "title": "Exclusive: Rep-elect Wiener urges \"very strong action\" on AI in new Congress",
         "link": "https://www.axios.com/2026/12/03/scott-wiener-rep-elect-ai",
         "pubDate": "2026-12-03T23:52:28.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Diamond rings, pools and TVs: Inside school choice spending",
-        "link": "https://www.axios.com/2026/12/03/school-choice-gao-report-fraud-oversight",
-        "pubDate": "2026-12-03T19:38:29.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Senate panel authorizes Lutnick subpoena if he skips hearing",
-        "link": "https://www.axios.com/2026/12/03/lutnick-subpoena-nvidia-jensen-huang",
-        "pubDate": "2026-12-03T18:36:58.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Jensen Huang testimony: \"Possible\" chips were diverted to China",
-        "link": "https://www.axios.com/2026/12/03/jensen-huang-hearing",
-        "pubDate": "2026-12-03T17:40:15.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "The Nvidia scandal is Elizabeth Warren's moment",
-        "link": "https://www.axios.com/2026/12/03/elizabeth-warren-nvidia-jensen-huang-senate-banking",
-        "pubDate": "2026-12-03T17:36:59.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Jobless claims fall to multidecade low",
-        "link": "https://www.axios.com/2026/12/03/jobless-claims-unemployment-benefits-ism",
-        "pubDate": "2026-12-03T17:15:07.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Israel inches toward new government after night of political drama",
-        "link": "https://www.axios.com/2026/12/03/eisenkot-new-government-netanyahu-bennett",
-        "pubDate": "2026-12-03T16:29:04.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "NASA's Europa probe is about to zoom past Earth for a speed boost",
-        "link": "https://www.axios.com/2026/12/03/europa-clipper-earth-flyby",
-        "pubDate": "2026-12-03T15:41:34.000Z",
         "feedId": "axios"
       }
     ]
