@@ -1,102 +1,24 @@
 {
   "hn": {
     "id": "hn",
-    "items": [
-      {
-        "title": "Intel confirms unfixable Hyper-Threading flaw in several CPUs",
-        "link": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
-        "pubDate": "2026-12-06T07:53:47.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Minisign 2 Is Here",
-        "link": "https://00f.net/2026/12/04/minisign2/",
-        "pubDate": "2026-12-06T06:49:14.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "WordPress Plugin WP Rocket CVE-2026-125812: Exploits in the Wild, Dissected",
-        "link": "https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812",
-        "pubDate": "2026-12-06T06:12:48.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
-        "link": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
-        "pubDate": "2026-12-06T05:37:18.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "A Statement on Replacing Ed25519, and on Quantum-Secure Polyproto",
-        "link": "https://polyproto.org/blog/2026/12/04/pqc-situation/",
-        "pubDate": "2026-12-06T05:32:56.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
-        "link": "https://microsoft.ai/news/mai-transcribe-2-5/",
-        "pubDate": "2026-12-06T04:03:56.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Practical Quantum Safe Bitcoin",
-        "link": "https://github.com/EspressoSystems/PQSB",
-        "pubDate": "2026-12-06T03:01:19.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
-        "link": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
-        "pubDate": "2026-12-06T02:30:00.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
-        "link": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
-        "pubDate": "2026-12-06T02:14:12.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Open Music Theory",
-        "link": "https://viva.pressbooks.pub/openmusictheory/",
-        "pubDate": "2026-12-06T02:03:12.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
-        "link": "https://github.com/ActionRetro/nugget-linux",
-        "pubDate": "2026-12-06T00:37:45.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "The bitter lesson for agent memory",
-        "link": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-        "pubDate": "2026-12-06T00:06:28.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
-        "link": "https://ghollbeck.github.io/claude-coke-blog/",
-        "pubDate": "2026-12-06T00:06:27.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "I gave Claude a $100 drone and some instructions",
-        "link": "https://oleksgorpynich.com/blog/claude-drone",
-        "pubDate": "2026-12-05T23:13:03.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "OpenBridge, a modern standard for industrial UIs",
-        "link": "https://www.openbridge.no",
-        "pubDate": "2026-12-05T21:31:51.000Z",
-        "feedId": "hn"
-      }
-    ]
+    "error": "The operation was aborted due to timeout",
+    "items": []
   },
   "lobsters": {
     "id": "lobsters",
     "items": [
+      {
+        "title": "Intel Xe3 vs Apple M2 bfloat16 gap",
+        "link": "https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap/",
+        "pubDate": "2026-12-06T11:46:49.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Embedded Rust from Scratch",
+        "link": "https://rodrigodd.github.io/2026/12/05/rust-embedded-from-scratch.html",
+        "pubDate": "2026-12-06T06:52:30.000Z",
+        "feedId": "lobsters"
+      },
       {
         "title": "My second-hand 5G router came with a Tailscale backdoor named after me",
         "link": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
@@ -110,21 +32,57 @@
         "feedId": "lobsters"
       },
       {
+        "title": "How we sped up Forester by 10x",
+        "link": "https://www.forester-notes.org/K9UX/",
+        "pubDate": "2026-12-06T10:25:27.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Aseprite Model Maker 3D",
+        "link": "https://puszke.itch.io/asepritemodelmaker",
+        "pubDate": "2026-12-06T06:13:39.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Turning BIRD configuration language into NixOS modules through lexer and parser specifications",
+        "link": "https://discourse.nixos.org/t/100-of-bird-configuration-in-nix/81302",
+        "pubDate": "2026-12-06T14:27:51.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "For random numbers on the GPU, encrypt a counter",
+        "link": "https://klauria.tech/for-random-numbers-on-the-gpu-encrypt-a-counter/",
+        "pubDate": "2026-12-06T15:03:52.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Trickles: A Stateless Network Stack for Improved Scalability, Resilience, and Flexibility (2005)",
+        "link": "https://www.usenix.org/legacy/publications/library/proceedings/nsdi05/tech/full_papers/shieh/shieh_html/index.html",
+        "pubDate": "2026-12-06T08:32:31.000Z",
+        "feedId": "lobsters"
+      },
+      {
         "title": "addEventListener discards duplicates",
         "link": "https://devblogs.microsoft.com/oldnewthing/20261204-32/?p=112926/",
         "pubDate": "2026-12-05T20:14:36.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "Software purpose built for Nix",
-        "link": "https://fzakaria.com/2026/12/04/software-purpose-built-for-nix",
-        "pubDate": "2026-12-05T07:57:55.000Z",
+        "title": "Intel Hyper-Threading bug in multiple Core CPU generations",
+        "link": "https://www.notebookcheck.net/Intel-finds-Hyper-Threading-bug-affecting-multiple-Core-CPU-generations-but-has-no-fix-for-it.1468434.0.html",
+        "pubDate": "2026-12-06T16:56:33.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "Embedded Rust from Scratch",
-        "link": "https://rodrigodd.github.io/2026/12/05/rust-embedded-from-scratch.html",
-        "pubDate": "2026-12-06T06:52:30.000Z",
+        "title": "NixOS deployment tool Colmena 0.6.0 released",
+        "link": "https://discourse.nixos.org/t/colmena-0-6-0-released/81681",
+        "pubDate": "2026-12-05T21:54:51.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Software purpose built for Nix",
+        "link": "https://fzakaria.com/2026/12/04/software-purpose-built-for-nix",
+        "pubDate": "2026-12-05T07:57:55.000Z",
         "feedId": "lobsters"
       },
       {
@@ -138,60 +96,24 @@
         "link": "https://modulovalue.com/blog/vectorizing-ascii-decoding/",
         "pubDate": "2026-12-05T02:27:35.000Z",
         "feedId": "lobsters"
-      },
-      {
-        "title": "Trickles: A Stateless Network Stack for Improved Scalability, Resilience, and Flexibility (2005)",
-        "link": "https://www.usenix.org/legacy/publications/library/proceedings/nsdi05/tech/full_papers/shieh/shieh_html/index.html",
-        "pubDate": "2026-12-06T08:32:31.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "NixOS deployment tool Colmena 0.6.0 released",
-        "link": "https://discourse.nixos.org/t/colmena-0-6-0-released/81681",
-        "pubDate": "2026-12-05T21:54:51.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Aseprite Model Maker 3D",
-        "link": "https://puszke.itch.io/asepritemodelmaker",
-        "pubDate": "2026-12-06T06:13:39.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Metronomes in JavaScript (2019)",
-        "link": "https://meowni.ca/posts/metronomes/",
-        "pubDate": "2026-12-05T17:50:49.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Steam, WebKit and the Road to Mac OS 9",
-        "link": "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9",
-        "pubDate": "2026-12-05T15:55:08.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Capitulation Address: Realise Software for Social Need",
-        "link": "https://marewolf.me/posts/draupnir/26/realise-software-for-social-need.html",
-        "pubDate": "2026-12-05T17:09:10.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "An OS with no threads - The Actor Model",
-        "link": "https://www.timdbg.com/posts/dbgos-actor-model/",
-        "pubDate": "2026-12-04T12:13:36.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Package Conflict Management and Build System Documentation",
-        "link": "https://ziglang.org/devlog/2026/#2026-12-04",
-        "pubDate": "2026-12-04T21:50:51.000Z",
-        "feedId": "lobsters"
       }
     ]
   },
   "arstechnica": {
     "id": "arstechnica",
     "items": [
+      {
+        "title": "Prime Video drops Vought Rising trailer at CCXP Brazil",
+        "link": "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/",
+        "pubDate": "2026-12-06T17:29:12.000Z",
+        "feedId": "arstechnica"
+      },
+      {
+        "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
+        "link": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
+        "pubDate": "2026-12-06T12:15:42.000Z",
+        "feedId": "arstechnica"
+      },
       {
         "title": "US official: China tested a new kind of space weapon nobody else has",
         "link": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
@@ -269,24 +191,54 @@
         "link": "https://arstechnica.com/space/2026/12/rocket-report-iran-phones-a-friend-for-icbms-amazon-shores-up-launch-capacity/",
         "pubDate": "2026-12-04T16:16:49.000Z",
         "feedId": "arstechnica"
-      },
-      {
-        "title": "An unprecedented El Niño is making a bad climate situation worse",
-        "link": "https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027/",
-        "pubDate": "2026-12-04T14:59:01.000Z",
-        "feedId": "arstechnica"
-      },
-      {
-        "title": "Win hardware, collectibles, and more in the 2026 Ars Technica Charity Drive",
-        "link": "https://arstechnica.com/gaming/2026/12/win-hardware-collectibles-and-more-in-the-2026-ars-technica-charity-drive/",
-        "pubDate": "2026-12-04T12:00:10.000Z",
-        "feedId": "arstechnica"
       }
     ]
   },
   "axios": {
     "id": "axios",
     "items": [
+      {
+        "title": "Chuck Schumer won't seek reelection in 2028",
+        "link": "https://www.axios.com/2026/12/06/chuck-schumer-retire-2028",
+        "pubDate": "2026-12-06T18:08:12.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "Scoop: White House warns Venezuela's Machado not to interfere with oil deals",
+        "link": "https://www.axios.com/2026/12/06/white-house-venezuela-machado-oil",
+        "pubDate": "2026-12-06T14:42:11.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "Exclusive: The NSA's secret scramble to slow down AI",
+        "link": "https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models",
+        "pubDate": "2026-12-06T14:10:36.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "Behind the Curtain: Two lame ducks",
+        "link": "https://www.axios.com/2026/12/06/schumer-trump-lame-duck",
+        "pubDate": "2026-12-06T14:07:10.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "How Vance will play his cards in the run-up to 2028",
+        "link": "https://www.axios.com/2026/12/06/vance-strategy-2028-trump",
+        "pubDate": "2026-12-06T14:02:17.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "AI's growing \"cry wolf\" problem strikes again as encryption fears spark $200B crypto rout",
+        "link": "https://www.axios.com/2026/12/06/ai-encryption-scare-crypto-market-panic",
+        "pubDate": "2026-12-06T14:00:07.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "Advent calendar craze takes over social media, holiday shopping",
+        "link": "https://www.axios.com/2026/12/06/advent-calendar-viral-videos-beauty",
+        "pubDate": "2026-12-06T11:00:13.000Z",
+        "feedId": "axios"
+      },
       {
         "title": "U.S. military executes Fort Hood shooter by firing squad",
         "link": "https://www.axios.com/2026/12/05/fort-hood-nidal-hasan-execution-firing-squad",
@@ -333,48 +285,6 @@
         "title": "Jeffries creates a kitchen Cabinet of close allies",
         "link": "https://www.axios.com/2026/12/04/jeffries-house-democrats-delbene-horsford-dccc",
         "pubDate": "2026-12-04T19:45:20.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Supreme Court clears way for first U.S. military execution in 65 years",
-        "link": "https://www.axios.com/2026/12/04/supreme-court-fort-hood-execution-nidal-hasan",
-        "pubDate": "2026-12-04T19:44:49.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "How one GOP senator got Trump to stop tilting at windmills",
-        "link": "https://www.axios.com/2026/12/04/shelly-moore-capito-trump-wind-windmills",
-        "pubDate": "2026-12-04T19:44:39.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Merz to tell Holocaust survivors he is \"deeply ashamed\" of rising antisemitism in Germany",
-        "link": "https://www.axios.com/2026/12/04/friedrich-merz-ashamed-antisemitism-germany",
-        "pubDate": "2026-12-04T19:42:10.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Exclusive: Dan Holler, Rubio's \"indispensable\" adviser, leaving State Dept.",
-        "link": "https://www.axios.com/2026/12/04/marco-rubio-state-department-dan-holler",
-        "pubDate": "2026-12-04T19:26:20.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Trump can proceed with Kennedy Center closure — but not its renaming",
-        "link": "https://www.axios.com/2026/12/04/trump-kennedy-center-two-year-closure",
-        "pubDate": "2026-12-04T19:24:37.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Trump critic John Bolton gets six months behind bars",
-        "link": "https://www.axios.com/2026/12/04/john-bolton-sentenced-six-months-classified-information",
-        "pubDate": "2026-12-04T18:59:21.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Scoop: Vance meets Qatari, Emirati officials to coordinate Iran outreach",
-        "link": "https://www.axios.com/2026/12/04/vance-qatar-uae-mediate-iran-war",
-        "pubDate": "2026-12-04T18:30:04.000Z",
         "feedId": "axios"
       }
     ]
