@@ -3,7 +3,61 @@
     "id": "hn",
     "items": [
       {
-        "title": "21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets",
+        "title": "Ten years ago I asked HN for help",
+        "link": "https://news.ycombinator.com/item?id=50805617",
+        "pubDate": "2026-12-08T08:17:34.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Zeit AI (YC S24) is hiring a product engineer (London)",
+        "link": "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593",
+        "pubDate": "2026-12-08T07:00:38.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+        "link": "https://zhoujingyu.com/nedo/",
+        "pubDate": "2026-12-08T02:03:23.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+        "link": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+        "pubDate": "2026-12-08T01:43:08.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Finding a zero-day RCE in Zoom's custom video codec",
+        "link": "https://mrbruh.com/zoom/",
+        "pubDate": "2026-12-08T01:32:55.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Beyond the Theorem Economy",
+        "link": "https://davidbessis.substack.com/p/beyond-the-theorem-economy",
+        "pubDate": "2026-12-07T23:56:19.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "The life and times of \"Colorless green ideas sleep furiously\"",
+        "link": "https://thereader.mitpress.mit.edu/the-life-and-times-of-colorless-green-ideas-sleep-furiously/",
+        "pubDate": "2026-12-07T23:50:44.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Let's Make a Theremin",
+        "link": "https://blog.coredump.cx/p/lets-make-a-theremin",
+        "pubDate": "2026-12-07T23:45:13.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+        "link": "https://twitter.com/__alpoge__/status/2130080183470411888",
+        "pubDate": "2026-12-07T23:34:06.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
         "link": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
         "pubDate": "2026-12-07T21:20:41.000Z",
         "feedId": "hn"
@@ -21,21 +75,9 @@
         "feedId": "hn"
       },
       {
-        "title": "Disruption with GitHub Actions",
-        "link": "https://www.githubstatus.com/incidents/53t083fsgv4t",
-        "pubDate": "2026-12-07T19:30:37.000Z",
-        "feedId": "hn"
-      },
-      {
         "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
         "link": "https://defyallchallenges.com/",
         "pubDate": "2026-12-07T19:11:24.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Show HN: A map of where your savings would last a lifetime",
-        "link": "https://wheretoretire.app",
-        "pubDate": "2026-12-07T18:50:29.000Z",
         "feedId": "hn"
       },
       {
@@ -45,51 +87,9 @@
         "feedId": "hn"
       },
       {
-        "title": "Ask HN: Is Learning a Waste of Time?",
+        "title": "Ask HN: Is learning a waste of time?",
         "link": "https://news.ycombinator.com/item?id=50797973",
         "pubDate": "2026-12-07T17:37:36.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Converge (YC S23) is hiring a product engineer (NYC)",
-        "link": "https://www.runconverge.com/careers/product-engineer",
-        "pubDate": "2026-12-07T17:01:25.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "They are vibecoding in the field",
-        "link": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
-        "pubDate": "2026-12-07T17:00:54.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "GitHub needs collective moderation primitives",
-        "link": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
-        "pubDate": "2026-12-07T16:54:26.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Small acts of kindness matter more than you think (2023)",
-        "link": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
-        "pubDate": "2026-12-07T16:44:34.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Exit Signs: A Deep Dive into the Backhaul Infrastructure of Residential Proxies",
-        "link": "https://arxiv.org/abs/2612.07426",
-        "pubDate": "2026-12-07T16:26:54.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
-        "link": "https://news.ycombinator.com/item?id=50796504",
-        "pubDate": "2026-12-07T15:39:06.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Lawmakers Probe Data Security at ID Verification Firms",
-        "link": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
-        "pubDate": "2026-12-07T15:19:41.000Z",
         "feedId": "hn"
       }
     ]
@@ -97,18 +97,6 @@
   "lobsters": {
     "id": "lobsters",
     "items": [
-      {
-        "title": "Sans AI reads fine to AI. It doesn't read at all to me",
-        "link": "https://xogium.me/sans-ai-reads-fine-to-ai",
-        "pubDate": "2026-12-07T13:32:28.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Economics be damned",
-        "link": "https://blog.happyfellow.dev/economics-be-damned/",
-        "pubDate": "2026-12-07T11:00:16.000Z",
-        "feedId": "lobsters"
-      },
       {
         "title": "The Tech Stack for My First Book",
         "link": "https://refactoringenglish.com/blog/tech-stack-first-book/",
@@ -122,39 +110,27 @@
         "feedId": "lobsters"
       },
       {
-        "title": "Yes, P-256 is probably cooked",
-        "link": "https://www.int08h.com/post/how-cooked-are-your-keys/",
-        "pubDate": "2026-12-07T10:03:24.000Z",
+        "title": "Sans AI reads fine to AI. It doesn't read at all to me",
+        "link": "https://xogium.me/sans-ai-reads-fine-to-ai",
+        "pubDate": "2026-12-07T13:32:28.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "What are you doing this week?",
-        "link": "https://lobste.rs/s/31am7r/what_are_you_doing_this_week",
-        "pubDate": "2026-12-07T12:34:03.000Z",
+        "title": "Economics be damned",
+        "link": "https://blog.happyfellow.dev/economics-be-damned/",
+        "pubDate": "2026-12-07T11:00:16.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "Security incident follow-up",
-        "link": "https://hex.pm/blog/security-incident-follow-up",
-        "pubDate": "2026-12-07T16:25:49.000Z",
+        "title": "Finding a zero-day RCE in Zoom's custom video codec",
+        "link": "https://mrbruh.com/zoom/",
+        "pubDate": "2026-12-08T01:29:41.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "How I Found an RCE on www.google.com",
-        "link": "https://simonkoeck.com/writeups/google-formbox-django-template-rce",
-        "pubDate": "2026-12-07T11:58:00.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "GitHub needs collective moderation primitives",
-        "link": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
-        "pubDate": "2026-12-07T17:28:30.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "The CertiRocq Verified Compiler",
-        "link": "https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler/",
-        "pubDate": "2026-12-07T14:08:49.000Z",
+        "title": "Gödel’s letter to von Neumann",
+        "link": "https://www.cs.cmu.edu/~cdm/resources/GoedelvonNeumann.pdf",
+        "pubDate": "2026-12-08T03:14:49.000Z",
         "feedId": "lobsters"
       },
       {
@@ -170,21 +146,45 @@
         "feedId": "lobsters"
       },
       {
-        "title": "Using 4016017 threads and asynchronous exceptions to solve AoC1.1",
-        "link": "https://alt-romes.github.io/posts/2026-12-03-using-4016017-threads-and-asynchronous-exceptions.html",
-        "pubDate": "2026-12-07T08:50:45.000Z",
+        "title": "Yes, P-256 is probably cooked",
+        "link": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+        "pubDate": "2026-12-07T10:03:24.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "What are the filter / map / reduce of error handling?",
-        "link": "https://ryelang.org/blog/posts/filter-map-reduce-of-error-handling/",
-        "pubDate": "2026-12-06T18:51:47.000Z",
+        "title": "Security incident follow-up",
+        "link": "https://hex.pm/blog/security-incident-follow-up",
+        "pubDate": "2026-12-07T16:25:49.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "The Last Human Release of SQLite",
-        "link": "https://hackernoon.com/the-last-human-release-of-sqlite",
-        "pubDate": "2026-12-06T21:35:36.000Z",
+        "title": "If you use Tokio, you should override the default allocator",
+        "link": "https://dial9-rs.github.io/blog/allocator-contention-in-a-tokio-service/",
+        "pubDate": "2026-12-07T22:33:54.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Playing Whack-a-Mole with Syslinux",
+        "link": "https://sigma-star.at/blog/2026/12/playing-whack-a-mole-with-syslinux/",
+        "pubDate": "2026-12-08T08:17:16.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "How to Stop Generic Type Explosion in Rust",
+        "link": "https://edvong.com/stop-generic-type-explosion/",
+        "pubDate": "2026-12-07T20:28:11.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "GitHub needs collective moderation primitives",
+        "link": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
+        "pubDate": "2026-12-07T17:28:30.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "What are you doing this week?",
+        "link": "https://lobste.rs/s/31am7r/what_are_you_doing_this_week",
+        "pubDate": "2026-12-07T12:34:03.000Z",
         "feedId": "lobsters"
       }
     ]
@@ -192,6 +192,12 @@
   "arstechnica": {
     "id": "arstechnica",
     "items": [
+      {
+        "title": "NASA's Roman telescope opens its eyes to an infinitude of galactic wonders",
+        "link": "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/",
+        "pubDate": "2026-12-08T02:25:21.000Z",
+        "feedId": "arstechnica"
+      },
       {
         "title": "Recovered files expose years of bar exam tampering in Arkansas",
         "link": "https://arstechnica.com/tech-policy/2026/12/shady-spreadsheets-altered-scantrons-arkansas-bar-exam-scandal-blows-wide-open/",
@@ -275,18 +281,18 @@
         "link": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
         "pubDate": "2026-12-06T12:15:42.000Z",
         "feedId": "arstechnica"
-      },
-      {
-        "title": "US official: China tested a new kind of space weapon nobody else has",
-        "link": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
-        "pubDate": "2026-12-05T20:24:32.000Z",
-        "feedId": "arstechnica"
       }
     ]
   },
   "axios": {
     "id": "axios",
     "items": [
+      {
+        "title": "Schumer's Project 2029",
+        "link": "https://www.axios.com/2026/12/08/schumer-trump-senate-project-2028",
+        "pubDate": "2026-12-08T00:31:01.000Z",
+        "feedId": "axios"
+      },
       {
         "title": "Netanyahu minister falsely claims imminent Iran strike amid government struggle",
         "link": "https://www.axios.com/2026/12/07/netanyahu-defense-minister-falsely-claims-iran-attack",
@@ -369,12 +375,6 @@
         "title": "Exclusive: The NSA's secret scramble to slow down AI",
         "link": "https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models",
         "pubDate": "2026-12-06T14:10:36.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Behind the Curtain: Two lame ducks",
-        "link": "https://www.axios.com/2026/12/06/schumer-trump-lame-duck",
-        "pubDate": "2026-12-06T14:07:10.000Z",
         "feedId": "axios"
       }
     ]
