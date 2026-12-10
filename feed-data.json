@@ -3,93 +3,93 @@
     "id": "hn",
     "items": [
       {
+        "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+        "link": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+        "pubDate": "2026-12-10T10:10:33.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Why Postgres synchronous replication doesn't have to cost 3x",
+        "link": "https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x",
+        "pubDate": "2026-12-10T10:04:07.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Apple tests locking iPhone apps over missed device payments",
+        "link": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/",
+        "pubDate": "2026-12-10T10:00:28.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Stolen ebike recovery, the FLIT way",
+        "link": "https://flit.bike/stolen-ebike-recovery-the-flit-way/",
+        "pubDate": "2026-12-10T09:37:38.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Ask HN: Where Is the AI Productivity?",
+        "link": "https://news.ycombinator.com/item?id=50835699",
+        "pubDate": "2026-12-10T09:25:20.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+        "link": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
+        "pubDate": "2026-12-10T08:34:00.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Simplefold2: Efficient Biomolecular Co-Folding with Transformers",
+        "link": "https://github.com/apple-aiml-research/ml-simplefold",
+        "pubDate": "2026-12-10T06:20:01.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Show HN: Ultra-wideband pt. 1 – how it works",
+        "link": "https://awill.co/uwb-pt1",
+        "pubDate": "2026-12-10T05:26:16.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Run iOS 27 as an App on Android",
+        "link": "https://github.com/tiann/iDroid",
+        "pubDate": "2026-12-10T04:39:10.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+        "link": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+        "pubDate": "2026-12-10T04:24:35.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+        "link": "https://github.com/facebookresearch/universal-brain",
+        "pubDate": "2026-12-10T02:39:35.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+        "link": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+        "pubDate": "2026-12-10T01:10:32.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Oil Wells Hidden in Plain Sight in L.A",
+        "link": "https://lamag.com/technology/hidden-oil-wells/",
+        "pubDate": "2026-12-10T00:34:37.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+        "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+        "pubDate": "2026-12-10T00:10:33.000Z",
+        "feedId": "hn"
+      },
+      {
         "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
         "link": "https://olo-desktop.com/",
         "pubDate": "2026-12-09T21:29:44.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "After Oakland installed classroom air purifiers, kids missed less school",
-        "link": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
-        "pubDate": "2026-12-09T21:16:45.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
-        "link": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
-        "pubDate": "2026-12-09T21:12:15.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Google Says 13 Quantum Computers Could Crack a Bitcoin Key in 21 Seconds",
-        "link": "https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds",
-        "pubDate": "2026-12-09T21:04:49.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "How much water and electricity does AI use?",
-        "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
-        "pubDate": "2026-12-09T21:02:22.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "ChatGPT flattering a 17-year-old for fantasizing about carrying out a shooting",
-        "link": "https://bsky.app/profile/lexmcmenamin.com/post/3n4asozutyc2l",
-        "pubDate": "2026-12-09T20:56:23.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Microsoft Patches 1,300 Flaws, Warns of Exchange Zero-Day",
-        "link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
-        "pubDate": "2026-12-09T20:34:25.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Plants That Live Off Fungi",
-        "link": "https://www.mushroom-appreciation.com/mycoheterotrophic-plants.html",
-        "pubDate": "2026-12-09T20:29:36.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
-        "link": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
-        "pubDate": "2026-12-09T19:55:07.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "GPUI Has Its Own Repository",
-        "link": "https://zed.dev/blog/gpui-own-repository",
-        "pubDate": "2026-12-09T19:05:35.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "France bill would jail Monero and crypto-mixer users for five years",
-        "link": "https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s",
-        "pubDate": "2026-12-09T18:48:27.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Anthropic CEO Approved Torrenting Pirated Books for AI Training",
-        "link": "https://twitter.com/i/trending/2130681329087906197",
-        "pubDate": "2026-12-09T18:43:50.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
-        "link": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
-        "pubDate": "2026-12-09T18:24:12.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Proofs for Free",
-        "link": "https://elm-lang.org/news/proofs-for-free",
-        "pubDate": "2026-12-09T18:22:51.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "The internet needs new locks. Don't let NSA pick them",
-        "link": "https://soghoian.net/blog/internet-needs-new-locks/",
-        "pubDate": "2026-12-09T18:16:47.000Z",
         "feedId": "hn"
       }
     ]
@@ -104,27 +104,45 @@
         "feedId": "lobsters"
       },
       {
-        "title": "What is your personal infosec setup?",
-        "link": "https://lobste.rs/s/l9iu1f/what_is_your_personal_infosec_setup",
-        "pubDate": "2026-12-09T10:38:00.000Z",
-        "feedId": "lobsters"
-      },
-      {
         "title": "Neovim 0.13: Multicursor, Remote-SSH, vim.async",
         "link": "https://neovim.io/news/release-0.13/",
         "pubDate": "2026-12-09T18:36:16.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "Installing NetBSD 11.1 on a HP Jornada 680 in 2026",
-        "link": "https://journal.bsd.cafe/2026/12/09/installing-netbsd-11-1-on-a-hp-jornada-680-in-2026/",
-        "pubDate": "2026-12-09T11:44:20.000Z",
+        "title": "This Month in Redox - November 2026",
+        "link": "https://www.redox-os.org/news/this-month-261130/",
+        "pubDate": "2026-12-10T04:19:40.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "Making rustc faster with TPDE",
-        "link": "https://technop.org/blog/tpde/",
-        "pubDate": "2026-12-08T23:03:28.000Z",
+        "title": "What is your personal infosec setup?",
+        "link": "https://lobste.rs/s/l9iu1f/what_is_your_personal_infosec_setup",
+        "pubDate": "2026-12-09T10:38:00.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Lobsters NYC Meetup on the 11th of December",
+        "link": "https://lobste.rs/s/s51rmb/lobsters_nyc_meetup_on_11th_december",
+        "pubDate": "2026-12-09T20:59:55.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Why UUIDs won't protect your secrets",
+        "link": "https://alexsci.com/blog/uuids-and-idor/",
+        "pubDate": "2026-12-09T22:17:42.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Building a home wifi router",
+        "link": "https://www.youtube.com/watch?v=XJ351LOvpf0",
+        "pubDate": "2026-12-09T20:51:04.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Installing NetBSD 11.1 on a HP Jornada 680 in 2026",
+        "link": "https://journal.bsd.cafe/2026/12/09/installing-netbsd-11-1-on-a-hp-jornada-680-in-2026/",
+        "pubDate": "2026-12-09T11:44:20.000Z",
         "feedId": "lobsters"
       },
       {
@@ -140,9 +158,21 @@
         "feedId": "lobsters"
       },
       {
-        "title": "Building a home wifi router",
-        "link": "https://www.youtube.com/watch?v=XJ351LOvpf0",
-        "pubDate": "2026-12-09T20:51:04.000Z",
+        "title": "Made by humans, for humans",
+        "link": "https://idlip.in/log/made-by-humans/",
+        "pubDate": "2026-12-10T05:38:23.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Making rustc faster with TPDE",
+        "link": "https://technop.org/blog/tpde/",
+        "pubDate": "2026-12-08T23:03:28.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "What type of UUID should I use? (2025)",
+        "link": "https://owl.billpg.com/what-type-of-uuid-should-i-use/",
+        "pubDate": "2026-12-09T22:11:29.000Z",
         "feedId": "lobsters"
       },
       {
@@ -152,39 +182,9 @@
         "feedId": "lobsters"
       },
       {
-        "title": "Lobsters NYC Meetup on the 11th of December",
-        "link": "https://lobste.rs/s/s51rmb/lobsters_nyc_meetup_on_11th_december",
-        "pubDate": "2026-12-09T20:59:55.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Zig, C, Rust and Go: Which One for Which Job",
-        "link": "https://www.mtsoukalos.eu/2026/12/zig-c-rust-and-go-which-one-for-which-job/",
-        "pubDate": "2026-12-08T18:09:06.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "NemesIIS: The Path to RCE in Microsoft IIS",
-        "link": "https://www.slcyber.io/research/nemesiis-writeup",
-        "pubDate": "2026-12-09T08:15:30.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Deriving Transducers",
-        "link": "https://jnkr.tech/blog/deriving-transducers",
-        "pubDate": "2026-12-09T15:39:34.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Who compiled the compiler? Verifying the OCaml bootstrap",
-        "link": "https://www.lexifi.com/blog/ocaml/ocaml-bootstrap-check/",
-        "pubDate": "2026-12-08T20:27:03.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Quantum attacks on elliptic curve cryptography within the block times of most cryptocurrencies",
-        "link": "https://arxiv.org/abs/2612.13694",
-        "pubDate": "2026-12-09T18:17:21.000Z",
+        "title": "GPUI Has Its Own Repository",
+        "link": "https://zed.dev/blog/gpui-own-repository",
+        "pubDate": "2026-12-10T09:30:05.000Z",
         "feedId": "lobsters"
       }
     ]
@@ -193,7 +193,19 @@
     "id": "arstechnica",
     "items": [
       {
-        "title": "Pediatricians say more babies should get extra measles shot as outbreaks rage",
+        "title": "NASA's Mars Odyssey orbiter runs out of fuel after 25 years",
+        "link": "https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/",
+        "pubDate": "2026-12-09T23:04:03.000Z",
+        "feedId": "arstechnica"
+      },
+      {
+        "title": "Microsoft finally addresses years of complaints about Windows Search",
+        "link": "https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search/",
+        "pubDate": "2026-12-09T22:18:23.000Z",
+        "feedId": "arstechnica"
+      },
+      {
+        "title": "US babies may need extra measles shot as virus runs wild, pediatricians say",
         "link": "https://arstechnica.com/health/2026/12/pediatricians-say-more-babies-should-get-extra-measles-shot-as-outbreaks-rage/",
         "pubDate": "2026-12-09T21:49:28.000Z",
         "feedId": "arstechnica"
@@ -269,24 +281,60 @@
         "link": "https://arstechnica.com/health/2026/12/man-lands-in-icu-after-eating-bear-meat-salad-riddled-with-sinister-worms/",
         "pubDate": "2026-12-08T23:27:28.000Z",
         "feedId": "arstechnica"
-      },
-      {
-        "title": "Outlook classic users will dodge a 2027 forced migration bullet",
-        "link": "https://arstechnica.com/gadgets/2026/12/classic-outlook-lives-on-as-microsoft-scraps-automatic-2027-migration/",
-        "pubDate": "2026-12-08T23:09:00.000Z",
-        "feedId": "arstechnica"
-      },
-      {
-        "title": "US government loosens block on wind power approvals",
-        "link": "https://arstechnica.com/science/2026/12/us-government-loosens-block-on-wind-power-approvals/",
-        "pubDate": "2026-12-08T20:14:43.000Z",
-        "feedId": "arstechnica"
       }
     ]
   },
   "axios": {
     "id": "axios",
     "items": [
+      {
+        "title": "Behind the Curtain: Unsafe AI houses",
+        "link": "https://www.axios.com/2026/12/10/ai-nsa-safety-offices",
+        "pubDate": "2026-12-10T10:45:33.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "The shrinking field of women White House contenders",
+        "link": "https://www.axios.com/2026/12/10/women-contenders-president-2028",
+        "pubDate": "2026-12-10T10:20:05.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "Eisenkot's incoming government vows major break from Netanyahu's policies",
+        "link": "https://www.axios.com/2026/12/10/eisenkot-israel-foreign-national-security-shifts",
+        "pubDate": "2026-12-10T10:15:05.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "House Democrats plot energy agenda after permitting split",
+        "link": "https://www.axios.com/2026/12/10/house-democrats-energy-agenda-permitting",
+        "pubDate": "2026-12-10T10:15:05.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "Scoop: Hidden AI hacking wave hits thousands, far exceeding public disclosures",
+        "link": "https://www.axios.com/2026/12/10/ai-hacking-wave-thousands-cyberattacks",
+        "pubDate": "2026-12-10T10:10:05.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "Thune's nightmare before Christmas",
+        "link": "https://www.axios.com/2026/12/10/thune-senate-government-shutdown-farm-bill-ndaa",
+        "pubDate": "2026-12-10T00:38:47.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "Nvidia just filed its delayed quarterly financial report",
+        "link": "https://www.axios.com/2026/12/09/nvidia-10q-earnings-filing-delayed",
+        "pubDate": "2026-12-09T21:59:35.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "Fed raises rates, sees more to come in '27",
+        "link": "https://www.axios.com/2026/12/09/fed-rates-warsh-trump",
+        "pubDate": "2026-12-09T21:45:42.000Z",
+        "feedId": "axios"
+      },
       {
         "title": "Rubio defends Trump's Venezuela oil deals",
         "link": "https://www.axios.com/2026/12/09/rubio-trump-venezuela-oil-deals-democratic-elections",
@@ -328,60 +376,18 @@
         "link": "https://www.axios.com/2026/12/09/nvidia-huang-crisis-stock",
         "pubDate": "2026-12-09T10:15:05.000Z",
         "feedId": "axios"
-      },
-      {
-        "title": "Exclusive: The Trump administration is recruiting AI engineers to defend federal systems",
-        "link": "https://www.axios.com/2026/12/09/us-tech-force-ai-cybersecurity-engineers",
-        "pubDate": "2026-12-09T10:00:06.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Inside San Francisco's twin feelings of AI awe and dread as a city living years in the future",
-        "link": "https://www.axios.com/2026/12/09/san-francisco-ai-boom-awe-dread",
-        "pubDate": "2026-12-09T10:00:06.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "PIPs for Congress: Senate GOP raises the bar for 2028",
-        "link": "https://www.axios.com/2026/12/09/senate-republicans-moreno-nrsc-2028",
-        "pubDate": "2026-12-09T00:29:22.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "House Democrats' generational revolt puts committee term limits within reach",
-        "link": "https://www.axios.com/2026/12/08/house-democrats-committee-term-limits-jeffries",
-        "pubDate": "2026-12-08T23:48:10.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Supreme Court weighs the future of citizenship-related voter purges",
-        "link": "https://www.axios.com/2026/12/08/supreme-court-voter-roll-purges-citizenship-arizona",
-        "pubDate": "2026-12-08T20:24:38.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Trump's communications director to leave White House in new year",
-        "link": "https://www.axios.com/2026/12/08/steven-cheung-leaving-trump-white-house",
-        "pubDate": "2026-12-08T20:07:35.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Why AOC passed on a run for the White House",
-        "link": "https://www.axios.com/2026/12/08/aoc-decision-why-white-house-2028",
-        "pubDate": "2026-12-08T20:00:03.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "\"Ray guns,\" Salem witch trials and a mocking happy hour: GOP's Havana syndrome report",
-        "link": "https://www.axios.com/2026/12/08/havana-syndrome-cia-cover-up-house-gop-report",
-        "pubDate": "2026-12-08T19:22:30.000Z",
-        "feedId": "axios"
       }
     ]
   },
   "longreads": {
     "id": "longreads",
     "items": [
+      {
+        "title": "A Year in Reading: Navigating the Uncanny",
+        "link": "https://longreads.com/2026/12/10/navigating-the-uncanny/",
+        "pubDate": "2026-12-10T11:00:00.000Z",
+        "feedId": "longreads"
+      },
       {
         "title": "What Can We Learn From the Absurdity of Boltzmann Brains?",
         "link": "https://longreads.com/2026/12/09/boltzmann-brains-quanta/",
@@ -464,12 +470,6 @@
         "title": "Endurance Athletes and the Myth of the Invincible Heart",
         "link": "https://longreads.com/2026/12/03/endurance-athletes-cardiac-outside/",
         "pubDate": "2026-12-03T17:52:38.000Z",
-        "feedId": "longreads"
-      },
-      {
-        "title": "Love, Loss, and Living it Up With the Winter Texans",
-        "link": "https://longreads.com/2026/12/03/winter-texans/",
-        "pubDate": "2026-12-03T16:49:19.000Z",
         "feedId": "longreads"
       }
     ]
