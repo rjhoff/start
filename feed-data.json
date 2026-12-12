@@ -3,6 +3,66 @@
     "id": "hn",
     "items": [
       {
+        "title": "Show HN: Building a Peer to Peer \"Internet\"",
+        "link": "https://github.com/plainprince/pwb",
+        "pubDate": "2026-12-12T10:35:10.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage",
+        "link": "https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/",
+        "pubDate": "2026-12-12T10:20:18.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "One-shot fifteen minute game creation as an AI benchmark",
+        "link": "https://news.ycombinator.com/item?id=50864361",
+        "pubDate": "2026-12-12T10:19:00.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Search smuggling: AI rigs its research to prove its point",
+        "link": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+        "pubDate": "2026-12-12T06:09:21.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Notes on the TRACE Act",
+        "link": "https://neilmacintyre.com/posts/trace-act/",
+        "pubDate": "2026-12-12T05:16:54.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
+        "link": "https://rdui.app",
+        "pubDate": "2026-12-12T03:38:42.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+        "link": "https://eraofai.org/",
+        "pubDate": "2026-12-12T01:34:36.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "How Diplomats See the World",
+        "link": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+        "pubDate": "2026-12-12T01:09:04.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "What's new in TensorFlow 2.22",
+        "link": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
+        "pubDate": "2026-12-11T23:26:07.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Cosmopolitan v5.0",
+        "link": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+        "pubDate": "2026-12-11T23:10:41.000Z",
+        "feedId": "hn"
+      },
+      {
         "title": "Detecting unreported random number generation in scientific papers",
         "link": "https://moreisdifferent.blog/p/detecting-random-number-generator",
         "pubDate": "2026-12-11T21:40:53.000Z",
@@ -15,81 +75,21 @@
         "feedId": "hn"
       },
       {
-        "title": "A Kind Thing More People Should Do",
+        "title": "A kind thing more people should do",
         "link": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/",
         "pubDate": "2026-12-11T21:23:24.000Z",
         "feedId": "hn"
       },
       {
-        "title": "OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost/Task",
+        "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
         "link": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
         "pubDate": "2026-12-11T21:12:51.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "IBM banning communications about HashiCorp incident",
-        "link": "https://twitter.com/GergelyOrosz/status/2131474363119800642",
-        "pubDate": "2026-12-11T20:17:24.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Designing fault-tolerant industrial networks: Lessons learned the hard way",
-        "link": "https://iiotjob.com/blog/designing-fault-tolerant-industrial-networks-lessons-only-senior-engineers-learn",
-        "pubDate": "2026-12-11T19:56:12.000Z",
         "feedId": "hn"
       },
       {
         "title": "GPT-6.3 Astra",
         "link": "https://openai.com/index/introducing-gpt-6-3-astra/",
         "pubDate": "2026-12-11T18:57:48.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Jank is being renamed to ClojureNative",
-        "link": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
-        "pubDate": "2026-12-11T18:53:40.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "What insurance claims say about Waymo safety",
-        "link": "https://www.swissre.com/reinsurance/insights/waymo-safety.html",
-        "pubDate": "2026-12-11T18:51:46.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards",
-        "link": "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/",
-        "pubDate": "2026-12-11T18:23:01.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
-        "link": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
-        "pubDate": "2026-12-11T18:09:45.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Crush v1.0.0",
-        "link": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
-        "pubDate": "2026-12-11T18:05:42.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Lean is cool, but have you heard of Dafny?",
-        "link": "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
-        "pubDate": "2026-12-11T17:42:32.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Secret Squares: Why Do Quadratic Forms Rule Physics?",
-        "link": "https://galileo-unbound.blog/2026/12/02/secret-squares-why-do-quadratic-forms-rule-physics/",
-        "pubDate": "2026-12-11T17:36:09.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-        "link": "https://arxiv.org/abs/2509.24372",
-        "pubDate": "2026-12-11T17:12:56.000Z",
         "feedId": "hn"
       }
     ]
@@ -101,6 +101,30 @@
         "title": "jank is being renamed to ClojureNative",
         "link": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
         "pubDate": "2026-12-11T18:09:58.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Hundreds of papers report randomly generated numbers as data",
+        "link": "https://blacklight.science/posts/papers-report-rng-data",
+        "pubDate": "2026-12-11T23:37:49.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Zellij: Our position on Rex and Superlogical",
+        "link": "https://zellij.dev/news/rex-closed-source",
+        "pubDate": "2026-12-12T02:55:44.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Skyrocketing hardware costs: What this means for the Wikimedia communities in 2027 and beyond",
+        "link": "https://diff.wikimedia.org/2026/12/11/skyrocketing-hardware-costs-what-this-means-for-the-wikimedia-communities-in-2027-and-beyond/",
+        "pubDate": "2026-12-12T09:20:25.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Sony's Camera BootROM Backdoor",
+        "link": "https://www.da.vidbuchanan.co.uk/blog/sony-backdoor.html",
+        "pubDate": "2026-12-11T16:46:39.000Z",
         "feedId": "lobsters"
       },
       {
@@ -116,45 +140,9 @@
         "feedId": "lobsters"
       },
       {
-        "title": "Why write engineering blog posts?",
-        "link": "https://writethatblog.substack.com/p/why-write-engineering-blog-posts",
-        "pubDate": "2026-12-11T13:12:56.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Sony's Camera BootROM Backdoor",
-        "link": "https://www.da.vidbuchanan.co.uk/blog/sony-backdoor.html",
-        "pubDate": "2026-12-11T16:46:39.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "A 10x faster Hebrew Date algorithm",
-        "link": "https://www.benjoffe.com/fast-hebrew-date",
-        "pubDate": "2026-12-10T21:14:46.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Inko 0.22.0 released",
-        "link": "https://inko-lang.org/news/inko-0-22-0-released/",
-        "pubDate": "2026-12-11T14:35:35.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "GitLab Pushes a Prompt Injection to Every Instance",
-        "link": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
-        "pubDate": "2026-12-11T04:04:41.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Formal Methods Theater",
-        "link": "https://buttondown.com/hillelwayne/archive/formal-methods-theater/",
-        "pubDate": "2026-12-11T01:32:30.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards",
-        "link": "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/",
-        "pubDate": "2026-12-11T19:32:09.000Z",
+        "title": "An Agreement with André, and What's Next",
+        "link": "https://rubycentral.org/news/an-agreement-and-whats-next/",
+        "pubDate": "2026-12-12T00:09:42.000Z",
         "feedId": "lobsters"
       },
       {
@@ -164,27 +152,39 @@
         "feedId": "lobsters"
       },
       {
-        "title": "What are you doing this weekend?",
-        "link": "https://lobste.rs/s/ckfnrp/what_are_you_doing_this_weekend",
-        "pubDate": "2026-12-11T09:42:29.000Z",
+        "title": "Why write engineering blog posts?",
+        "link": "https://writethatblog.substack.com/p/why-write-engineering-blog-posts",
+        "pubDate": "2026-12-11T13:12:56.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "Austin, TX Lobsters meetup?",
-        "link": "https://lobste.rs/s/wd9tvg/austin_tx_lobsters_meetup",
-        "pubDate": "2026-12-11T07:02:27.000Z",
+        "title": "Inko 0.22.0 released",
+        "link": "https://inko-lang.org/news/inko-0-22-0-released/",
+        "pubDate": "2026-12-11T14:35:35.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "The x86-64 levels do not match the hardware",
-        "link": "https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/",
-        "pubDate": "2026-12-10T17:56:27.000Z",
+        "title": "L4 In Small Pieces",
+        "link": "https://tk.inc/blog/l4-in-small-pieces/",
+        "pubDate": "2026-12-12T02:02:12.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "God Mode at the Border: Compromising Global Passport, Visa, and Immigration Systems",
-        "link": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
-        "pubDate": "2026-12-10T19:51:39.000Z",
+        "title": "Portable Markdown – a PDF alternative",
+        "link": "https://portablemarkdown.com",
+        "pubDate": "2026-12-11T21:33:11.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "A Subexponential Time Algorithm for Elliptic Curve Discrete Logarithm",
+        "link": "https://eprint.iacr.org/2026/3187",
+        "pubDate": "2026-12-12T00:24:54.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Formal Methods Theater",
+        "link": "https://buttondown.com/hillelwayne/archive/formal-methods-theater/",
+        "pubDate": "2026-12-11T01:32:30.000Z",
         "feedId": "lobsters"
       }
     ]
@@ -193,7 +193,13 @@
     "id": "arstechnica",
     "items": [
       {
-        "title": "Report: Healthcare CEOs made $17M on average last year, a 19% increase",
+        "title": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing",
+        "link": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/",
+        "pubDate": "2026-12-12T11:00:57.000Z",
+        "feedId": "arstechnica"
+      },
+      {
+        "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B: Report",
         "link": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
         "pubDate": "2026-12-11T22:44:19.000Z",
         "feedId": "arstechnica"
@@ -275,18 +281,18 @@
         "link": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/",
         "pubDate": "2026-12-11T11:00:59.000Z",
         "feedId": "arstechnica"
-      },
-      {
-        "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
-        "link": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
-        "pubDate": "2026-12-10T22:31:22.000Z",
-        "feedId": "arstechnica"
       }
     ]
   },
   "axios": {
     "id": "axios",
     "items": [
+      {
+        "title": "AI-fueled chaos marches into everyday life",
+        "link": "https://www.axios.com/2026/12/12/ai-cyberattacks-daily-life",
+        "pubDate": "2026-12-12T11:00:05.000Z",
+        "feedId": "axios"
+      },
       {
         "title": "Congress suddenly wants to clean up its own act",
         "link": "https://www.axios.com/2026/12/11/congress-term-limits-stock-trading-age",
@@ -369,12 +375,6 @@
         "title": "Eisenkot unseats Netanyahu to become Israeli prime minister",
         "link": "https://www.axios.com/2026/12/10/israel-eisenkot-new-government-sworn-in",
         "pubDate": "2026-12-10T22:22:52.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "GOP revolt stymies Mike Johnson's final legislative push",
-        "link": "https://www.axios.com/2026/12/10/mike-johnson-house-republicans-revolt-college-sports-fisa",
-        "pubDate": "2026-12-10T21:25:14.000Z",
         "feedId": "axios"
       }
     ]
