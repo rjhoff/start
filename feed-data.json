@@ -3,15 +3,81 @@
     "id": "hn",
     "items": [
       {
-        "title": "Way faster lossless compression with LLMs",
-        "link": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
-        "pubDate": "2026-12-16T01:42:12.000Z",
+        "title": "Decoupling the Unix Dynamic Linker from the C Library",
+        "link": "https://arxiv.org/abs/2612.23815",
+        "pubDate": "2026-12-16T14:01:47.000Z",
         "feedId": "hn"
       },
       {
-        "title": "Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out",
-        "link": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
-        "pubDate": "2026-12-16T01:02:34.000Z",
+        "title": "Lutnick Demanded a 15% Stake in Samsung Before Last Year's U.S.-S.Korea Summit",
+        "link": "https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b",
+        "pubDate": "2026-12-16T12:26:54.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
+        "link": "https://blog.ui.com/article/introducing-unifi-remote",
+        "pubDate": "2026-12-16T12:02:30.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "TrueVault (YC W14) Is Hiring an AE and a Customer Success Engineer",
+        "link": "https://www.ycombinator.com/companies/truevault",
+        "pubDate": "2026-12-16T12:00:12.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Pwned Rewind: Your Data Breach History in Review",
+        "link": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
+        "pubDate": "2026-12-16T10:19:51.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+        "link": "https://cloud-lab-lovis.vercel.app",
+        "pubDate": "2026-12-16T10:14:21.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
+        "link": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
+        "pubDate": "2026-12-16T09:15:56.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "North Korea behind 83% of global crypto theft in 2026, report says",
+        "link": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/",
+        "pubDate": "2026-12-16T09:09:48.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "I figured out how to handle cell phones in my classroom",
+        "link": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
+        "pubDate": "2026-12-16T04:54:00.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound",
+        "link": "https://sparkyniner.github.io/undertone/",
+        "pubDate": "2026-12-16T04:43:43.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
+        "link": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
+        "pubDate": "2026-12-16T03:48:24.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "AI attack tools are making margin calls on tech debt",
+        "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+        "pubDate": "2026-12-16T03:26:39.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Way faster lossless compression with LLMs",
+        "link": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+        "pubDate": "2026-12-16T01:42:12.000Z",
         "feedId": "hn"
       },
       {
@@ -25,78 +91,18 @@
         "link": "https://www.youtube.com/watch?v=1Lka-hNXP74",
         "pubDate": "2026-12-16T00:26:59.000Z",
         "feedId": "hn"
-      },
-      {
-        "title": "Hospital closures cut patient mortality by shifting patients to better hospitals",
-        "link": "https://www.aeaweb.org/articles?id=10.1257/aer.20231366",
-        "pubDate": "2026-12-16T00:03:43.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Gemini Decision 2",
-        "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-        "pubDate": "2026-12-15T22:07:20.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "AI was cheap until we couldn't work without it",
-        "link": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
-        "pubDate": "2026-12-15T21:57:34.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Statement on Blacklight Findings",
-        "link": "https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/",
-        "pubDate": "2026-12-15T21:21:36.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Ask HN: Is Hacker News getting slower?",
-        "link": "https://news.ycombinator.com/item?id=50910683",
-        "pubDate": "2026-12-15T21:02:43.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
-        "link": "https://www.health100.com/phr_privacy_policy",
-        "pubDate": "2026-12-15T20:48:44.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Cornell-born detector that sees atoms now on the market",
-        "link": "https://news.cornell.edu/stories/2026/11/cornell-born-detector-sees-atoms-now-market",
-        "pubDate": "2026-12-15T20:34:56.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "OpenPilot 1.0",
-        "link": "https://blog.comma.ai/openpilot1.0/",
-        "pubDate": "2026-12-15T19:14:36.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Lyria 4: Evolving music generation into co-production",
-        "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
-        "pubDate": "2026-12-15T18:36:08.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Ask HN: Are you using your co-workers vibecoded tools?",
-        "link": "https://news.ycombinator.com/item?id=50908326",
-        "pubDate": "2026-12-15T18:02:09.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Fibmalloc, the new fastest general-purpose memory allocator",
-        "link": "https://github.com/rfgplk/fibmalloc",
-        "pubDate": "2026-12-15T17:26:23.000Z",
-        "feedId": "hn"
       }
     ]
   },
   "lobsters": {
     "id": "lobsters",
     "items": [
+      {
+        "title": "Even old CPUs are fast. Stop assuming cryptography is expensive",
+        "link": "https://xpil.eu/even-old-cpus-are-fast-stop-assuming-cryptography-is-expensive/",
+        "pubDate": "2026-12-16T09:04:45.000Z",
+        "feedId": "lobsters"
+      },
       {
         "title": "MNT Research: AI Policy",
         "link": "https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html",
@@ -107,6 +113,24 @@
         "title": "NeonTerm - A new terminal emulator for DOS, with support for Unicode",
         "link": "https://luke8086.dev/neonterm/",
         "pubDate": "2026-12-15T17:59:09.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "The one ring",
+        "link": "https://joeyh.name/blog/entry/the_one_ring/",
+        "pubDate": "2026-12-15T23:31:22.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "When OCaml can be \"faster\" than C in another virtual memory space",
+        "link": "https://blog.robur.coop/articles/2026-12-14-mnet-offload.html",
+        "pubDate": "2026-12-16T11:27:40.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Realtime Linux Beyond PREEMPT_RT: A Gentle Introduction to Xenomai",
+        "link": "https://sigma-star.at/blog/2026/12/xenomai-intro/",
+        "pubDate": "2026-12-16T12:55:53.000Z",
         "feedId": "lobsters"
       },
       {
@@ -134,6 +158,18 @@
         "feedId": "lobsters"
       },
       {
+        "title": "Open Source, Inc: The World's Largest Company Doesn't Even Exist",
+        "link": "https://maevyn.codes/open-source-inc",
+        "pubDate": "2026-12-15T21:25:31.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Rewriting Paperback in Rust, mostly by hand",
+        "link": "https://quin.fyi/posts/paperback-rust.html",
+        "pubDate": "2026-12-16T11:11:30.000Z",
+        "feedId": "lobsters"
+      },
+      {
         "title": "I Already Had OpenSSH",
         "link": "https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/",
         "pubDate": "2026-12-15T09:23:00.000Z",
@@ -146,45 +182,9 @@
         "feedId": "lobsters"
       },
       {
-        "title": "T+973 by p01",
-        "link": "http://www.p01.org/T%2B973/",
-        "pubDate": "2026-12-15T18:09:15.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "No home",
-        "link": "https://ethanmarcotte.com/wrote/no-home/",
-        "pubDate": "2026-12-14T13:24:54.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Better Software Conference 2026",
-        "link": "https://bettersoftwareconference.com",
-        "pubDate": "2026-12-15T14:28:57.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "PSA: Upcoming changes to default text format in Qt",
-        "link": "https://www.qt.io/blog/psa-upcoming-changes-to-default-text-format-in-qt",
-        "pubDate": "2026-12-15T13:58:30.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Fast Software Rendered 3D Graphics in an Interpreted Language",
-        "link": "https://pointersgonewild.com/2026-12-15-fast-software-rendered-3d-graphics-in-an-interpreted-language/",
-        "pubDate": "2026-12-15T14:53:50.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Haiku Activity & Contract Report, November 2026",
-        "link": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026/",
-        "pubDate": "2026-12-14T23:59:53.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "apfmt: A Pretty Expressive Rust formatter",
-        "link": "https://spirali.github.io/blog/apfmt/",
-        "pubDate": "2026-12-15T02:49:59.000Z",
+        "title": "Subexponential L[1/2, sqrt(12)] Elliptic Curve Discrete Logarithms",
+        "link": "https://hexagonmath.org/pdf/2612.02490v1",
+        "pubDate": "2026-12-16T12:11:31.000Z",
         "feedId": "lobsters"
       }
     ]
@@ -192,6 +192,18 @@
   "arstechnica": {
     "id": "arstechnica",
     "items": [
+      {
+        "title": "Everyone's pivoting to military space—except this deep space startup",
+        "link": "https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/",
+        "pubDate": "2026-12-16T14:43:16.000Z",
+        "feedId": "arstechnica"
+      },
+      {
+        "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+        "link": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+        "pubDate": "2026-12-16T12:15:53.000Z",
+        "feedId": "arstechnica"
+      },
       {
         "title": "FDA approves unproven blood test for multiple cancers; experts wary",
         "link": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/",
@@ -269,24 +281,60 @@
         "link": "https://arstechnica.com/tech-policy/2026/12/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country/",
         "pubDate": "2026-12-14T21:18:21.000Z",
         "feedId": "arstechnica"
-      },
-      {
-        "title": "R.I.P. Lee Majors: Remembering our Six Million Dollar Man",
-        "link": "https://arstechnica.com/culture/2026/12/r-i-p-lee-majors-remembering-our-six-million-dollar-man/",
-        "pubDate": "2026-12-14T21:00:25.000Z",
-        "feedId": "arstechnica"
-      },
-      {
-        "title": "The looming shortage of astronaut transportation is no longer theoretical",
-        "link": "https://arstechnica.com/space/2026/12/two-of-nasas-next-three-private-astronaut-missions-have-no-ride-to-space/",
-        "pubDate": "2026-12-14T20:12:41.000Z",
-        "feedId": "arstechnica"
       }
     ]
   },
   "axios": {
     "id": "axios",
     "items": [
+      {
+        "title": "SCOTUS takes up Trump's bid to overturn E. Jean Carroll defamation judgment",
+        "link": "https://www.axios.com/2026/12/16/supreme-court-trump-e-jean-carroll-appeal",
+        "pubDate": "2026-12-16T15:03:48.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "States sue OpenAI, Anthropic, other labs to halt frontier AI development",
+        "link": "https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai",
+        "pubDate": "2026-12-16T13:08:09.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "Exclusive: GOP should embrace enhanced Obamacare subsidies, Trump pollster finds",
+        "link": "https://www.axios.com/2026/12/16/trump-pollster-obamacare-subsidies-republicans",
+        "pubDate": "2026-12-16T10:30:06.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "Exclusive: The hidden weak link in AI encryption upgrades",
+        "link": "https://www.axios.com/2026/12/16/ai-encryption-weak-link-software-vendors",
+        "pubDate": "2026-12-16T10:20:19.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "AI's \"beat China\" doctrine is starting to crack as the U.S. lead widens",
+        "link": "https://www.axios.com/2026/12/16/china-ai-race-superintelligence-safety",
+        "pubDate": "2026-12-16T10:00:07.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "Exclusive: Sen. Mark Warner plans a 60-day \"AI sprint\" as new Senate Intel chair",
+        "link": "https://www.axios.com/2026/12/16/mark-warner-senate-intelligence-ai-review-41",
+        "pubDate": "2026-12-16T10:00:06.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "Bonus scrooges: Holiday payouts shrink amid a tougher job market",
+        "link": "https://www.axios.com/2026/12/16/holiday-bonus-christmas-pay",
+        "pubDate": "2026-12-16T10:00:06.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "Historic majority of Americans back government-run health care",
+        "link": "https://www.axios.com/2026/12/16/gallup-poll-government-run-health-care-majority-2026",
+        "pubDate": "2026-12-16T09:01:05.000Z",
+        "feedId": "axios"
+      },
       {
         "title": "\"Gazillion dollar question\": Inside Dems' messy fight over who will write the rules on AI",
         "link": "https://www.axios.com/2026/12/16/ai-house-democrats-select-committee-jeffries",
@@ -328,60 +376,30 @@
         "link": "https://www.axios.com/2026/12/15/democrats-epstein-files-trump-roadmap",
         "pubDate": "2026-12-15T15:35:23.000Z",
         "feedId": "axios"
-      },
-      {
-        "title": "Judge tosses charges against James Comey",
-        "link": "https://www.axios.com/2026/12/14/james-comey-charges-tossed-judge",
-        "pubDate": "2026-12-15T13:14:04.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Exclusive: OpenAI pitches new federal, global AI agencies",
-        "link": "https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies",
-        "pubDate": "2026-12-15T11:22:33.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "The Affordable Care Act exchanges are shrinking",
-        "link": "https://www.axios.com/2026/12/15/affordable-care-act-exchanges-shrinking",
-        "pubDate": "2026-12-15T10:30:05.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "The deputy UN ambassador giving Trump a \"headache\"",
-        "link": "https://www.axios.com/2026/12/15/un-deputy-ambassador-trump",
-        "pubDate": "2026-12-15T10:10:07.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "My first day with Skydive — and the future of computing",
-        "link": "https://www.axios.com/2026/12/15/openai-skydive-review-future-computing",
-        "pubDate": "2026-12-15T10:00:08.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Scoop: House Democrats lobby Jeffries for Slotkin's proposed AI select committee",
-        "link": "https://www.axios.com/2026/12/15/jeffries-letter-ai-select-committee-slotkin-house",
-        "pubDate": "2026-12-15T01:11:18.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "AI anxiety defines 2026's words of the year",
-        "link": "https://www.axios.com/2026/12/14/ai-human-words-of-the-year",
-        "pubDate": "2026-12-14T17:49:33.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Trump: Putin agrees to extend holiday ceasefire with Ukraine",
-        "link": "https://www.axios.com/2026/12/14/ukraine-war-ceasefire-putin-zelensky-trump",
-        "pubDate": "2026-12-14T17:25:20.000Z",
-        "feedId": "axios"
       }
     ]
   },
   "longreads": {
     "id": "longreads",
     "items": [
+      {
+        "title": "Past Imperfect",
+        "link": "https://longreads.com/2026/12/16/past-storytelling-yiyun-li/",
+        "pubDate": "2026-12-16T12:00:00.000Z",
+        "feedId": "longreads"
+      },
+      {
+        "title": "When the Miracle Arrives",
+        "link": "https://longreads.com/2026/12/16/hanif-abdurraqib-chronicles-of-prydain/",
+        "pubDate": "2026-12-16T11:00:00.000Z",
+        "feedId": "longreads"
+      },
+      {
+        "title": "Best of 2026: All Our Number One Story Picks",
+        "link": "https://longreads.com/2026/12/16/best-of-2026-number-one-story-picks/",
+        "pubDate": "2026-12-16T10:00:00.000Z",
+        "feedId": "longreads"
+      },
       {
         "title": "Forrest MacGregor’s Problem",
         "link": "https://longreads.com/2026/12/15/historical-society-archives-dump-collections/",
@@ -452,24 +470,6 @@
         "title": "A Wikipedia Of Alternative Facts?",
         "link": "https://longreads.com/2026/12/10/wikipedia-of-alternative-facts/",
         "pubDate": "2026-12-10T14:00:00.000Z",
-        "feedId": "longreads"
-      },
-      {
-        "title": "The Veterinary Hospital That Fights Wildlife Crime",
-        "link": "https://longreads.com/2026/12/10/the-veterinary-hospital-that-fights-wildlife-crime/",
-        "pubDate": "2026-12-10T13:00:00.000Z",
-        "feedId": "longreads"
-      },
-      {
-        "title": "Love (and Lunch) on the Spectrum",
-        "link": "https://longreads.com/2026/12/10/love-and-lunch-on-the-spectrum/",
-        "pubDate": "2026-12-10T12:47:48.000Z",
-        "feedId": "longreads"
-      },
-      {
-        "title": "What AI Surveillance Sees in the Borderlands",
-        "link": "https://longreads.com/2026/12/10/surveillance-towers-border-photography/",
-        "pubDate": "2026-12-10T12:00:00.000Z",
         "feedId": "longreads"
       }
     ]
