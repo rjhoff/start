@@ -3,6 +3,30 @@
     "id": "hn",
     "items": [
       {
+        "title": "Ask HN: Anyone nervous we'll see an explosion in cyber attacks over Christmas?",
+        "link": "https://news.ycombinator.com/item?id=50933620",
+        "pubDate": "2026-12-17T10:19:50.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+        "link": "https://news.ycombinator.com/item?id=50933107",
+        "pubDate": "2026-12-17T09:18:12.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Our buildings have grown uglier",
+        "link": "https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture",
+        "pubDate": "2026-12-17T08:09:41.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "A woman buried in France 23k years ago carried Siberian DNA",
+        "link": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635",
+        "pubDate": "2026-12-17T01:49:38.000Z",
+        "feedId": "hn"
+      },
+      {
         "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
         "link": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
         "pubDate": "2026-12-17T01:12:08.000Z",
@@ -15,21 +39,9 @@
         "feedId": "hn"
       },
       {
-        "title": "CU scientists discover first new land mammal from the US in 8 decades",
-        "link": "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades",
-        "pubDate": "2026-12-16T23:45:36.000Z",
-        "feedId": "hn"
-      },
-      {
         "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
         "link": "https://news.ycombinator.com/item?id=50927980",
         "pubDate": "2026-12-16T23:44:46.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "I don't want your goddamn Claude output",
-        "link": "https://news.ycombinator.com/item?id=50927814",
-        "pubDate": "2026-12-16T23:28:40.000Z",
         "feedId": "hn"
       },
       {
@@ -79,18 +91,6 @@
         "link": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
         "pubDate": "2026-12-16T19:19:40.000Z",
         "feedId": "hn"
-      },
-      {
-        "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
-        "link": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
-        "pubDate": "2026-12-16T19:15:05.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "The end of Anna's Archive",
-        "link": "https://annas-archive.gl/",
-        "pubDate": "2026-12-16T18:58:40.000Z",
-        "feedId": "hn"
       }
     ]
   },
@@ -110,9 +110,9 @@
         "feedId": "lobsters"
       },
       {
-        "title": "Some final thoughts for the students in my grad PL class",
-        "link": "https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/",
-        "pubDate": "2026-12-16T16:05:15.000Z",
+        "title": "The end of Anna's Archive",
+        "link": "https://annas-archive.gl/",
+        "pubDate": "2026-12-17T02:37:41.000Z",
         "feedId": "lobsters"
       },
       {
@@ -122,27 +122,9 @@
         "feedId": "lobsters"
       },
       {
-        "title": "Even old CPUs are fast. Stop assuming cryptography is expensive",
-        "link": "https://xpil.eu/even-old-cpus-are-fast-stop-assuming-cryptography-is-expensive/",
-        "pubDate": "2026-12-16T09:04:45.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Decoupling the Unix Dynamic Linker from the C Library",
-        "link": "https://arxiv.org/abs/2612.23815",
-        "pubDate": "2026-12-16T15:13:49.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Rewriting Paperback in Rust, mostly by hand",
-        "link": "https://quin.fyi/posts/paperback-rust.html",
-        "pubDate": "2026-12-16T11:11:30.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "X.Org Server 26.1 Released (First Major In Five Years)",
-        "link": "https://www.phoronix.com/news/X.Org-Server-26.1",
-        "pubDate": "2026-12-16T21:47:54.000Z",
+        "title": "Some final thoughts for the students in my grad PL class",
+        "link": "https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/",
+        "pubDate": "2026-12-16T16:05:15.000Z",
         "feedId": "lobsters"
       },
       {
@@ -152,27 +134,15 @@
         "feedId": "lobsters"
       },
       {
-        "title": "Post-quantum JWT and HTTP headers",
-        "link": "https://00f.net/2026/12/09/post-quantum-jwt/",
-        "pubDate": "2026-12-16T15:54:06.000Z",
+        "title": "Even old CPUs are fast. Stop assuming cryptography is expensive",
+        "link": "https://xpil.eu/even-old-cpus-are-fast-stop-assuming-cryptography-is-expensive/",
+        "pubDate": "2026-12-16T09:04:45.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "Faster Program Loading on Linux",
-        "link": "https://arxiv.org/abs/2612.23814",
-        "pubDate": "2026-12-16T21:17:52.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "MNT Research: AI Policy",
-        "link": "https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html",
-        "pubDate": "2026-12-15T13:21:48.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "When OCaml can be \"faster\" than C in another virtual memory space",
-        "link": "https://blog.robur.coop/articles/2026-12-14-mnet-offload.html",
-        "pubDate": "2026-12-16T11:27:40.000Z",
+        "title": "X.Org Server 26.1 Released (First Major In Five Years)",
+        "link": "https://www.phoronix.com/news/X.Org-Server-26.1",
+        "pubDate": "2026-12-16T21:47:54.000Z",
         "feedId": "lobsters"
       },
       {
@@ -182,9 +152,39 @@
         "feedId": "lobsters"
       },
       {
-        "title": "Subexponential L[1/2, sqrt(12)] Elliptic Curve Discrete Logarithms",
-        "link": "https://hexagonmath.org/pdf/2612.02490v1",
-        "pubDate": "2026-12-16T12:11:31.000Z",
+        "title": "Decoupling the Unix Dynamic Linker from the C Library",
+        "link": "https://arxiv.org/abs/2612.23815",
+        "pubDate": "2026-12-16T15:13:49.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Faster Program Loading on Linux",
+        "link": "https://arxiv.org/abs/2612.23814",
+        "pubDate": "2026-12-16T21:17:52.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Rewriting Paperback in Rust, mostly by hand",
+        "link": "https://quin.fyi/posts/paperback-rust.html",
+        "pubDate": "2026-12-16T11:11:30.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "RIP, Kovacs",
+        "link": "https://aphyr.com/posts/432-rip-kovacs",
+        "pubDate": "2026-12-17T06:02:31.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Upcoming Critical PHP Security Release",
+        "link": "https://www.php.net/archive/2026.php#2026-12-16-1",
+        "pubDate": "2026-12-16T23:51:47.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Post-quantum JWT and HTTP headers",
+        "link": "https://00f.net/2026/12/09/post-quantum-jwt/",
+        "pubDate": "2026-12-16T15:54:06.000Z",
         "feedId": "lobsters"
       }
     ]
@@ -288,6 +288,30 @@
     "id": "axios",
     "items": [
       {
+        "title": "How Medicare fails at containing health costs compared with other countries",
+        "link": "https://www.axios.com/2026/12/17/health-care-medicare-high-costs-countries",
+        "pubDate": "2026-12-17T10:30:05.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "How Democratic governors could test Trump's National Guard deployment",
+        "link": "https://www.axios.com/2026/12/17/trump-national-guard-dc-deployment-democratic-governor",
+        "pubDate": "2026-12-17T10:22:12.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "Shredded documents and silent conversations: Inside AI's age of exposure",
+        "link": "https://www.axios.com/2026/12/17/gpt-astra-lip-reading-shredded-documents-privacy",
+        "pubDate": "2026-12-17T10:00:20.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "Trump vetoes bill calling for release of more Epstein files",
+        "link": "https://www.axios.com/2026/12/17/trump-epstein-files-bill-veto",
+        "pubDate": "2026-12-17T04:49:58.000Z",
+        "feedId": "axios"
+      },
+      {
         "title": "\"Somebody's got to talk\": House Dems swarm ICE on four fronts",
         "link": "https://www.axios.com/2026/12/17/house-democrats-ice-markwayne-mullin",
         "pubDate": "2026-12-17T00:42:50.000Z",
@@ -352,36 +376,18 @@
         "link": "https://www.axios.com/2026/12/16/ai-encryption-weak-link-software-vendors",
         "pubDate": "2026-12-16T10:20:19.000Z",
         "feedId": "axios"
-      },
-      {
-        "title": "AI's \"beat China\" doctrine is starting to crack as the U.S. lead widens",
-        "link": "https://www.axios.com/2026/12/16/china-ai-race-superintelligence-safety",
-        "pubDate": "2026-12-16T10:00:07.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Exclusive: Sen. Mark Warner plans a 60-day \"AI sprint\" as new Senate Intel chair",
-        "link": "https://www.axios.com/2026/12/16/mark-warner-senate-intelligence-ai-review-41",
-        "pubDate": "2026-12-16T10:00:06.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Bonus scrooges: Holiday payouts shrink amid a tougher job market",
-        "link": "https://www.axios.com/2026/12/16/holiday-bonus-christmas-pay",
-        "pubDate": "2026-12-16T10:00:06.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Historic majority of Americans back government-run health care",
-        "link": "https://www.axios.com/2026/12/16/gallup-poll-government-run-health-care-majority-2026",
-        "pubDate": "2026-12-16T09:01:05.000Z",
-        "feedId": "axios"
       }
     ]
   },
   "longreads": {
     "id": "longreads",
     "items": [
+      {
+        "title": "Best of 2026: All Our Number Five Story Picks",
+        "link": "https://longreads.com/2026/12/17/best-of-2026-number-five-story-picks/",
+        "pubDate": "2026-12-17T10:00:00.000Z",
+        "feedId": "longreads"
+      },
       {
         "title": "The People Who Can’t Escape Their Daydreams",
         "link": "https://longreads.com/2026/12/16/daydreamers-the-new-yorker/",
@@ -464,12 +470,6 @@
         "title": "The Top 5 Longreads of the Week",
         "link": "https://longreads.com/2026/12/11/top-5-636/",
         "pubDate": "2026-12-11T11:00:00.000Z",
-        "feedId": "longreads"
-      },
-      {
-        "title": "A Year in Reading: Maintenance Mode",
-        "link": "https://longreads.com/2026/12/11/a-year-in-reading-maintenance-mode/",
-        "pubDate": "2026-12-11T10:00:00.000Z",
         "feedId": "longreads"
       }
     ]
