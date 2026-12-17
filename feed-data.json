@@ -3,93 +3,93 @@
     "id": "hn",
     "items": [
       {
-        "title": "Ask HN: Anyone nervous we'll see an explosion in cyber attacks over Christmas?",
-        "link": "https://news.ycombinator.com/item?id=50933620",
-        "pubDate": "2026-12-17T10:19:50.000Z",
+        "title": "WebKit Features for Safari 27.3",
+        "link": "https://webkit.org/blog/18661/webkit-features-for-safari-27-3/",
+        "pubDate": "2026-12-17T16:40:27.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "I Miss My Humans",
+        "link": "https://www.parand.com/i-miss-my-humans.html",
+        "pubDate": "2026-12-17T16:38:20.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Cloudflare warrant cannary **RSS FEED** last updated 2024",
+        "link": "https://www.cloudflare.com/transparency/rss.xml",
+        "pubDate": "2026-12-17T16:38:05.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Mistral 5 Flash and Nano",
+        "link": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
+        "pubDate": "2026-12-17T16:05:10.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Spotify Shocked to Learn Someone Else Distributing Music Without Paying Artists",
+        "link": "https://bloatberg.com/2026/12/17/spotify-shocked-to-learn-someone-else-distributing-music-without-paying-artists",
+        "pubDate": "2026-12-17T15:52:14.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "New Mistral Model",
+        "link": "https://twitter.com/MistralAI/status/2133584867233268201",
+        "pubDate": "2026-12-17T15:30:01.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "USB Lidar",
+        "link": "https://github.com/RemiFM/USB-LiDAR-VL53L9",
+        "pubDate": "2026-12-17T15:17:25.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
+        "link": "https://opencode.ai/changelog/v2.6.0",
+        "pubDate": "2026-12-17T15:01:06.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Bill C-22 Creates the Data Target Ottawa's Own Threat Assessment Warns About",
+        "link": "https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about/",
+        "pubDate": "2026-12-17T14:45:10.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Bill C-22's passage is a generational mistake",
+        "link": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+        "pubDate": "2026-12-17T14:24:52.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+        "link": "https://news.ycombinator.com/item?id=50936177",
+        "pubDate": "2026-12-17T14:24:41.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
+        "link": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+        "pubDate": "2026-12-17T14:22:02.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "PHP 8.6.1, 8.5.14, 8.4.29, 8.3.38, 8.2.37 (Release notes and GitHub Issues)",
+        "link": "https://news.ycombinator.com/item?id=50936068",
+        "pubDate": "2026-12-17T14:18:13.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "The campaign to push Northstar web browser into Linux distributions",
+        "link": "https://lwn.net/Articles/1102738/",
+        "pubDate": "2026-12-17T14:06:34.000Z",
         "feedId": "hn"
       },
       {
         "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
         "link": "https://news.ycombinator.com/item?id=50933107",
         "pubDate": "2026-12-17T09:18:12.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Our buildings have grown uglier",
-        "link": "https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture",
-        "pubDate": "2026-12-17T08:09:41.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "A woman buried in France 23k years ago carried Siberian DNA",
-        "link": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635",
-        "pubDate": "2026-12-17T01:49:38.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
-        "link": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
-        "pubDate": "2026-12-17T01:12:08.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Linux privilege escalation on every kernel from v4.20",
-        "link": "https://seclists.org/oss-sec/2026/q4/1214",
-        "pubDate": "2026-12-17T00:04:32.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
-        "link": "https://news.ycombinator.com/item?id=50927980",
-        "pubDate": "2026-12-16T23:44:46.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-        "link": "https://wisdomtable.ai/",
-        "pubDate": "2026-12-16T23:02:25.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Windscribe Is Leaving Canada",
-        "link": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
-        "pubDate": "2026-12-16T22:05:48.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Muse Ember 1.1",
-        "link": "https://dev.meta.ai/models/muse-ember",
-        "pubDate": "2026-12-16T20:31:53.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Gemini Live 1 and Gemini Live Duplex 1",
-        "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-        "pubDate": "2026-12-16T20:07:25.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Own Your Phone",
-        "link": "https://www.ownyourphone.org/",
-        "pubDate": "2026-12-16T19:58:25.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Upcoming Critical PHP Security Release",
-        "link": "https://www.php.net/archive/2026.php",
-        "pubDate": "2026-12-16T19:56:01.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Xorg-Server 26.1.0",
-        "link": "https://lists.x.org/archives/xorg-announce/2026-December/003775.html",
-        "pubDate": "2026-12-16T19:55:58.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
-        "link": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
-        "pubDate": "2026-12-16T19:19:40.000Z",
         "feedId": "hn"
       }
     ]
@@ -116,15 +116,15 @@
         "feedId": "lobsters"
       },
       {
-        "title": "Own Your Phone initiative",
-        "link": "https://www.ownyourphone.org/",
-        "pubDate": "2026-12-16T19:08:26.000Z",
+        "title": "Introducing HTC, The Haskell Typechecker",
+        "link": "https://artingh.com/posts/introducing-htc/index.html",
+        "pubDate": "2026-12-17T12:36:56.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "Some final thoughts for the students in my grad PL class",
-        "link": "https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/",
-        "pubDate": "2026-12-16T16:05:15.000Z",
+        "title": "Own Your Phone initiative",
+        "link": "https://www.ownyourphone.org/",
+        "pubDate": "2026-12-16T19:08:26.000Z",
         "feedId": "lobsters"
       },
       {
@@ -134,39 +134,9 @@
         "feedId": "lobsters"
       },
       {
-        "title": "Even old CPUs are fast. Stop assuming cryptography is expensive",
-        "link": "https://xpil.eu/even-old-cpus-are-fast-stop-assuming-cryptography-is-expensive/",
-        "pubDate": "2026-12-16T09:04:45.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "X.Org Server 26.1 Released (First Major In Five Years)",
-        "link": "https://www.phoronix.com/news/X.Org-Server-26.1",
-        "pubDate": "2026-12-16T21:47:54.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Termina: a lightweight Warp-style terminal",
-        "link": "https://lyra-website.avrame.workers.dev/blog/termina/",
-        "pubDate": "2026-12-16T20:35:15.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Decoupling the Unix Dynamic Linker from the C Library",
-        "link": "https://arxiv.org/abs/2612.23815",
-        "pubDate": "2026-12-16T15:13:49.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Faster Program Loading on Linux",
-        "link": "https://arxiv.org/abs/2612.23814",
-        "pubDate": "2026-12-16T21:17:52.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Rewriting Paperback in Rust, mostly by hand",
-        "link": "https://quin.fyi/posts/paperback-rust.html",
-        "pubDate": "2026-12-16T11:11:30.000Z",
+        "title": "Some final thoughts for the students in my grad PL class",
+        "link": "https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/",
+        "pubDate": "2026-12-16T16:05:15.000Z",
         "feedId": "lobsters"
       },
       {
@@ -176,15 +146,45 @@
         "feedId": "lobsters"
       },
       {
-        "title": "Upcoming Critical PHP Security Release",
-        "link": "https://www.php.net/archive/2026.php#2026-12-16-1",
-        "pubDate": "2026-12-16T23:51:47.000Z",
+        "title": "X.Org Server 26.1 Released (First Major In Five Years)",
+        "link": "https://www.phoronix.com/news/X.Org-Server-26.1",
+        "pubDate": "2026-12-16T21:47:54.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "Post-quantum JWT and HTTP headers",
-        "link": "https://00f.net/2026/12/09/post-quantum-jwt/",
-        "pubDate": "2026-12-16T15:54:06.000Z",
+        "title": "Correct Software II: What Went Wrong",
+        "link": "https://brooker.co.za/blog/2026/12/08/incorrectness.html",
+        "pubDate": "2026-12-17T14:30:04.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Even old CPUs are fast. Stop assuming cryptography is expensive",
+        "link": "https://xpil.eu/even-old-cpus-are-fast-stop-assuming-cryptography-is-expensive/",
+        "pubDate": "2026-12-16T09:04:45.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Faster Program Loading on Linux",
+        "link": "https://arxiv.org/abs/2612.23814",
+        "pubDate": "2026-12-16T21:17:52.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Devine Lu Linvega - Computers in Amber | Øredev 2026",
+        "link": "https://www.youtube.com/watch?v=LctBimd4ewk",
+        "pubDate": "2026-12-17T16:31:14.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Universal Pairing of Machines",
+        "link": "https://blog.cofree.coffee/2026-12-17-universal-pairing-of-machines/",
+        "pubDate": "2026-12-17T16:52:53.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Termina: a lightweight Warp-style terminal",
+        "link": "https://lyra-website.avrame.workers.dev/blog/termina/",
+        "pubDate": "2026-12-16T20:35:15.000Z",
         "feedId": "lobsters"
       }
     ]
@@ -192,6 +192,36 @@
   "arstechnica": {
     "id": "arstechnica",
     "items": [
+      {
+        "title": "California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M",
+        "link": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/",
+        "pubDate": "2026-12-17T16:51:38.000Z",
+        "feedId": "arstechnica"
+      },
+      {
+        "title": "Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app",
+        "link": "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/",
+        "pubDate": "2026-12-17T14:10:45.000Z",
+        "feedId": "arstechnica"
+      },
+      {
+        "title": "Science Corp. is making a \"living\" brain implant",
+        "link": "https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/",
+        "pubDate": "2026-12-17T13:00:01.000Z",
+        "feedId": "arstechnica"
+      },
+      {
+        "title": "ESA member states approve 1% of funding required for human spaceflight program",
+        "link": "https://arstechnica.com/space/2026/12/esa-member-states-approve-1-of-funding-required-for-human-spaceflight-program/",
+        "pubDate": "2026-12-17T12:15:24.000Z",
+        "feedId": "arstechnica"
+      },
+      {
+        "title": "Open models had a moment this year: Here's what you need to know about them.",
+        "link": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
+        "pubDate": "2026-12-17T12:00:05.000Z",
+        "feedId": "arstechnica"
+      },
       {
         "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
         "link": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
@@ -251,42 +281,54 @@
         "link": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
         "pubDate": "2026-12-15T18:00:31.000Z",
         "feedId": "arstechnica"
-      },
-      {
-        "title": "24 states challenge Trump admin's \"unlawful power grab\" over sports gambling",
-        "link": "https://arstechnica.com/tech-policy/2026/12/24-states-sue-trump-admin-to-stop-sports-gambling-on-prediction-markets/",
-        "pubDate": "2026-12-15T17:39:31.000Z",
-        "feedId": "arstechnica"
-      },
-      {
-        "title": "Neanderthals used ocher to work reindeer hides during the last Ice Age",
-        "link": "https://arstechnica.com/science/2026/12/neanderthals-used-ocher-to-work-reindeer-hides-during-the-last-ice-age/",
-        "pubDate": "2026-12-15T17:03:32.000Z",
-        "feedId": "arstechnica"
-      },
-      {
-        "title": "Arctic saw record greening, worsening ocean acidification in 2026",
-        "link": "https://arstechnica.com/science/2026/12/arctic-saw-record-greening-worsening-ocean-acidification-in-2026/",
-        "pubDate": "2026-12-15T15:33:28.000Z",
-        "feedId": "arstechnica"
-      },
-      {
-        "title": "The satellite launch market is broken—how might we fix it?",
-        "link": "https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis/",
-        "pubDate": "2026-12-15T14:55:42.000Z",
-        "feedId": "arstechnica"
-      },
-      {
-        "title": "A majestic Aslan is front and center in new Magician's Nephew trailer",
-        "link": "https://arstechnica.com/culture/2026/12/a-majestic-aslan-is-front-and-center-in-new-magicians-nephew-trailer/",
-        "pubDate": "2026-12-15T14:32:10.000Z",
-        "feedId": "arstechnica"
       }
     ]
   },
   "axios": {
     "id": "axios",
     "items": [
+      {
+        "title": "Lutnick stands ground, blasts media in heated Nvidia hearing",
+        "link": "https://www.axios.com/2026/12/17/nvidia-congress-commerce-howard-lutnick",
+        "pubDate": "2026-12-17T16:43:18.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "Why Trump said he vetoed the Epstein files bill",
+        "link": "https://www.axios.com/2026/12/17/trump-epstein-veto-statement",
+        "pubDate": "2026-12-17T16:40:33.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "Trump's Epstein veto overridden by House",
+        "link": "https://www.axios.com/2026/12/17/trump-veto-override-epstein-house-congress",
+        "pubDate": "2026-12-17T16:08:29.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "\"Disgust\": Republicans rage over Trump's Epstein act veto",
+        "link": "https://www.axios.com/2026/12/17/trump-epstein-files-veto-republican-react-rage",
+        "pubDate": "2026-12-17T15:08:18.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "How Congress can override Trump's Epstein files veto",
+        "link": "https://www.axios.com/2026/12/17/trump-epstein-files-veto-how-congress-override",
+        "pubDate": "2026-12-17T12:56:17.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "Trump vetoes bill calling for release of more Epstein files",
+        "link": "https://www.axios.com/2026/12/17/trump-epstein-files-bill-veto",
+        "pubDate": "2026-12-17T11:54:37.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "Senate Republicans sharpen their knives for Lutnick",
+        "link": "https://www.axios.com/2026/12/17/senate-lutnick-hearing-commerce-nvidia",
+        "pubDate": "2026-12-17T10:47:19.000Z",
+        "feedId": "axios"
+      },
       {
         "title": "How Medicare fails at containing health costs compared with other countries",
         "link": "https://www.axios.com/2026/12/17/health-care-medicare-high-costs-countries",
@@ -303,12 +345,6 @@
         "title": "Shredded documents and silent conversations: Inside AI's age of exposure",
         "link": "https://www.axios.com/2026/12/17/gpt-astra-lip-reading-shredded-documents-privacy",
         "pubDate": "2026-12-17T10:00:20.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Trump vetoes bill calling for release of more Epstein files",
-        "link": "https://www.axios.com/2026/12/17/trump-epstein-files-bill-veto",
-        "pubDate": "2026-12-17T04:49:58.000Z",
         "feedId": "axios"
       },
       {
@@ -340,48 +376,24 @@
         "link": "https://www.axios.com/2026/12/16/henry-cuellar-house-ethics-trump-pardon",
         "pubDate": "2026-12-16T19:51:23.000Z",
         "feedId": "axios"
-      },
-      {
-        "title": "States sue OpenAI, Anthropic, other labs to halt frontier AI development",
-        "link": "https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai",
-        "pubDate": "2026-12-16T19:25:04.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "The Fed's \"family fight,\" in two speeches",
-        "link": "https://www.axios.com/2026/12/16/fed-labor-market-bowman-williams",
-        "pubDate": "2026-12-16T17:10:48.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "SCOTUS takes up Trump's bid to overturn E. Jean Carroll defamation judgment",
-        "link": "https://www.axios.com/2026/12/16/supreme-court-trump-e-jean-carroll-appeal",
-        "pubDate": "2026-12-16T16:57:20.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Holiday spending is off to a strong start",
-        "link": "https://www.axios.com/2026/12/16/gas-prices-retail-sales-holiday-shopping",
-        "pubDate": "2026-12-16T16:56:03.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Exclusive: GOP should embrace enhanced Obamacare subsidies, Trump pollster finds",
-        "link": "https://www.axios.com/2026/12/16/trump-pollster-obamacare-subsidies-republicans",
-        "pubDate": "2026-12-16T10:30:06.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Exclusive: The hidden weak link in AI encryption upgrades",
-        "link": "https://www.axios.com/2026/12/16/ai-encryption-weak-link-software-vendors",
-        "pubDate": "2026-12-16T10:20:19.000Z",
-        "feedId": "axios"
       }
     ]
   },
   "longreads": {
     "id": "longreads",
     "items": [
+      {
+        "title": "Secrets, Lies and Skimming Stones",
+        "link": "https://longreads.com/2026/12/17/world-stone-skimming-championship-cheating-scandal/",
+        "pubDate": "2026-12-17T15:21:57.000Z",
+        "feedId": "longreads"
+      },
+      {
+        "title": "The Lost Senior Year",
+        "link": "https://longreads.com/2026/12/17/the-lost-senior-year/",
+        "pubDate": "2026-12-17T12:00:00.000Z",
+        "feedId": "longreads"
+      },
       {
         "title": "Best of 2026: All Our Number Five Story Picks",
         "link": "https://longreads.com/2026/12/17/best-of-2026-number-five-story-picks/",
@@ -458,18 +470,6 @@
         "title": "What are OnlyFans Creators Really Selling?",
         "link": "https://longreads.com/2026/12/11/what-are-onlyfans-creators-really-selling/",
         "pubDate": "2026-12-11T17:07:13.000Z",
-        "feedId": "longreads"
-      },
-      {
-        "title": "To Revive an Estuary",
-        "link": "https://longreads.com/2026/12/11/cowichan-estuary-earth-island-journal/",
-        "pubDate": "2026-12-11T13:00:00.000Z",
-        "feedId": "longreads"
-      },
-      {
-        "title": "The Top 5 Longreads of the Week",
-        "link": "https://longreads.com/2026/12/11/top-5-636/",
-        "pubDate": "2026-12-11T11:00:00.000Z",
         "feedId": "longreads"
       }
     ]
