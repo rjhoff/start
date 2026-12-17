@@ -3,9 +3,45 @@
     "id": "hn",
     "items": [
       {
-        "title": "OpenCode – Degraded Performance",
-        "link": "https://opencode.ai/status/",
-        "pubDate": "2026-12-16T20:58:30.000Z",
+        "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+        "link": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+        "pubDate": "2026-12-17T01:12:08.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Linux privilege escalation on every kernel from v4.20",
+        "link": "https://seclists.org/oss-sec/2026/q4/1214",
+        "pubDate": "2026-12-17T00:04:32.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "CU scientists discover first new land mammal from the US in 8 decades",
+        "link": "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades",
+        "pubDate": "2026-12-16T23:45:36.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+        "link": "https://news.ycombinator.com/item?id=50927980",
+        "pubDate": "2026-12-16T23:44:46.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "I don't want your goddamn Claude output",
+        "link": "https://news.ycombinator.com/item?id=50927814",
+        "pubDate": "2026-12-16T23:28:40.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+        "link": "https://wisdomtable.ai/",
+        "pubDate": "2026-12-16T23:02:25.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Windscribe Is Leaving Canada",
+        "link": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+        "pubDate": "2026-12-16T22:05:48.000Z",
         "feedId": "hn"
       },
       {
@@ -21,21 +57,21 @@
         "feedId": "hn"
       },
       {
-        "title": "Own Your Phone Initiative",
+        "title": "Own Your Phone",
         "link": "https://www.ownyourphone.org/",
         "pubDate": "2026-12-16T19:58:25.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Upcoming Critical PHP Security Release",
+        "link": "https://www.php.net/archive/2026.php",
+        "pubDate": "2026-12-16T19:56:01.000Z",
         "feedId": "hn"
       },
       {
         "title": "Xorg-Server 26.1.0",
         "link": "https://lists.x.org/archives/xorg-announce/2026-December/003775.html",
         "pubDate": "2026-12-16T19:55:58.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "ClickHouse: Add the `KDB` table engine and the `kdb` table function",
-        "link": "https://github.com/ClickHouse/ClickHouse/pull/140426",
-        "pubDate": "2026-12-16T19:34:37.000Z",
         "feedId": "hn"
       },
       {
@@ -51,45 +87,9 @@
         "feedId": "hn"
       },
       {
-        "title": "Show HN: A relief map you can pour water on",
-        "link": "https://tactile.earth/cloudburst/",
-        "pubDate": "2026-12-16T19:01:09.000Z",
-        "feedId": "hn"
-      },
-      {
         "title": "The end of Anna's Archive",
         "link": "https://annas-archive.gl/",
         "pubDate": "2026-12-16T18:58:40.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
-        "link": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
-        "pubDate": "2026-12-16T18:45:47.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "SDR32 – A Modern RTL-SDR Alternative",
-        "link": "https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative",
-        "pubDate": "2026-12-16T17:54:12.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "LoomNano: Three tiny transformers you can train from scratch",
-        "link": "https://github.com/kaicianflone/LoomNano",
-        "pubDate": "2026-12-16T17:40:07.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Statular (YC S23) Is Hiring a Founding Engineer",
-        "link": "https://www.workatastartup.com/jobs/130698",
-        "pubDate": "2026-12-16T17:00:27.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "AI undermines decades of research on effective problem solving",
-        "link": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-        "pubDate": "2026-12-16T16:23:17.000Z",
         "feedId": "hn"
       }
     ]
@@ -98,27 +98,9 @@
     "id": "lobsters",
     "items": [
       {
-        "title": "Some final thoughts for the students in my grad PL class",
-        "link": "https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/",
-        "pubDate": "2026-12-16T16:05:15.000Z",
-        "feedId": "lobsters"
-      },
-      {
         "title": "Internet Friends",
         "link": "https://xkcd.com/3338/",
         "pubDate": "2026-12-16T19:57:12.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Even old CPUs are fast. Stop assuming cryptography is expensive",
-        "link": "https://xpil.eu/even-old-cpus-are-fast-stop-assuming-cryptography-is-expensive/",
-        "pubDate": "2026-12-16T09:04:45.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Own Your Phone initiative",
-        "link": "https://www.ownyourphone.org/",
-        "pubDate": "2026-12-16T19:08:26.000Z",
         "feedId": "lobsters"
       },
       {
@@ -128,9 +110,21 @@
         "feedId": "lobsters"
       },
       {
-        "title": "Rewriting Paperback in Rust, mostly by hand",
-        "link": "https://quin.fyi/posts/paperback-rust.html",
-        "pubDate": "2026-12-16T11:11:30.000Z",
+        "title": "Some final thoughts for the students in my grad PL class",
+        "link": "https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/",
+        "pubDate": "2026-12-16T16:05:15.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Own Your Phone initiative",
+        "link": "https://www.ownyourphone.org/",
+        "pubDate": "2026-12-16T19:08:26.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Even old CPUs are fast. Stop assuming cryptography is expensive",
+        "link": "https://xpil.eu/even-old-cpus-are-fast-stop-assuming-cryptography-is-expensive/",
+        "pubDate": "2026-12-16T09:04:45.000Z",
         "feedId": "lobsters"
       },
       {
@@ -140,9 +134,21 @@
         "feedId": "lobsters"
       },
       {
-        "title": "MNT Research: AI Policy",
-        "link": "https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html",
-        "pubDate": "2026-12-15T13:21:48.000Z",
+        "title": "Rewriting Paperback in Rust, mostly by hand",
+        "link": "https://quin.fyi/posts/paperback-rust.html",
+        "pubDate": "2026-12-16T11:11:30.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "X.Org Server 26.1 Released (First Major In Five Years)",
+        "link": "https://www.phoronix.com/news/X.Org-Server-26.1",
+        "pubDate": "2026-12-16T21:47:54.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "CVE-2026-145930 \"Dirty Wrap\": Linux privilege escalation on every kernel from v4.20 (2018) to v7.4-rc6",
+        "link": "https://seclists.org/oss-sec/2026/q4/1214",
+        "pubDate": "2026-12-16T22:54:22.000Z",
         "feedId": "lobsters"
       },
       {
@@ -152,39 +158,33 @@
         "feedId": "lobsters"
       },
       {
-        "title": "When OCaml can be \"faster\" than C in another virtual memory space",
-        "link": "https://blog.robur.coop/articles/2026-12-14-mnet-offload.html",
-        "pubDate": "2026-12-16T11:27:40.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "The one ring",
-        "link": "https://joeyh.name/blog/entry/the_one_ring/",
-        "pubDate": "2026-12-15T23:31:22.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Subexponential L[1/2, sqrt(12)] Elliptic Curve Discrete Logarithms",
-        "link": "https://hexagonmath.org/pdf/2612.02490v1",
-        "pubDate": "2026-12-16T12:11:31.000Z",
-        "feedId": "lobsters"
-      },
-      {
         "title": "Faster Program Loading on Linux",
         "link": "https://arxiv.org/abs/2612.23814",
         "pubDate": "2026-12-16T21:17:52.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "NeonTerm - A new terminal emulator for DOS, with support for Unicode",
-        "link": "https://luke8086.dev/neonterm/",
-        "pubDate": "2026-12-15T17:59:09.000Z",
+        "title": "MNT Research: AI Policy",
+        "link": "https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html",
+        "pubDate": "2026-12-15T13:21:48.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "Realtime Linux Beyond PREEMPT_RT: A Gentle Introduction to Xenomai",
-        "link": "https://sigma-star.at/blog/2026/12/xenomai-intro/",
-        "pubDate": "2026-12-16T12:55:53.000Z",
+        "title": "When OCaml can be \"faster\" than C in another virtual memory space",
+        "link": "https://blog.robur.coop/articles/2026-12-14-mnet-offload.html",
+        "pubDate": "2026-12-16T11:27:40.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Termina: a lightweight Warp-style terminal",
+        "link": "https://lyra-website.avrame.workers.dev/blog/termina/",
+        "pubDate": "2026-12-16T20:35:15.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Subexponential L[1/2, sqrt(12)] Elliptic Curve Discrete Logarithms",
+        "link": "https://hexagonmath.org/pdf/2612.02490v1",
+        "pubDate": "2026-12-16T12:11:31.000Z",
         "feedId": "lobsters"
       }
     ]
@@ -288,6 +288,24 @@
     "id": "axios",
     "items": [
       {
+        "title": "\"Somebody's got to talk\": House Dems swarm ICE on four fronts",
+        "link": "https://www.axios.com/2026/12/17/house-democrats-ice-markwayne-mullin",
+        "pubDate": "2026-12-17T00:42:50.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "\"They capitulated\": House Democrats' tea party is off to a rough start",
+        "link": "https://www.axios.com/2026/12/17/house-democrats-left-dsa-bloc-jeffries-speaker",
+        "pubDate": "2026-12-17T00:26:21.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "Accused fraudster used as conduit to Iran met with Vance and Bessent",
+        "link": "https://www.axios.com/2026/12/16/iran-srivastava-negotiations-vance-bessent-trump",
+        "pubDate": "2026-12-16T23:04:33.000Z",
+        "feedId": "axios"
+      },
+      {
         "title": "What's pricier — and cheaper — on America's Christmas table",
         "link": "https://www.axios.com/2026/12/16/christmas-2026-food-prices-dinner-expensive",
         "pubDate": "2026-12-16T20:33:11.000Z",
@@ -357,24 +375,6 @@
         "title": "Historic majority of Americans back government-run health care",
         "link": "https://www.axios.com/2026/12/16/gallup-poll-government-run-health-care-majority-2026",
         "pubDate": "2026-12-16T09:01:05.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "\"Gazillion dollar question\": Inside Dems' messy fight over who will write the rules on AI",
-        "link": "https://www.axios.com/2026/12/16/ai-house-democrats-select-committee-jeffries",
-        "pubDate": "2026-12-16T00:54:01.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Trump allies race to shield his Lincoln Memorial project from a Democratic roadblock",
-        "link": "https://www.axios.com/local/washington-dc/2026/12/16/trump-lincoln-memorial-promenade-democrats-ncpc",
-        "pubDate": "2026-12-16T00:25:12.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "House GOP revolt tanks bid to advance defense policy bill",
-        "link": "https://www.axios.com/2026/12/15/mike-johnson-ndaa-failed-rule-vote-gop-revolt",
-        "pubDate": "2026-12-15T22:20:58.000Z",
         "feedId": "axios"
       }
     ]
