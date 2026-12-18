@@ -3,6 +3,54 @@
     "id": "hn",
     "items": [
       {
+        "title": "The Hacker News Field Sabotage Manual",
+        "link": "https://ajaychavda.com/blog/hacker-news-field-sabotage-manual",
+        "pubDate": "2026-12-18T06:51:13.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+        "link": "https://github.com/jonathanmuller/NoModem",
+        "pubDate": "2026-12-18T05:40:48.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+        "link": "https://github.com/web-casa/divemakeup",
+        "pubDate": "2026-12-18T05:30:04.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "The Hacker News community in your city",
+        "link": "https://meet.hn",
+        "pubDate": "2026-12-18T04:55:30.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
+        "link": "https://www.gr.inc/releases/relic",
+        "pubDate": "2026-12-18T04:32:10.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "My first hardware project in Shenzhen",
+        "link": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
+        "pubDate": "2026-12-18T03:26:32.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Formally Verifying Signal's Security at the Machine-Code Level",
+        "link": "https://arxiv.org/abs/2612.26424",
+        "pubDate": "2026-12-18T02:53:49.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "GCC, Clang and Rust string sorting is quadratically slow",
+        "link": "https://github.com/tczajka/slow-sort",
+        "pubDate": "2026-12-18T02:14:33.000Z",
+        "feedId": "hn"
+      },
+      {
         "title": "Mathocalypse Tracker",
         "link": "https://defensesindepth.bio/mathocalypse-tracker/",
         "pubDate": "2026-12-18T00:33:39.000Z",
@@ -12,24 +60,6 @@
         "title": "Π1: Expanding the Horizon of Physical Autonomy",
         "link": "https://www.pi.website/blog/pi1",
         "pubDate": "2026-12-18T00:32:18.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
-        "link": "https://github.com/FedNazar/KittenRed",
-        "pubDate": "2026-12-17T22:46:15.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Pangram Bounty Claimed",
-        "link": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
-        "pubDate": "2026-12-17T22:46:08.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
-        "link": "https://lukstei.com/dsh-plugins/",
-        "pubDate": "2026-12-17T22:30:17.000Z",
         "feedId": "hn"
       },
       {
@@ -61,36 +91,6 @@
         "link": "https://mistral.ai/news/mistral-5/",
         "pubDate": "2026-12-17T18:33:57.000Z",
         "feedId": "hn"
-      },
-      {
-        "title": "1Password autofill leaked name, email and partial card numbers",
-        "link": "https://www.terra.security/blog/1leak-1password-autofill-leak",
-        "pubDate": "2026-12-17T17:43:42.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Go 1.28 Release Candidate is released",
-        "link": "https://go.dev/doc/go1.28",
-        "pubDate": "2026-12-17T17:08:18.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Claude Conjectures",
-        "link": "https://www.anthropic.com/conjectures",
-        "pubDate": "2026-12-17T17:05:34.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "USB Lidar",
-        "link": "https://github.com/RemiFM/USB-LiDAR-VL53L9",
-        "pubDate": "2026-12-17T15:17:25.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Goodbye Electron: Native desktop and web on Rune",
-        "link": "https://opencode.ai/changelog/v2.6.0",
-        "pubDate": "2026-12-17T15:01:06.000Z",
-        "feedId": "hn"
       }
     ]
   },
@@ -110,9 +110,9 @@
         "feedId": "lobsters"
       },
       {
-        "title": "Internet Friends",
-        "link": "https://xkcd.com/3338/",
-        "pubDate": "2026-12-16T19:57:12.000Z",
+        "title": "Offpunk, an offline-first command-line browser",
+        "link": "https://offpunk.net/index.html",
+        "pubDate": "2026-12-17T20:06:27.000Z",
         "feedId": "lobsters"
       },
       {
@@ -122,9 +122,9 @@
         "feedId": "lobsters"
       },
       {
-        "title": "Feed readers have design issues",
-        "link": "https://dynomight.net/feed-readers/",
-        "pubDate": "2026-12-16T21:10:20.000Z",
+        "title": "Internet Friends",
+        "link": "https://xkcd.com/3338/",
+        "pubDate": "2026-12-16T19:57:12.000Z",
         "feedId": "lobsters"
       },
       {
@@ -134,21 +134,9 @@
         "feedId": "lobsters"
       },
       {
-        "title": "The end of Anna's Archive",
-        "link": "https://annas-archive.gl/",
-        "pubDate": "2026-12-17T02:37:41.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Offpunk, an offline-first command-line browser",
-        "link": "https://offpunk.net/index.html",
-        "pubDate": "2026-12-17T20:06:27.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Own Your Phone initiative",
-        "link": "https://www.ownyourphone.org/",
-        "pubDate": "2026-12-16T19:08:26.000Z",
+        "title": "Feed readers have design issues",
+        "link": "https://dynomight.net/feed-readers/",
+        "pubDate": "2026-12-16T21:10:20.000Z",
         "feedId": "lobsters"
       },
       {
@@ -158,21 +146,15 @@
         "feedId": "lobsters"
       },
       {
-        "title": "CVE-2026-145930 \"Dirty Wrap\": Linux privilege escalation on every kernel from v4.20 (2018) to v7.4-rc6",
-        "link": "https://seclists.org/oss-sec/2026/q4/1214",
-        "pubDate": "2026-12-16T22:54:22.000Z",
+        "title": "macOS securityd hands the System keychain master key to any process",
+        "link": "https://seriot.ch/security/macos_securityd_system.html",
+        "pubDate": "2026-12-17T22:02:08.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "Technical analysis of the November 2026 security incident",
-        "link": "https://1password.com/blog/security-incident-technical-analysis-nov-2026",
-        "pubDate": "2026-12-17T17:29:52.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "RIP, Kovacs",
-        "link": "https://aphyr.com/posts/432-rip-kovacs",
-        "pubDate": "2026-12-17T06:02:31.000Z",
+        "title": "The end of Anna's Archive",
+        "link": "https://annas-archive.gl/",
+        "pubDate": "2026-12-17T02:37:41.000Z",
         "feedId": "lobsters"
       },
       {
@@ -182,9 +164,27 @@
         "feedId": "lobsters"
       },
       {
-        "title": "Some final thoughts for the students in my grad PL class",
-        "link": "https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/",
-        "pubDate": "2026-12-16T16:05:15.000Z",
+        "title": "Advent of Kludge",
+        "link": "https://aoeu.us/advent-of-kludge/",
+        "pubDate": "2026-12-17T21:36:31.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Enforcing causally-ordered message delivery on the sender’s side",
+        "link": "https://decomposition.al/blog/2023/01/18/enforcing-causally-ordered-message-delivery-on-the-senders-side/",
+        "pubDate": "2026-12-17T23:59:52.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "CVE-2026-145930 \"Dirty Wrap\": Linux privilege escalation on every kernel from v4.20 (2018) to v7.4-rc6",
+        "link": "https://seclists.org/oss-sec/2026/q4/1214",
+        "pubDate": "2026-12-16T22:54:22.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Own Your Phone initiative",
+        "link": "https://www.ownyourphone.org/",
+        "pubDate": "2026-12-16T19:08:26.000Z",
         "feedId": "lobsters"
       }
     ]
