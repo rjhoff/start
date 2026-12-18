@@ -3,9 +3,57 @@
     "id": "hn",
     "items": [
       {
-        "title": "The Hacker News Field Sabotage Manual",
-        "link": "https://ajaychavda.com/blog/hacker-news-field-sabotage-manual",
-        "pubDate": "2026-12-18T06:51:13.000Z",
+        "title": "Using Apple's foundation models in Wolfram Language sessions",
+        "link": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
+        "pubDate": "2026-12-18T13:52:56.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Long Live Anna's Archive",
+        "link": "https://murugappan.com/long-live-annas-archive/",
+        "pubDate": "2026-12-18T13:33:32.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "The irony behind Anna's Archive shutdown",
+        "link": "https://carette.xyz/posts/money_vs_justice/",
+        "pubDate": "2026-12-18T12:27:33.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Ask HN: Should HN have its own /meet page?",
+        "link": "https://news.ycombinator.com/item?id=50950472",
+        "pubDate": "2026-12-18T12:25:18.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Show HN: Everything Is Shit Now",
+        "link": "https://enshittification.peng.ly/",
+        "pubDate": "2026-12-18T12:24:05.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Glasskube (YC S24) Is Hiring a Founding GTM in Chicago",
+        "link": "https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm",
+        "pubDate": "2026-12-18T12:01:11.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "IP address retention by ISPs approved in Germany",
+        "link": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
+        "pubDate": "2026-12-18T11:30:32.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Show HN: Fredrin.com – The Multiplayer Software Factory",
+        "link": "https://www.fredrin.com",
+        "pubDate": "2026-12-18T08:48:20.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Lies, Damned Lies, and AI Benchmarks",
+        "link": "https://hamel.dev/blog/posts/benchmarks/",
+        "pubDate": "2026-12-18T08:44:07.000Z",
         "feedId": "hn"
       },
       {
@@ -43,54 +91,6 @@
         "link": "https://arxiv.org/abs/2612.26424",
         "pubDate": "2026-12-18T02:53:49.000Z",
         "feedId": "hn"
-      },
-      {
-        "title": "GCC, Clang and Rust string sorting is quadratically slow",
-        "link": "https://github.com/tczajka/slow-sort",
-        "pubDate": "2026-12-18T02:14:33.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Mathocalypse Tracker",
-        "link": "https://defensesindepth.bio/mathocalypse-tracker/",
-        "pubDate": "2026-12-18T00:33:39.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Π1: Expanding the Horizon of Physical Autonomy",
-        "link": "https://www.pi.website/blog/pi1",
-        "pubDate": "2026-12-18T00:32:18.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
-        "link": "https://www.workatastartup.com/jobs/131519",
-        "pubDate": "2026-12-17T21:00:10.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Keycloak authentication bypass/account takeover vulnerability",
-        "link": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
-        "pubDate": "2026-12-17T20:44:55.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Magnolia, a free post-quantum CA operated in Europe",
-        "link": "https://blog.magnolia-ca.eu/hello/",
-        "pubDate": "2026-12-17T20:30:57.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Mojo v1.3.0",
-        "link": "https://mojolang.org/releases/v1.3.0/",
-        "pubDate": "2026-12-17T19:02:31.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Mistral 5 Nano and Flash",
-        "link": "https://mistral.ai/news/mistral-5/",
-        "pubDate": "2026-12-17T18:33:57.000Z",
-        "feedId": "hn"
       }
     ]
   },
@@ -101,6 +101,30 @@
         "title": "Magnolia, a free post-quantum CA operated in Europe",
         "link": "https://blog.magnolia-ca.eu/hello/",
         "pubDate": "2026-12-17T20:21:14.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Using a Terminal Built in 1983 Showed Me systemd Is Hooking Into bash To Silently Reveal Machine Information",
+        "link": "https://changelog.complete.org/archives/45354-using-a-terminal-built-in-1983-showed-me-systemd-is-hooking-into-bash-to-silently-reveal-machine-information",
+        "pubDate": "2026-12-18T08:06:49.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "8 years with Gleam",
+        "link": "https://crowdhailer.me/2026-12-17/8-years-with-gleam/",
+        "pubDate": "2026-12-18T09:03:12.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "The ADHD simulator",
+        "link": "https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html",
+        "pubDate": "2026-12-18T11:40:34.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "The irony behind Anna's Archive shutdown",
+        "link": "https://carette.xyz/posts/money_vs_justice/",
+        "pubDate": "2026-12-18T13:50:31.000Z",
         "feedId": "lobsters"
       },
       {
@@ -116,27 +140,27 @@
         "feedId": "lobsters"
       },
       {
+        "title": "macOS securityd hands the System keychain master key to any process",
+        "link": "https://seriot.ch/security/macos_securityd_system.html",
+        "pubDate": "2026-12-17T22:02:08.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Virtualization Research on Microkernels",
+        "link": "https://pooladkhay.com/posts/virtualization-research-on-microkernels/",
+        "pubDate": "2026-12-18T10:19:46.000Z",
+        "feedId": "lobsters"
+      },
+      {
         "title": "Introducing HTC, The Haskell Typechecker",
         "link": "https://artingh.com/posts/introducing-htc/index.html",
         "pubDate": "2026-12-17T12:36:56.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "Internet Friends",
-        "link": "https://xkcd.com/3338/",
-        "pubDate": "2026-12-16T19:57:12.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Devine Lu Linvega - Computers in Amber | Øredev 2026",
-        "link": "https://www.youtube.com/watch?v=LctBimd4ewk",
-        "pubDate": "2026-12-17T16:31:14.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Feed readers have design issues",
-        "link": "https://dynomight.net/feed-readers/",
-        "pubDate": "2026-12-16T21:10:20.000Z",
+        "title": "The resurrection of StaLIN",
+        "link": "http://www.call-with-current-continuation.org/articles/resurrection-of-stalin.txt",
+        "pubDate": "2026-12-18T10:45:21.000Z",
         "feedId": "lobsters"
       },
       {
@@ -146,45 +170,21 @@
         "feedId": "lobsters"
       },
       {
-        "title": "macOS securityd hands the System keychain master key to any process",
-        "link": "https://seriot.ch/security/macos_securityd_system.html",
-        "pubDate": "2026-12-17T22:02:08.000Z",
+        "title": "Devine Lu Linvega - Computers in Amber | Øredev 2026",
+        "link": "https://www.youtube.com/watch?v=LctBimd4ewk",
+        "pubDate": "2026-12-17T16:31:14.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "The end of Anna's Archive",
-        "link": "https://annas-archive.gl/",
-        "pubDate": "2026-12-17T02:37:41.000Z",
+        "title": "What are you doing this weekend?",
+        "link": "https://lobste.rs/s/rdx7ps/what_are_you_doing_this_weekend",
+        "pubDate": "2026-12-18T13:14:33.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "Renovate celebrates its 10th anniversary",
-        "link": "https://www.mend.io/blog/mend-renovate-10th-anniversary/",
-        "pubDate": "2026-12-17T22:54:07.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Advent of Kludge",
-        "link": "https://aoeu.us/advent-of-kludge/",
-        "pubDate": "2026-12-17T21:36:31.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Enforcing causally-ordered message delivery on the sender’s side",
-        "link": "https://decomposition.al/blog/2023/01/18/enforcing-causally-ordered-message-delivery-on-the-senders-side/",
-        "pubDate": "2026-12-17T23:59:52.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "CVE-2026-145930 \"Dirty Wrap\": Linux privilege escalation on every kernel from v4.20 (2018) to v7.4-rc6",
-        "link": "https://seclists.org/oss-sec/2026/q4/1214",
-        "pubDate": "2026-12-16T22:54:22.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Own Your Phone initiative",
-        "link": "https://www.ownyourphone.org/",
-        "pubDate": "2026-12-16T19:08:26.000Z",
+        "title": "Internet Friends",
+        "link": "https://xkcd.com/3338/",
+        "pubDate": "2026-12-16T19:57:12.000Z",
         "feedId": "lobsters"
       }
     ]
@@ -192,6 +192,12 @@
   "arstechnica": {
     "id": "arstechnica",
     "items": [
+      {
+        "title": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?",
+        "link": "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/",
+        "pubDate": "2026-12-18T12:00:01.000Z",
+        "feedId": "arstechnica"
+      },
       {
         "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
         "link": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
@@ -275,18 +281,36 @@
         "link": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
         "pubDate": "2026-12-16T18:47:34.000Z",
         "feedId": "arstechnica"
-      },
-      {
-        "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
-        "link": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
-        "pubDate": "2026-12-16T17:49:10.000Z",
-        "feedId": "arstechnica"
       }
     ]
   },
   "axios": {
     "id": "axios",
     "items": [
+      {
+        "title": "Soaring health costs are splitting up some couples' insurance coverage",
+        "link": "https://www.axios.com/2026/12/18/health-coverage-cuts-spouses",
+        "pubDate": "2026-12-18T14:27:45.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "The U.S. economy may not be in a recession, but the housing market is",
+        "link": "https://www.axios.com/2026/12/18/housing-homebuilder-lennar-rates",
+        "pubDate": "2026-12-18T12:20:04.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "How natural gas is gaining ground among Democrats",
+        "link": "https://www.axios.com/2026/12/18/natural-gas-gaining-ground-democrats",
+        "pubDate": "2026-12-18T10:15:19.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "\"The Axios Show\": How Rep. DeLauro picks her battles with Trump",
+        "link": "https://www.axios.com/2026/12/18/rosa-delauro-the-axios-show-trump",
+        "pubDate": "2026-12-18T10:00:07.000Z",
+        "feedId": "axios"
+      },
       {
         "title": "Bitter fights overshadow late breakthroughs in GOP's final sprint",
         "link": "https://www.axios.com/2026/12/18/senate-republicans-lutnick-congress-trump",
@@ -352,36 +376,24 @@
         "link": "https://www.axios.com/2026/12/17/trump-epstein-files-veto-how-congress-override",
         "pubDate": "2026-12-17T12:56:17.000Z",
         "feedId": "axios"
-      },
-      {
-        "title": "Trump vetoes bill calling for release of more Epstein files",
-        "link": "https://www.axios.com/2026/12/17/trump-epstein-files-bill-veto",
-        "pubDate": "2026-12-17T11:54:37.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Senate Republicans sharpen their knives for Lutnick",
-        "link": "https://www.axios.com/2026/12/17/senate-lutnick-hearing-commerce-nvidia",
-        "pubDate": "2026-12-17T10:47:19.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "How Medicare fails at containing health costs compared with other countries",
-        "link": "https://www.axios.com/2026/12/17/health-care-medicare-high-costs-countries",
-        "pubDate": "2026-12-17T10:30:05.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "How Democratic governors could test Trump's National Guard deployment",
-        "link": "https://www.axios.com/2026/12/17/trump-national-guard-dc-deployment-democratic-governor",
-        "pubDate": "2026-12-17T10:22:12.000Z",
-        "feedId": "axios"
       }
     ]
   },
   "longreads": {
     "id": "longreads",
     "items": [
+      {
+        "title": "The Top 5 Longreads of the Week",
+        "link": "https://longreads.com/2026/12/18/the-top-5-longreads-of-the-week-637/",
+        "pubDate": "2026-12-18T10:00:00.000Z",
+        "feedId": "longreads"
+      },
+      {
+        "title": "Best of 2026: The Stories You Missed",
+        "link": "https://longreads.com/2026/12/18/stories-you-missed/",
+        "pubDate": "2026-12-18T10:00:00.000Z",
+        "feedId": "longreads"
+      },
       {
         "title": "The Smell of Fear",
         "link": "https://longreads.com/2026/12/17/the-smell-of-fear/",
@@ -458,18 +470,6 @@
         "title": "My Nights with the Lonely Crowd",
         "link": "https://longreads.com/2026/12/14/my-nights-with-the-lonely-crowd/",
         "pubDate": "2026-12-14T14:34:09.000Z",
-        "feedId": "longreads"
-      },
-      {
-        "title": "She Spent Years Trying to Save Her Daughter on S.F.’s Streets. Then Came the Call: ‘Mom, I Had a Baby.’",
-        "link": "https://longreads.com/2026/12/14/san-francisco-addiction-family/",
-        "pubDate": "2026-12-14T12:00:00.000Z",
-        "feedId": "longreads"
-      },
-      {
-        "title": "Best of 2026: Our Most Popular Originals of the Year",
-        "link": "https://longreads.com/2026/12/14/most-popular-originals/",
-        "pubDate": "2026-12-14T10:00:00.000Z",
         "feedId": "longreads"
       }
     ]
