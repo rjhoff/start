@@ -3,15 +3,75 @@
     "id": "hn",
     "items": [
       {
-        "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-        "link": "https://twitter.com/mark_k/status/2134189805395120497",
-        "pubDate": "2026-12-19T14:06:24.000Z",
+        "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+        "link": "https://news.ycombinator.com/item?id=50968353",
+        "pubDate": "2026-12-19T18:29:30.000Z",
         "feedId": "hn"
       },
       {
-        "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-        "link": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-        "pubDate": "2026-12-19T13:39:22.000Z",
+        "title": "SoCal cop tracked wife with Flock cameras for 2 years, prosecutors say",
+        "link": "https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege",
+        "pubDate": "2026-12-19T18:23:30.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Capitalism and Inefficient Consumption",
+        "link": "https://drafts.interfluidity.com/2026/12/15/capitalism-and-inefficient-consumption/index.html",
+        "pubDate": "2026-12-19T18:19:24.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Brilliant Computer Chip Diné Weaving",
+        "link": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+        "pubDate": "2026-12-19T17:58:06.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Are we over Electron yet?",
+        "link": "https://areweoverelectronyet.com/",
+        "pubDate": "2026-12-19T17:52:01.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "New antibiotic found in Canadian soil targets bacteria that causes tuberculosis",
+        "link": "https://www.reuters.com/business/healthcare-pharmaceuticals/new-antibiotic-found-canadian-soil-targets-bacteria-that-causes-tuberculosis-2026-12-16/",
+        "pubDate": "2026-12-19T17:41:49.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+        "link": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+        "pubDate": "2026-12-19T17:41:33.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Google releases an open-source tool that reduces coding agent token usage",
+        "link": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+        "pubDate": "2026-12-19T16:58:16.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Low Tech Webring Directory",
+        "link": "https://emreed.net/LowTech_Directory",
+        "pubDate": "2026-12-19T16:16:56.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+        "link": "https://github.com/the-shop/mitnc",
+        "pubDate": "2026-12-19T16:14:51.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
+        "link": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
+        "pubDate": "2026-12-19T15:58:33.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+        "link": "https://twitter.com/mark_k/status/2134189805395120497",
+        "pubDate": "2026-12-19T14:06:24.000Z",
         "feedId": "hn"
       },
       {
@@ -30,66 +90,6 @@
         "title": "Gitlab.com now supports post-quantum SSH keys",
         "link": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
         "pubDate": "2026-12-19T03:32:27.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Ask HN: How can one help improve open models?",
-        "link": "https://news.ycombinator.com/item?id=50960937",
-        "pubDate": "2026-12-19T03:07:18.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Expanding our safeguards on AI research",
-        "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-        "pubDate": "2026-12-19T01:45:19.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
-        "link": "https://weirdware.io/aurora/cyberpunk-performance.html",
-        "pubDate": "2026-12-19T01:31:44.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Three bugs in Anthropic's verified Rattle parser",
-        "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-        "pubDate": "2026-12-18T23:17:24.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "GTA VI Now Playable at 30 FPS on Linux",
-        "link": "https://portwatch-vi.xyz/",
-        "pubDate": "2026-12-18T21:47:17.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Muse Glimmer 1.5",
-        "link": "https://dev.meta.ai/models/muse-glimmer",
-        "pubDate": "2026-12-18T21:24:54.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
-        "link": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
-        "pubDate": "2026-12-18T20:56:56.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "New versions of CockroachDB are going to be closed source",
-        "link": "https://www.cockroachlabs.com/blog/source-code-protection/",
-        "pubDate": "2026-12-18T20:50:26.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Bongo Cat",
-        "link": "https://bongo.cat/",
-        "pubDate": "2026-12-18T20:06:49.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
-        "link": "https://github.com/V3sr/chonk.cpp",
-        "pubDate": "2026-12-18T19:57:18.000Z",
         "feedId": "hn"
       }
     ]
@@ -122,21 +122,9 @@
         "feedId": "lobsters"
       },
       {
-        "title": "The ADHD simulator",
-        "link": "https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html",
-        "pubDate": "2026-12-18T11:40:34.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Git prepares for its 3.0 release",
-        "link": "https://lwn.net/SubscriberLink/1113183/274435b7696666a2/",
-        "pubDate": "2026-12-18T17:15:24.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Magnolia, a free post-quantum CA operated in Europe",
-        "link": "https://blog.magnolia-ca.eu/hello/",
-        "pubDate": "2026-12-17T20:21:14.000Z",
+        "title": "Semantic Versioning is Dead",
+        "link": "https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html",
+        "pubDate": "2026-12-19T15:55:05.000Z",
         "feedId": "lobsters"
       },
       {
@@ -146,9 +134,15 @@
         "feedId": "lobsters"
       },
       {
-        "title": "Using a Terminal Built in 1983 Showed Me systemd Is Hooking Into bash To Silently Reveal Machine Information",
-        "link": "https://changelog.complete.org/archives/45354-using-a-terminal-built-in-1983-showed-me-systemd-is-hooking-into-bash-to-silently-reveal-machine-information",
-        "pubDate": "2026-12-18T08:06:49.000Z",
+        "title": "Git prepares for its 3.0 release",
+        "link": "https://lwn.net/SubscriberLink/1113183/274435b7696666a2/",
+        "pubDate": "2026-12-18T17:15:24.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Are we over Electron yet?",
+        "link": "https://areweoverelectronyet.com",
+        "pubDate": "2026-12-19T17:56:52.000Z",
         "feedId": "lobsters"
       },
       {
@@ -158,33 +152,39 @@
         "feedId": "lobsters"
       },
       {
-        "title": "It took me 13 years to build a successor to Excel VBA",
-        "link": "https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor",
-        "pubDate": "2026-12-18T21:14:25.000Z",
+        "title": "The ADHD simulator",
+        "link": "https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html",
+        "pubDate": "2026-12-18T11:40:34.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "8 years with Gleam",
-        "link": "https://crowdhailer.me/2026-12-17/8-years-with-gleam/",
-        "pubDate": "2026-12-18T09:03:12.000Z",
+        "title": "Linear scan register allocation in Datalog",
+        "link": "https://bernsteinbear.com/blog/lsra-datalog/",
+        "pubDate": "2026-12-19T17:59:56.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "The internet didn't get worse, you just got old",
-        "link": "https://www.seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/",
-        "pubDate": "2026-12-19T07:54:43.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "What are you doing this weekend?",
-        "link": "https://lobste.rs/s/rdx7ps/what_are_you_doing_this_weekend",
-        "pubDate": "2026-12-18T13:14:33.000Z",
+        "title": "Magnolia, a free post-quantum CA operated in Europe",
+        "link": "https://blog.magnolia-ca.eu/hello/",
+        "pubDate": "2026-12-17T20:21:14.000Z",
         "feedId": "lobsters"
       },
       {
         "title": "byhand.website",
         "link": "https://byhand.website/",
         "pubDate": "2026-12-19T00:18:44.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "It took me 13 years to build a successor to Excel VBA",
+        "link": "https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor",
+        "pubDate": "2026-12-18T21:14:25.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "The internet didn't get worse, you just got old",
+        "link": "https://www.seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/",
+        "pubDate": "2026-12-19T07:54:43.000Z",
         "feedId": "lobsters"
       }
     ]
@@ -288,6 +288,12 @@
     "id": "axios",
     "items": [
       {
+        "title": "Unavoidable reckonings coming for Congress",
+        "link": "https://www.axios.com/2026/12/19/congress-china-ai-national-debt-social-security",
+        "pubDate": "2026-12-19T16:45:05.000Z",
+        "feedId": "axios"
+      },
+      {
         "title": "The security nightmare hiding inside OpenAI's Skydive",
         "link": "https://www.axios.com/2026/12/19/openai-skydive-security-nightmare",
         "pubDate": "2026-12-19T15:07:24.000Z",
@@ -369,12 +375,6 @@
         "title": "Bitter fights overshadow late breakthroughs in GOP's final sprint",
         "link": "https://www.axios.com/2026/12/18/senate-republicans-lutnick-congress-trump",
         "pubDate": "2026-12-18T00:33:09.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Scoop: Trump hires \"true MAGA warrior\" Caroline Wren",
-        "link": "https://www.axios.com/2026/12/17/scoop-trump-hires-true-maga-warrior-caroline-wren",
-        "pubDate": "2026-12-17T20:55:34.000Z",
         "feedId": "axios"
       }
     ]
