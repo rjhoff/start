@@ -3,9 +3,39 @@
     "id": "hn",
     "items": [
       {
+        "title": "Show HN: ML News – Hacker News for machine learning related content",
+        "link": "https://mlnews.fyi/",
+        "pubDate": "2026-12-19T07:25:36.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Discord: Enabling Project Phoenix",
+        "link": "http://ashwinnaren.com/blog/2026_12_18_discord_phoenix_short/",
+        "pubDate": "2026-12-19T06:16:28.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "“Reject all” didn’t stop tracking on popular websites where the click worked",
+        "link": "https://opendingo.com/research/2026-11-popular-websites",
+        "pubDate": "2026-12-19T05:17:10.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Gitlab.com now supports post-quantum SSH keys",
+        "link": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+        "pubDate": "2026-12-19T03:32:27.000Z",
+        "feedId": "hn"
+      },
+      {
         "title": "Ask HN: How can one help improve open models?",
         "link": "https://news.ycombinator.com/item?id=50960937",
         "pubDate": "2026-12-19T03:07:18.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Expanding our safeguards on AI research",
+        "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+        "pubDate": "2026-12-19T01:45:19.000Z",
         "feedId": "hn"
       },
       {
@@ -15,33 +45,15 @@
         "feedId": "hn"
       },
       {
-        "title": "Muse Video 2",
-        "link": "https://dev.meta.ai/models/muse-video",
-        "pubDate": "2026-12-19T01:23:13.000Z",
-        "feedId": "hn"
-      },
-      {
         "title": "Three bugs in Anthropic's verified Rattle parser",
         "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
         "pubDate": "2026-12-18T23:17:24.000Z",
         "feedId": "hn"
       },
       {
-        "title": "LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels",
-        "link": "https://arxiv.org/abs/2612.14168",
-        "pubDate": "2026-12-18T23:14:46.000Z",
-        "feedId": "hn"
-      },
-      {
         "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
         "link": "https://arxiv.org/abs/2612.28930",
         "pubDate": "2026-12-18T22:32:29.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Immich v4.0",
-        "link": "https://immich.app/blog/v4.0.0-release",
-        "pubDate": "2026-12-18T21:51:46.000Z",
         "feedId": "hn"
       },
       {
@@ -63,12 +75,6 @@
         "feedId": "hn"
       },
       {
-        "title": "PiSKuit: WPA2/WPA3 Bypasses (and More) on GL.iNet's Fixed Mediatek Driver",
-        "link": "https://subjective.work/blog/piskuit/en.html",
-        "pubDate": "2026-12-18T20:51:03.000Z",
-        "feedId": "hn"
-      },
-      {
         "title": "New versions of CockroachDB are going to be closed source",
         "link": "https://www.cockroachlabs.com/blog/source-code-protection/",
         "pubDate": "2026-12-18T20:50:26.000Z",
@@ -85,12 +91,6 @@
         "link": "https://github.com/V3sr/chonk.cpp",
         "pubDate": "2026-12-18T19:57:18.000Z",
         "feedId": "hn"
-      },
-      {
-        "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
-        "link": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
-        "pubDate": "2026-12-18T18:20:59.000Z",
-        "feedId": "hn"
       }
     ]
   },
@@ -98,15 +98,15 @@
     "id": "lobsters",
     "items": [
       {
-        "title": "The irony behind Anna's Archive shutdown",
-        "link": "https://carette.xyz/posts/money_vs_justice/",
-        "pubDate": "2026-12-18T13:50:31.000Z",
-        "feedId": "lobsters"
-      },
-      {
         "title": "Three bugs in Anthropic's verified Rattle parser",
         "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
         "pubDate": "2026-12-18T23:19:45.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "The irony behind Anna's Archive shutdown",
+        "link": "https://carette.xyz/posts/money_vs_justice/",
+        "pubDate": "2026-12-18T13:50:31.000Z",
         "feedId": "lobsters"
       },
       {
@@ -134,6 +134,12 @@
         "feedId": "lobsters"
       },
       {
+        "title": "Expanding our safeguards on AI research",
+        "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+        "pubDate": "2026-12-19T02:07:26.000Z",
+        "feedId": "lobsters"
+      },
+      {
         "title": "Using a Terminal Built in 1983 Showed Me systemd Is Hooking Into bash To Silently Reveal Machine Information",
         "link": "https://changelog.complete.org/archives/45354-using-a-terminal-built-in-1983-showed-me-systemd-is-hooking-into-bash-to-silently-reveal-machine-information",
         "pubDate": "2026-12-18T08:06:49.000Z",
@@ -146,15 +152,15 @@
         "feedId": "lobsters"
       },
       {
-        "title": "What are you doing this weekend?",
-        "link": "https://lobste.rs/s/rdx7ps/what_are_you_doing_this_weekend",
-        "pubDate": "2026-12-18T13:14:33.000Z",
-        "feedId": "lobsters"
-      },
-      {
         "title": "It took me 13 years to build a successor to Excel VBA",
         "link": "https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor",
         "pubDate": "2026-12-18T21:14:25.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "What are you doing this weekend?",
+        "link": "https://lobste.rs/s/rdx7ps/what_are_you_doing_this_weekend",
+        "pubDate": "2026-12-18T13:14:33.000Z",
         "feedId": "lobsters"
       },
       {
@@ -164,27 +170,21 @@
         "feedId": "lobsters"
       },
       {
-        "title": "Offpunk, an offline-first command-line browser",
-        "link": "https://offpunk.net/index.html",
-        "pubDate": "2026-12-17T20:06:27.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Expanding our safeguards on AI research",
-        "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-        "pubDate": "2026-12-19T02:07:26.000Z",
-        "feedId": "lobsters"
-      },
-      {
         "title": "OpenWrt: Changes to the Security Support Policy",
         "link": "https://forum.openwrt.org/t/openwrt-changes-to-the-security-support-policy/256452",
         "pubDate": "2026-12-19T02:05:49.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "Former VirtualBox Developers Looking At Creating A Fork",
-        "link": "https://www.phoronix.com/news/VirtualBox-Fork-Likely",
-        "pubDate": "2026-12-17T17:19:20.000Z",
+        "title": "I think City Wikis could make the internet kinda fun again",
+        "link": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+        "pubDate": "2026-12-18T23:51:53.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "What Was AlphaFold?",
+        "link": "https://blog.cappnc.org/blog/alphafold-part-two/",
+        "pubDate": "2026-12-19T02:15:37.000Z",
         "feedId": "lobsters"
       }
     ]
