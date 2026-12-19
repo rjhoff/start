@@ -3,21 +3,27 @@
     "id": "hn",
     "items": [
       {
-        "title": "Show HN: ML News – Hacker News for machine learning related content",
-        "link": "https://mlnews.fyi/",
-        "pubDate": "2026-12-19T07:25:36.000Z",
+        "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+        "link": "https://twitter.com/mark_k/status/2134189805395120497",
+        "pubDate": "2026-12-19T14:06:24.000Z",
         "feedId": "hn"
       },
       {
-        "title": "Discord: Enabling Project Phoenix",
-        "link": "http://ashwinnaren.com/blog/2026_12_18_discord_phoenix_short/",
-        "pubDate": "2026-12-19T06:16:28.000Z",
+        "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+        "link": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+        "pubDate": "2026-12-19T13:39:22.000Z",
         "feedId": "hn"
       },
       {
-        "title": "“Reject all” didn’t stop tracking on popular websites where the click worked",
-        "link": "https://opendingo.com/research/2026-11-popular-websites",
-        "pubDate": "2026-12-19T05:17:10.000Z",
+        "title": "The Wastefulness of Tech",
+        "link": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
+        "pubDate": "2026-12-19T13:30:02.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+        "link": "https://news.ycombinator.com/item?id=50962809",
+        "pubDate": "2026-12-19T08:04:59.000Z",
         "feedId": "hn"
       },
       {
@@ -48,12 +54,6 @@
         "title": "Three bugs in Anthropic's verified Rattle parser",
         "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
         "pubDate": "2026-12-18T23:17:24.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
-        "link": "https://arxiv.org/abs/2612.28930",
-        "pubDate": "2026-12-18T22:32:29.000Z",
         "feedId": "hn"
       },
       {
@@ -98,6 +98,12 @@
     "id": "lobsters",
     "items": [
       {
+        "title": "What code looks like when you're blind",
+        "link": "https://quin.fyi/posts/what-code-looks-like.html",
+        "pubDate": "2026-12-18T23:15:58.000Z",
+        "feedId": "lobsters"
+      },
+      {
         "title": "Three bugs in Anthropic's verified Rattle parser",
         "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
         "pubDate": "2026-12-18T23:19:45.000Z",
@@ -110,9 +116,9 @@
         "feedId": "lobsters"
       },
       {
-        "title": "What code looks like when you're blind",
-        "link": "https://quin.fyi/posts/what-code-looks-like.html",
-        "pubDate": "2026-12-18T23:15:58.000Z",
+        "title": "Now you can change GNOME default terminal",
+        "link": "https://blogs.gnome.org/ignapk/2026/12/07/flatpak-stf-finalizing-terminal-intent/",
+        "pubDate": "2026-12-19T11:16:40.000Z",
         "feedId": "lobsters"
       },
       {
@@ -134,9 +140,9 @@
         "feedId": "lobsters"
       },
       {
-        "title": "Expanding our safeguards on AI research",
-        "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-        "pubDate": "2026-12-19T02:07:26.000Z",
+        "title": "XMPP Channel Binding",
+        "link": "https://blog.prosody.im/channel-binding/",
+        "pubDate": "2026-12-19T10:50:04.000Z",
         "feedId": "lobsters"
       },
       {
@@ -146,9 +152,9 @@
         "feedId": "lobsters"
       },
       {
-        "title": "8 years with Gleam",
-        "link": "https://crowdhailer.me/2026-12-17/8-years-with-gleam/",
-        "pubDate": "2026-12-18T09:03:12.000Z",
+        "title": "Progress on Fearless SIMD since v1.0",
+        "link": "https://linebender.org/blog/progress-since-fearless-simd-1-0/",
+        "pubDate": "2026-12-19T13:32:48.000Z",
         "feedId": "lobsters"
       },
       {
@@ -158,33 +164,27 @@
         "feedId": "lobsters"
       },
       {
+        "title": "8 years with Gleam",
+        "link": "https://crowdhailer.me/2026-12-17/8-years-with-gleam/",
+        "pubDate": "2026-12-18T09:03:12.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "The internet didn't get worse, you just got old",
+        "link": "https://www.seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/",
+        "pubDate": "2026-12-19T07:54:43.000Z",
+        "feedId": "lobsters"
+      },
+      {
         "title": "What are you doing this weekend?",
         "link": "https://lobste.rs/s/rdx7ps/what_are_you_doing_this_weekend",
         "pubDate": "2026-12-18T13:14:33.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "The resurrection of StaLIN",
-        "link": "http://www.call-with-current-continuation.org/articles/resurrection-of-stalin.txt",
-        "pubDate": "2026-12-18T10:45:21.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "OpenWrt: Changes to the Security Support Policy",
-        "link": "https://forum.openwrt.org/t/openwrt-changes-to-the-security-support-policy/256452",
-        "pubDate": "2026-12-19T02:05:49.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "I think City Wikis could make the internet kinda fun again",
-        "link": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
-        "pubDate": "2026-12-18T23:51:53.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "What Was AlphaFold?",
-        "link": "https://blog.cappnc.org/blog/alphafold-part-two/",
-        "pubDate": "2026-12-19T02:15:37.000Z",
+        "title": "byhand.website",
+        "link": "https://byhand.website/",
+        "pubDate": "2026-12-19T00:18:44.000Z",
         "feedId": "lobsters"
       }
     ]
@@ -192,6 +192,12 @@
   "arstechnica": {
     "id": "arstechnica",
     "items": [
+      {
+        "title": "Trump aims to cement lax methane rules for oil and gas",
+        "link": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
+        "pubDate": "2026-12-19T12:15:32.000Z",
+        "feedId": "arstechnica"
+      },
       {
         "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
         "link": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
@@ -275,18 +281,36 @@
         "link": "https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official/",
         "pubDate": "2026-12-18T15:47:52.000Z",
         "feedId": "arstechnica"
-      },
-      {
-        "title": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?",
-        "link": "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/",
-        "pubDate": "2026-12-18T12:00:01.000Z",
-        "feedId": "arstechnica"
       }
     ]
   },
   "axios": {
     "id": "axios",
     "items": [
+      {
+        "title": "The security nightmare hiding inside OpenAI's Skydive",
+        "link": "https://www.axios.com/2026/12/19/openai-skydive-security-nightmare",
+        "pubDate": "2026-12-19T15:07:24.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "\"AI Chernobyl\": Inside the safety brain drain hitting OpenAI, Anthropic and Google",
+        "link": "https://www.axios.com/2026/12/19/ai-chernobyl-inside-the-ai-safety-brain-drain",
+        "pubDate": "2026-12-19T15:05:51.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "Trump looks to chart post-Bibi course in first meeting with Eisenkot",
+        "link": "https://www.axios.com/2026/12/19/trump-eisenkot-meeting-agenda",
+        "pubDate": "2026-12-19T12:00:09.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "17 states shrink amid Trump's immigration crackdown, the most since World War II",
+        "link": "https://www.axios.com/2026/12/19/us-population-shrinks-wwii-immigration-states",
+        "pubDate": "2026-12-19T11:30:06.000Z",
+        "feedId": "axios"
+      },
       {
         "title": "Mangione sentenced to more than 35 years in UnitedHealthcare CEO's killing",
         "link": "https://www.axios.com/2026/12/18/luigi-mangione-sentenced-ceo-killing",
@@ -351,30 +375,6 @@
         "title": "Scoop: Trump hires \"true MAGA warrior\" Caroline Wren",
         "link": "https://www.axios.com/2026/12/17/scoop-trump-hires-true-maga-warrior-caroline-wren",
         "pubDate": "2026-12-17T20:55:34.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "AG Blanche says he has no knowledge on Alice Huang indictment",
-        "link": "https://www.axios.com/2026/12/17/blanche-alice-huang-indictment-lutnick-testimony",
-        "pubDate": "2026-12-17T20:53:43.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Epstein files fight enters a new phase after Trump's veto defeat",
-        "link": "https://www.axios.com/2026/12/17/epstein-files-veto-trump-congress-lawsuit-courts-victims",
-        "pubDate": "2026-12-17T20:49:09.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Congress overrides Trump's Epstein veto",
-        "link": "https://www.axios.com/2026/12/17/trump-veto-override-epstein-house-congress",
-        "pubDate": "2026-12-17T19:20:35.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Lutnick goes toe-to-toe with senators in contentious Nvidia hearing",
-        "link": "https://www.axios.com/2026/12/17/nvidia-congress-commerce-howard-lutnick",
-        "pubDate": "2026-12-17T18:11:54.000Z",
         "feedId": "axios"
       }
     ]
