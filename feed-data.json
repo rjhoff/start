@@ -3,27 +3,63 @@
     "id": "hn",
     "items": [
       {
+        "title": "Block Anthropic traffic from your websites",
+        "link": "https://github.com/LEXUGE/robotic",
+        "pubDate": "2026-12-20T12:37:23.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+        "link": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+        "pubDate": "2026-12-20T11:13:15.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
+        "link": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388",
+        "pubDate": "2026-12-20T10:44:11.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "40C3 – Schedule Calendar",
+        "link": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
+        "pubDate": "2026-12-20T10:20:00.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Google confirms sign-in requirement for extensive search results",
+        "link": "https://www.androidauthority.com/google-search-account-comment-3747661/",
+        "pubDate": "2026-12-20T10:19:42.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Show HN: A web browser for going down rabbit holes",
+        "link": "https://news.ycombinator.com/item?id=50975131",
+        "pubDate": "2026-12-20T09:50:06.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Can Archives Remain Open in the Age of AI?",
+        "link": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
+        "pubDate": "2026-12-20T07:51:46.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "TypeScript's new Content Mapper API is a big deal",
+        "link": "https://colinhacks.com/essays/typescript-content-mappers",
+        "pubDate": "2026-12-20T07:48:49.000Z",
+        "feedId": "hn"
+      },
+      {
         "title": "AMD's Venice SoC: Navigating the Data Canals",
         "link": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
         "pubDate": "2026-12-20T03:36:13.000Z",
         "feedId": "hn"
       },
       {
-        "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
-        "link": "https://compute.cheap/models/deepseek-v4-1-flash",
-        "pubDate": "2026-12-20T02:44:21.000Z",
-        "feedId": "hn"
-      },
-      {
         "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
         "link": "https://github.com/gianklug/esp-dect",
         "pubDate": "2026-12-20T02:43:03.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Claudnt: A chatbot that refuses every request",
-        "link": "https://www.daniellitt.com/research-preview/",
-        "pubDate": "2026-12-20T02:16:33.000Z",
         "feedId": "hn"
       },
       {
@@ -39,27 +75,9 @@
         "feedId": "hn"
       },
       {
-        "title": "SSHush – a policy-aware SSH agent",
-        "link": "https://sshu.sh/",
-        "pubDate": "2026-12-19T22:27:57.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Signal Desktop Retains Contact Info After You Delete a Chat",
-        "link": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/",
-        "pubDate": "2026-12-19T20:49:45.000Z",
-        "feedId": "hn"
-      },
-      {
         "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
         "link": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
         "pubDate": "2026-12-19T20:02:01.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
-        "link": "https://news.ycombinator.com/item?id=50968901",
-        "pubDate": "2026-12-19T19:18:21.000Z",
         "feedId": "hn"
       },
       {
@@ -73,24 +91,6 @@
         "link": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
         "pubDate": "2026-12-19T17:58:06.000Z",
         "feedId": "hn"
-      },
-      {
-        "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-        "link": "https://github.com/the-shop/mitnc",
-        "pubDate": "2026-12-19T16:14:51.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "1Password to stop using Linux devices after fake job interview led to breach",
-        "link": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
-        "pubDate": "2026-12-19T15:15:45.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "What code looks like when you're blind",
-        "link": "https://quin.fyi/posts/what-code-looks-like.html",
-        "pubDate": "2026-12-19T14:10:05.000Z",
-        "feedId": "hn"
       }
     ]
   },
@@ -98,9 +98,9 @@
     "id": "lobsters",
     "items": [
       {
-        "title": "What code looks like when you're blind",
-        "link": "https://quin.fyi/posts/what-code-looks-like.html",
-        "pubDate": "2026-12-18T23:15:58.000Z",
+        "title": "Adobe Must Die",
+        "link": "https://www.youtube.com/watch?v=5Xhs11FMI0w",
+        "pubDate": "2026-12-20T04:13:26.000Z",
         "feedId": "lobsters"
       },
       {
@@ -110,21 +110,21 @@
         "feedId": "lobsters"
       },
       {
+        "title": "What code looks like when you're blind",
+        "link": "https://quin.fyi/posts/what-code-looks-like.html",
+        "pubDate": "2026-12-18T23:15:58.000Z",
+        "feedId": "lobsters"
+      },
+      {
         "title": "Three bugs in Anthropic's verified Rattle parser",
         "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
         "pubDate": "2026-12-18T23:19:45.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "Adobe Must Die",
-        "link": "https://www.youtube.com/watch?v=5Xhs11FMI0w",
-        "pubDate": "2026-12-20T04:13:26.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Now you can change GNOME default terminal",
-        "link": "https://blogs.gnome.org/ignapk/2026/12/07/flatpak-stf-finalizing-terminal-intent/",
-        "pubDate": "2026-12-19T11:16:40.000Z",
+        "title": "Ruby 4.1 Is the Most Memory Efficient Version of Ruby",
+        "link": "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/",
+        "pubDate": "2026-12-20T05:42:33.000Z",
         "feedId": "lobsters"
       },
       {
@@ -134,15 +134,27 @@
         "feedId": "lobsters"
       },
       {
+        "title": "Is this a pigeon? (×300)",
+        "link": "https://johnlian.net/posts/wingdex/",
+        "pubDate": "2026-12-20T02:30:47.000Z",
+        "feedId": "lobsters"
+      },
+      {
         "title": "Nitrokey is now  FIDO Level 2 certified",
         "link": "https://www.nitrokey.com/blog/2026/nitrokey-3-firmware-v20",
         "pubDate": "2026-12-19T21:14:39.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "The irony behind Anna's Archive shutdown",
-        "link": "https://carette.xyz/posts/money_vs_justice/",
-        "pubDate": "2026-12-18T13:50:31.000Z",
+        "title": "Pwning the Wii: Contentbomb",
+        "link": "https://layle.me/posts/contentbomb/",
+        "pubDate": "2026-12-20T08:49:29.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Now you can change GNOME default terminal",
+        "link": "https://blogs.gnome.org/ignapk/2026/12/07/flatpak-stf-finalizing-terminal-intent/",
+        "pubDate": "2026-12-19T11:16:40.000Z",
         "feedId": "lobsters"
       },
       {
@@ -158,9 +170,9 @@
         "feedId": "lobsters"
       },
       {
-        "title": "Is this a pigeon? (×300)",
-        "link": "https://johnlian.net/posts/wingdex/",
-        "pubDate": "2026-12-20T02:30:47.000Z",
+        "title": "The irony behind Anna's Archive shutdown",
+        "link": "https://carette.xyz/posts/money_vs_justice/",
+        "pubDate": "2026-12-18T13:50:31.000Z",
         "feedId": "lobsters"
       },
       {
@@ -170,21 +182,9 @@
         "feedId": "lobsters"
       },
       {
-        "title": "Tomy Tutor Transfer: a bitbanged serial port in TMS9995 assembly",
-        "link": "http://oldvcr.blogspot.com/2026/12/tomy-tutor-transfer-bitbanged-serial.html",
-        "pubDate": "2026-12-20T06:01:13.000Z",
-        "feedId": "lobsters"
-      },
-      {
         "title": "Progress on Fearless SIMD since v1.0",
         "link": "https://linebender.org/blog/progress-since-fearless-simd-1-0/",
         "pubDate": "2026-12-19T13:32:48.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "XMPP Channel Binding",
-        "link": "https://blog.prosody.im/channel-binding/",
-        "pubDate": "2026-12-19T10:50:04.000Z",
         "feedId": "lobsters"
       }
     ]
@@ -192,6 +192,12 @@
   "arstechnica": {
     "id": "arstechnica",
     "items": [
+      {
+        "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+        "link": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
+        "pubDate": "2026-12-20T12:05:36.000Z",
+        "feedId": "arstechnica"
+      },
       {
         "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
         "link": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
@@ -275,18 +281,30 @@
         "link": "https://arstechnica.com/science/2026/12/edible-battery-noodles-used-to-power-implants/",
         "pubDate": "2026-12-18T17:00:17.000Z",
         "feedId": "arstechnica"
-      },
-      {
-        "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
-        "link": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
-        "pubDate": "2026-12-18T16:33:45.000Z",
-        "feedId": "arstechnica"
       }
     ]
   },
   "axios": {
     "id": "axios",
     "items": [
+      {
+        "title": "Congress approves explosive changes for college sports",
+        "link": "https://www.axios.com/2026/12/18/congress-college-sports-bill-student-athletes",
+        "pubDate": "2026-12-20T12:28:42.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "Democrats target SpaceX in final days of Congress",
+        "link": "https://www.axios.com/2026/12/20/democrats-target-spacex-starlink-starshield",
+        "pubDate": "2026-12-20T12:00:24.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "The not-so-merry math behind Christmas tree farming",
+        "link": "https://www.axios.com/2026/12/20/christmas-tree-farms-rising-costs",
+        "pubDate": "2026-12-20T12:00:23.000Z",
+        "feedId": "axios"
+      },
       {
         "title": "Unavoidable reckonings coming for Congress",
         "link": "https://www.axios.com/2026/12/19/congress-china-ai-national-debt-social-security",
@@ -357,24 +375,6 @@
         "title": "The U.S. economy may not be in a recession, but the housing market is",
         "link": "https://www.axios.com/2026/12/18/housing-homebuilder-lennar-rates",
         "pubDate": "2026-12-18T12:20:04.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "How natural gas is gaining ground among Democrats",
-        "link": "https://www.axios.com/2026/12/18/natural-gas-gaining-ground-democrats",
-        "pubDate": "2026-12-18T10:15:19.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "\"The Axios Show\": How Rep. DeLauro picks her battles with Trump",
-        "link": "https://www.axios.com/2026/12/18/rosa-delauro-the-axios-show-trump",
-        "pubDate": "2026-12-18T10:00:07.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Bitter fights overshadow late breakthroughs in GOP's final sprint",
-        "link": "https://www.axios.com/2026/12/18/senate-republicans-lutnick-congress-trump",
-        "pubDate": "2026-12-18T00:33:09.000Z",
         "feedId": "axios"
       }
     ]
