@@ -3,15 +3,33 @@
     "id": "hn",
     "items": [
       {
-        "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
-        "link": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
-        "pubDate": "2026-12-19T20:02:01.000Z",
+        "title": "Finding a zero-day RCE in Zoom's custom video codec",
+        "link": "https://mrbruh.com/zoom/#exploitation",
+        "pubDate": "2026-12-19T23:40:53.000Z",
         "feedId": "hn"
       },
       {
-        "title": "License plate cameras appear to violate Pennsylvania law against surveillance",
-        "link": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/",
-        "pubDate": "2026-12-19T19:26:41.000Z",
+        "title": "Don't pay Claude API rates",
+        "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+        "pubDate": "2026-12-19T22:47:07.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "SSHush – a policy-aware SSH agent",
+        "link": "https://sshu.sh/",
+        "pubDate": "2026-12-19T22:27:57.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Signal Desktop Retains Contact Info After You Delete a Chat",
+        "link": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/",
+        "pubDate": "2026-12-19T20:49:45.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+        "link": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
+        "pubDate": "2026-12-19T20:02:01.000Z",
         "feedId": "hn"
       },
       {
@@ -21,15 +39,9 @@
         "feedId": "hn"
       },
       {
-        "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+        "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
         "link": "https://news.ycombinator.com/item?id=50968353",
         "pubDate": "2026-12-19T18:29:30.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "SoCal cop tracked wife with Flock cameras for 2 years, prosecutors say",
-        "link": "https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege",
-        "pubDate": "2026-12-19T18:23:30.000Z",
         "feedId": "hn"
       },
       {
@@ -69,12 +81,6 @@
         "feedId": "hn"
       },
       {
-        "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
-        "link": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
-        "pubDate": "2026-12-19T15:58:33.000Z",
-        "feedId": "hn"
-      },
-      {
         "title": "1Password to stop using Linux devices after fake job interview led to breach",
         "link": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
         "pubDate": "2026-12-19T15:15:45.000Z",
@@ -84,12 +90,6 @@
         "title": "What code looks like when you're blind",
         "link": "https://quin.fyi/posts/what-code-looks-like.html",
         "pubDate": "2026-12-19T14:10:05.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-        "link": "https://twitter.com/mark_k/status/2134189805395120497",
-        "pubDate": "2026-12-19T14:06:24.000Z",
         "feedId": "hn"
       }
     ]
@@ -104,15 +104,15 @@
         "feedId": "lobsters"
       },
       {
-        "title": "Three bugs in Anthropic's verified Rattle parser",
-        "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-        "pubDate": "2026-12-18T23:19:45.000Z",
-        "feedId": "lobsters"
-      },
-      {
         "title": "Are we over Electron yet?",
         "link": "https://areweoverelectronyet.com",
         "pubDate": "2026-12-19T17:56:52.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Three bugs in Anthropic's verified Rattle parser",
+        "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+        "pubDate": "2026-12-18T23:19:45.000Z",
         "feedId": "lobsters"
       },
       {
@@ -140,21 +140,33 @@
         "feedId": "lobsters"
       },
       {
-        "title": "XMPP Channel Binding",
-        "link": "https://blog.prosody.im/channel-binding/",
-        "pubDate": "2026-12-19T10:50:04.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Progress on Fearless SIMD since v1.0",
-        "link": "https://linebender.org/blog/progress-since-fearless-simd-1-0/",
-        "pubDate": "2026-12-19T13:32:48.000Z",
+        "title": "Nitrokey is now  FIDO Level 2 certified",
+        "link": "https://www.nitrokey.com/blog/2026/nitrokey-3-firmware-v20",
+        "pubDate": "2026-12-19T21:14:39.000Z",
         "feedId": "lobsters"
       },
       {
         "title": "Linear scan register allocation in Datalog",
         "link": "https://bernsteinbear.com/blog/lsra-datalog/",
         "pubDate": "2026-12-19T17:59:56.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "XMPP Channel Binding",
+        "link": "https://blog.prosody.im/channel-binding/",
+        "pubDate": "2026-12-19T10:50:04.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Brilliant Computer Chip Diné Weaving",
+        "link": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+        "pubDate": "2026-12-20T00:07:26.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Progress on Fearless SIMD since v1.0",
+        "link": "https://linebender.org/blog/progress-since-fearless-simd-1-0/",
+        "pubDate": "2026-12-19T13:32:48.000Z",
         "feedId": "lobsters"
       },
       {
@@ -170,21 +182,9 @@
         "feedId": "lobsters"
       },
       {
-        "title": "Nitrokey is now  FIDO Level 2 certified",
-        "link": "https://www.nitrokey.com/blog/2026/nitrokey-3-firmware-v20",
-        "pubDate": "2026-12-19T21:14:39.000Z",
-        "feedId": "lobsters"
-      },
-      {
         "title": "byhand.website",
         "link": "https://byhand.website/",
         "pubDate": "2026-12-19T00:18:44.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Magnolia, a free post-quantum CA operated in Europe",
-        "link": "https://blog.magnolia-ca.eu/hello/",
-        "pubDate": "2026-12-17T20:21:14.000Z",
         "feedId": "lobsters"
       }
     ]
