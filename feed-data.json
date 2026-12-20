@@ -3,6 +3,24 @@
     "id": "hn",
     "items": [
       {
+        "title": "An Unneccessary Number of Alphas",
+        "link": "https://thejpster.org.uk/blog/blog-2026-12-16/",
+        "pubDate": "2026-12-20T21:04:16.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Iskierka – programming language for synthetic data generation",
+        "link": "https://github.com/wojfil/iskierka",
+        "pubDate": "2026-12-20T20:53:11.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "I got a live feed of everyone's Gemini chat titles",
+        "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+        "pubDate": "2026-12-20T19:52:05.000Z",
+        "feedId": "hn"
+      },
+      {
         "title": "3FS: High Performance Distributed Filesystem",
         "link": "https://github.com/deepseek-ai/3fs",
         "pubDate": "2026-12-20T18:22:56.000Z",
@@ -12,6 +30,12 @@
         "title": "A 17 year old macOS bug",
         "link": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
         "pubDate": "2026-12-20T18:11:16.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "What models do when humanity disappears",
+        "link": "https://octopus-os.si/experiments/silent-earth/",
+        "pubDate": "2026-12-20T18:09:31.000Z",
         "feedId": "hn"
       },
       {
@@ -27,21 +51,9 @@
         "feedId": "hn"
       },
       {
-        "title": "Rozz Games quits the game industry after someone used ChatGPT to clone his game",
-        "link": "https://twitter.com/IndieGameJoe/status/2134655237818294442",
-        "pubDate": "2026-12-20T17:35:58.000Z",
-        "feedId": "hn"
-      },
-      {
         "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
         "link": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
         "pubDate": "2026-12-20T16:57:50.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "It's already too late",
-        "link": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
-        "pubDate": "2026-12-20T16:41:00.000Z",
         "feedId": "hn"
       },
       {
@@ -54,18 +66,6 @@
         "title": "Ask HN: What are your predictions for 2027?",
         "link": "https://news.ycombinator.com/item?id=50977627",
         "pubDate": "2026-12-20T15:06:01.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
-        "link": "https://github.com/hitxueliang/cancel-without-pain",
-        "pubDate": "2026-12-20T14:40:15.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Ask HN: Future of AI?",
-        "link": "https://news.ycombinator.com/item?id=50977135",
-        "pubDate": "2026-12-20T14:12:38.000Z",
         "feedId": "hn"
       },
       {
@@ -110,9 +110,21 @@
         "feedId": "lobsters"
       },
       {
+        "title": "We have protobuf at home",
+        "link": "https://linkdd.github.io/blog/posts/2026-12-20-we-have-protobuf-at-home/",
+        "pubDate": "2026-12-20T21:15:44.000Z",
+        "feedId": "lobsters"
+      },
+      {
         "title": "Postmortem on Compiler Explorer hacks 2026-12-17 through 2026-12-19",
         "link": "https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593",
         "pubDate": "2026-12-20T15:41:11.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "A 17 year old macOS bug",
+        "link": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+        "pubDate": "2026-12-20T17:59:44.000Z",
         "feedId": "lobsters"
       },
       {
@@ -134,15 +146,15 @@
         "feedId": "lobsters"
       },
       {
-        "title": "What code looks like when you're blind",
-        "link": "https://quin.fyi/posts/what-code-looks-like.html",
-        "pubDate": "2026-12-18T23:15:58.000Z",
+        "title": "Built it, own it",
+        "link": "https://carette.xyz/posts/one_project_all_responsible/",
+        "pubDate": "2026-12-20T14:33:42.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "A 17 year old macOS bug",
-        "link": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
-        "pubDate": "2026-12-20T17:59:44.000Z",
+        "title": "What code looks like when you're blind",
+        "link": "https://quin.fyi/posts/what-code-looks-like.html",
+        "pubDate": "2026-12-18T23:15:58.000Z",
         "feedId": "lobsters"
       },
       {
@@ -158,6 +170,12 @@
         "feedId": "lobsters"
       },
       {
+        "title": "You can tell",
+        "link": "https://asciipr0n.com/bonnie/art.html",
+        "pubDate": "2026-12-20T14:37:38.000Z",
+        "feedId": "lobsters"
+      },
+      {
         "title": "Three bugs in Anthropic's verified Rattle parser",
         "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
         "pubDate": "2026-12-18T23:19:45.000Z",
@@ -167,24 +185,6 @@
         "title": "Nitrokey is now  FIDO Level 2 certified",
         "link": "https://www.nitrokey.com/blog/2026/nitrokey-3-firmware-v20",
         "pubDate": "2026-12-19T21:14:39.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Now you can change GNOME default terminal",
-        "link": "https://blogs.gnome.org/ignapk/2026/12/07/flatpak-stf-finalizing-terminal-intent/",
-        "pubDate": "2026-12-19T11:16:40.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Built it, own it",
-        "link": "https://carette.xyz/posts/one_project_all_responsible/",
-        "pubDate": "2026-12-20T14:33:42.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "You can tell",
-        "link": "https://asciipr0n.com/bonnie/art.html",
-        "pubDate": "2026-12-20T14:37:38.000Z",
         "feedId": "lobsters"
       }
     ]
@@ -288,6 +288,24 @@
     "id": "axios",
     "items": [
       {
+        "title": "Vance allies think Murdoch outlets are trying to sabotage the VP",
+        "link": "https://www.axios.com/2026/12/20/vance-murdoch-sabotage-2028",
+        "pubDate": "2026-12-20T22:50:08.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "Restless Dems see a \"swipe left\" presidential primary",
+        "link": "https://www.axios.com/2026/12/20/democrats-swipe-left-primary-2028",
+        "pubDate": "2026-12-20T22:40:06.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "Sarah Huckabee Sanders creates buzz about a 2028 run",
+        "link": "https://www.axios.com/2026/12/20/sarah-huckabee-sanders-2028-buzz",
+        "pubDate": "2026-12-20T22:30:09.000Z",
+        "feedId": "axios"
+      },
+      {
         "title": "Eisenkot's message to Trump: I won't BS you",
         "link": "https://www.axios.com/2026/12/20/eisenkots-message-to-trump-first-meeting",
         "pubDate": "2026-12-20T17:44:41.000Z",
@@ -357,24 +375,6 @@
         "title": "17 states shrink amid Trump's immigration crackdown, the most since World War II",
         "link": "https://www.axios.com/2026/12/19/us-population-shrinks-wwii-immigration-states",
         "pubDate": "2026-12-19T11:30:06.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Mangione sentenced to more than 35 years in UnitedHealthcare CEO's killing",
-        "link": "https://www.axios.com/2026/12/18/luigi-mangione-sentenced-ceo-killing",
-        "pubDate": "2026-12-18T22:23:18.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Schumer plans 100 days of temptation for Senate Republicans",
-        "link": "https://www.axios.com/2026/12/18/schumer-senate-republicans-trump",
-        "pubDate": "2026-12-18T20:39:54.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Commerce Department adds dozens of foreign companies to blacklist",
-        "link": "https://www.axios.com/2026/12/18/commerce-department-entity-list-nvidia-howard-lutnick",
-        "pubDate": "2026-12-18T19:39:58.000Z",
         "feedId": "axios"
       }
     ]
