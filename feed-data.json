@@ -3,6 +3,72 @@
     "id": "hn",
     "items": [
       {
+        "title": "3FS: High Performance Distributed Filesystem",
+        "link": "https://github.com/deepseek-ai/3fs",
+        "pubDate": "2026-12-20T18:22:56.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "A 17 year old macOS bug",
+        "link": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+        "pubDate": "2026-12-20T18:11:16.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+        "link": "https://luxir.org/",
+        "pubDate": "2026-12-20T17:54:24.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Lode Runner 2099 (now with online vs/coop play)",
+        "link": "https://loderunner2099.techpique.com",
+        "pubDate": "2026-12-20T17:41:43.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Rozz Games quits the game industry after someone used ChatGPT to clone his game",
+        "link": "https://twitter.com/IndieGameJoe/status/2134655237818294442",
+        "pubDate": "2026-12-20T17:35:58.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
+        "link": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
+        "pubDate": "2026-12-20T16:57:50.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "It's already too late",
+        "link": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
+        "pubDate": "2026-12-20T16:41:00.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
+        "link": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
+        "pubDate": "2026-12-20T15:23:44.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Ask HN: What are your predictions for 2027?",
+        "link": "https://news.ycombinator.com/item?id=50977627",
+        "pubDate": "2026-12-20T15:06:01.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
+        "link": "https://github.com/hitxueliang/cancel-without-pain",
+        "pubDate": "2026-12-20T14:40:15.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Ask HN: Future of AI?",
+        "link": "https://news.ycombinator.com/item?id=50977135",
+        "pubDate": "2026-12-20T14:12:38.000Z",
+        "feedId": "hn"
+      },
+      {
         "title": "Block Anthropic traffic from your websites",
         "link": "https://github.com/LEXUGE/robotic",
         "pubDate": "2026-12-20T12:37:23.000Z",
@@ -15,81 +81,15 @@
         "feedId": "hn"
       },
       {
-        "title": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
-        "link": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388",
-        "pubDate": "2026-12-20T10:44:11.000Z",
-        "feedId": "hn"
-      },
-      {
         "title": "40C3 – Schedule Calendar",
         "link": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
         "pubDate": "2026-12-20T10:20:00.000Z",
         "feedId": "hn"
       },
       {
-        "title": "Google confirms sign-in requirement for extensive search results",
-        "link": "https://www.androidauthority.com/google-search-account-comment-3747661/",
-        "pubDate": "2026-12-20T10:19:42.000Z",
-        "feedId": "hn"
-      },
-      {
         "title": "Show HN: A web browser for going down rabbit holes",
         "link": "https://news.ycombinator.com/item?id=50975131",
         "pubDate": "2026-12-20T09:50:06.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Can Archives Remain Open in the Age of AI?",
-        "link": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
-        "pubDate": "2026-12-20T07:51:46.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "TypeScript's new Content Mapper API is a big deal",
-        "link": "https://colinhacks.com/essays/typescript-content-mappers",
-        "pubDate": "2026-12-20T07:48:49.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "AMD's Venice SoC: Navigating the Data Canals",
-        "link": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
-        "pubDate": "2026-12-20T03:36:13.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
-        "link": "https://github.com/gianklug/esp-dect",
-        "pubDate": "2026-12-20T02:43:03.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-        "link": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-        "pubDate": "2026-12-20T00:59:15.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Don't pay Claude API rates",
-        "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-        "pubDate": "2026-12-19T22:47:07.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
-        "link": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
-        "pubDate": "2026-12-19T20:02:01.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
-        "link": "https://news.ycombinator.com/item?id=50968353",
-        "pubDate": "2026-12-19T18:29:30.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Brilliant computer chip Diné weaving",
-        "link": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
-        "pubDate": "2026-12-19T17:58:06.000Z",
         "feedId": "hn"
       }
     ]
@@ -101,6 +101,30 @@
         "title": "Adobe Must Die",
         "link": "https://www.youtube.com/watch?v=5Xhs11FMI0w",
         "pubDate": "2026-12-20T04:13:26.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "The idea was so cool, I just had to try it",
+        "link": "https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/",
+        "pubDate": "2026-12-20T14:13:15.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Postmortem on Compiler Explorer hacks 2026-12-17 through 2026-12-19",
+        "link": "https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593",
+        "pubDate": "2026-12-20T15:41:11.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Ruby 4.1 Is the Most Memory Efficient Version of Ruby",
+        "link": "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/",
+        "pubDate": "2026-12-20T05:42:33.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Pwning the Wii: Contentbomb",
+        "link": "https://layle.me/posts/contentbomb/",
+        "pubDate": "2026-12-20T08:49:29.000Z",
         "feedId": "lobsters"
       },
       {
@@ -116,15 +140,9 @@
         "feedId": "lobsters"
       },
       {
-        "title": "Three bugs in Anthropic's verified Rattle parser",
-        "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-        "pubDate": "2026-12-18T23:19:45.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Ruby 4.1 Is the Most Memory Efficient Version of Ruby",
-        "link": "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/",
-        "pubDate": "2026-12-20T05:42:33.000Z",
+        "title": "A 17 year old macOS bug",
+        "link": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+        "pubDate": "2026-12-20T17:59:44.000Z",
         "feedId": "lobsters"
       },
       {
@@ -140,15 +158,15 @@
         "feedId": "lobsters"
       },
       {
-        "title": "Nitrokey is now  FIDO Level 2 certified",
-        "link": "https://www.nitrokey.com/blog/2026/nitrokey-3-firmware-v20",
-        "pubDate": "2026-12-19T21:14:39.000Z",
+        "title": "Three bugs in Anthropic's verified Rattle parser",
+        "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+        "pubDate": "2026-12-18T23:19:45.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "Pwning the Wii: Contentbomb",
-        "link": "https://layle.me/posts/contentbomb/",
-        "pubDate": "2026-12-20T08:49:29.000Z",
+        "title": "Nitrokey is now  FIDO Level 2 certified",
+        "link": "https://www.nitrokey.com/blog/2026/nitrokey-3-firmware-v20",
+        "pubDate": "2026-12-19T21:14:39.000Z",
         "feedId": "lobsters"
       },
       {
@@ -158,33 +176,15 @@
         "feedId": "lobsters"
       },
       {
-        "title": "Semantic Versioning is Dead",
-        "link": "https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html",
-        "pubDate": "2026-12-19T15:55:05.000Z",
+        "title": "Built it, own it",
+        "link": "https://carette.xyz/posts/one_project_all_responsible/",
+        "pubDate": "2026-12-20T14:33:42.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "Deploying a payphone on a tiny Pacific Island for fun and zero profit",
-        "link": "https://nickvsnetworking.com/deploying-a-payphone-on-a-tiny-pacific-island-for-fun-and-zero-profit/",
-        "pubDate": "2026-12-19T19:15:33.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "The irony behind Anna's Archive shutdown",
-        "link": "https://carette.xyz/posts/money_vs_justice/",
-        "pubDate": "2026-12-18T13:50:31.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Linear scan register allocation in Datalog",
-        "link": "https://bernsteinbear.com/blog/lsra-datalog/",
-        "pubDate": "2026-12-19T17:59:56.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Progress on Fearless SIMD since v1.0",
-        "link": "https://linebender.org/blog/progress-since-fearless-simd-1-0/",
-        "pubDate": "2026-12-19T13:32:48.000Z",
+        "title": "You can tell",
+        "link": "https://asciipr0n.com/bonnie/art.html",
+        "pubDate": "2026-12-20T14:37:38.000Z",
         "feedId": "lobsters"
       }
     ]
@@ -288,6 +288,30 @@
     "id": "axios",
     "items": [
       {
+        "title": "Eisenkot's message to Trump: I won't BS you",
+        "link": "https://www.axios.com/2026/12/20/eisenkots-message-to-trump-first-meeting",
+        "pubDate": "2026-12-20T17:44:41.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "Axios interview: Sen. Elissa Slotkin warns of cyber 9/11, prods Congress to act",
+        "link": "https://www.axios.com/2026/12/20/elissa-slotkin-ai-911-congress-regulation",
+        "pubDate": "2026-12-20T16:02:21.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "Anthropic's critics say it's trying to keep the next AI breakthrough for itself",
+        "link": "https://www.axios.com/2026/12/20/anthropic-claude-research-nvidia-musk-ai",
+        "pubDate": "2026-12-20T15:39:05.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "America's competing visions of Jesus enter the AI age",
+        "link": "https://www.axios.com/2026/12/20/americas-competing-visions-jesus-ai-age-hollywood",
+        "pubDate": "2026-12-20T14:15:43.000Z",
+        "feedId": "axios"
+      },
+      {
         "title": "Congress approves explosive changes for college sports",
         "link": "https://www.axios.com/2026/12/18/congress-college-sports-bill-student-athletes",
         "pubDate": "2026-12-20T12:28:42.000Z",
@@ -351,30 +375,6 @@
         "title": "Commerce Department adds dozens of foreign companies to blacklist",
         "link": "https://www.axios.com/2026/12/18/commerce-department-entity-list-nvidia-howard-lutnick",
         "pubDate": "2026-12-18T19:39:58.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Scoop: Hassan targets Burgum over AI and data centers",
-        "link": "https://www.axios.com/2026/12/18/hassan-burgum-interior-data-centers-ai",
-        "pubDate": "2026-12-18T19:00:08.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "House Ethics refers Cory Mills to DOJ after sweeping misconduct probe",
-        "link": "https://www.axios.com/2026/12/18/cory-mills-house-ethics-doj-misconduct",
-        "pubDate": "2026-12-18T15:48:06.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Soaring health costs are splitting up some couples' insurance coverage",
-        "link": "https://www.axios.com/2026/12/18/health-coverage-cuts-spouses",
-        "pubDate": "2026-12-18T14:27:45.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "The U.S. economy may not be in a recession, but the housing market is",
-        "link": "https://www.axios.com/2026/12/18/housing-homebuilder-lennar-rates",
-        "pubDate": "2026-12-18T12:20:04.000Z",
         "feedId": "axios"
       }
     ]
