@@ -3,9 +3,33 @@
     "id": "hn",
     "items": [
       {
-        "title": "Finding a zero-day RCE in Zoom's custom video codec",
-        "link": "https://mrbruh.com/zoom/#exploitation",
-        "pubDate": "2026-12-19T23:40:53.000Z",
+        "title": "AMD's Venice SoC: Navigating the Data Canals",
+        "link": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
+        "pubDate": "2026-12-20T03:36:13.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+        "link": "https://compute.cheap/models/deepseek-v4-1-flash",
+        "pubDate": "2026-12-20T02:44:21.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+        "link": "https://github.com/gianklug/esp-dect",
+        "pubDate": "2026-12-20T02:43:03.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Claudnt: A chatbot that refuses every request",
+        "link": "https://www.daniellitt.com/research-preview/",
+        "pubDate": "2026-12-20T02:16:33.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+        "link": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+        "pubDate": "2026-12-20T00:59:15.000Z",
         "feedId": "hn"
       },
       {
@@ -51,33 +75,9 @@
         "feedId": "hn"
       },
       {
-        "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
-        "link": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
-        "pubDate": "2026-12-19T17:41:33.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Precision Clock XL",
-        "link": "https://mitxela.com/projects/precision_clock_xl",
-        "pubDate": "2026-12-19T17:15:26.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Low Tech Webring Directory (2025)",
-        "link": "https://emreed.net/LowTech_Directory",
-        "pubDate": "2026-12-19T16:16:56.000Z",
-        "feedId": "hn"
-      },
-      {
         "title": "MIT + NO CLAUDE License (MITNC-1.0)",
         "link": "https://github.com/the-shop/mitnc",
         "pubDate": "2026-12-19T16:14:51.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Linux in the Land of LLMs [video]",
-        "link": "https://www.youtube.com/watch?v=YGoV73qx12c",
-        "pubDate": "2026-12-19T16:08:32.000Z",
         "feedId": "hn"
       },
       {
@@ -116,9 +116,27 @@
         "feedId": "lobsters"
       },
       {
+        "title": "Adobe Must Die",
+        "link": "https://www.youtube.com/watch?v=5Xhs11FMI0w",
+        "pubDate": "2026-12-20T04:13:26.000Z",
+        "feedId": "lobsters"
+      },
+      {
         "title": "Now you can change GNOME default terminal",
         "link": "https://blogs.gnome.org/ignapk/2026/12/07/flatpak-stf-finalizing-terminal-intent/",
         "pubDate": "2026-12-19T11:16:40.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Brilliant Computer Chip Diné Weaving",
+        "link": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+        "pubDate": "2026-12-20T00:07:26.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Nitrokey is now  FIDO Level 2 certified",
+        "link": "https://www.nitrokey.com/blog/2026/nitrokey-3-firmware-v20",
+        "pubDate": "2026-12-19T21:14:39.000Z",
         "feedId": "lobsters"
       },
       {
@@ -140,9 +158,9 @@
         "feedId": "lobsters"
       },
       {
-        "title": "Nitrokey is now  FIDO Level 2 certified",
-        "link": "https://www.nitrokey.com/blog/2026/nitrokey-3-firmware-v20",
-        "pubDate": "2026-12-19T21:14:39.000Z",
+        "title": "Is this a pigeon? (×300)",
+        "link": "https://johnlian.net/posts/wingdex/",
+        "pubDate": "2026-12-20T02:30:47.000Z",
         "feedId": "lobsters"
       },
       {
@@ -152,15 +170,9 @@
         "feedId": "lobsters"
       },
       {
-        "title": "XMPP Channel Binding",
-        "link": "https://blog.prosody.im/channel-binding/",
-        "pubDate": "2026-12-19T10:50:04.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Brilliant Computer Chip Diné Weaving",
-        "link": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
-        "pubDate": "2026-12-20T00:07:26.000Z",
+        "title": "Tomy Tutor Transfer: a bitbanged serial port in TMS9995 assembly",
+        "link": "http://oldvcr.blogspot.com/2026/12/tomy-tutor-transfer-bitbanged-serial.html",
+        "pubDate": "2026-12-20T06:01:13.000Z",
         "feedId": "lobsters"
       },
       {
@@ -170,21 +182,9 @@
         "feedId": "lobsters"
       },
       {
-        "title": "Git prepares for its 3.0 release",
-        "link": "https://lwn.net/SubscriberLink/1113183/274435b7696666a2/",
-        "pubDate": "2026-12-18T17:15:24.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "The ADHD simulator",
-        "link": "https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html",
-        "pubDate": "2026-12-18T11:40:34.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "byhand.website",
-        "link": "https://byhand.website/",
-        "pubDate": "2026-12-19T00:18:44.000Z",
+        "title": "XMPP Channel Binding",
+        "link": "https://blog.prosody.im/channel-binding/",
+        "pubDate": "2026-12-19T10:50:04.000Z",
         "feedId": "lobsters"
       }
     ]
