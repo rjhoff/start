@@ -3,57 +3,51 @@
     "id": "hn",
     "items": [
       {
+        "title": "Working on Servo and improving the web platform for everyone",
+        "link": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
+        "pubDate": "2026-12-21T09:47:28.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Epic Games Prohibits AI Models to Train on Their Content",
+        "link": "https://legal.epicgames.com/epicgames/tos/preview",
+        "pubDate": "2026-12-21T09:38:13.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
+        "link": "https://twitter.com/arthurmensch/status/2134902728568774739",
+        "pubDate": "2026-12-21T09:32:34.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "We Investigated Modern Slavery for 4 Years. It's Worse [video]",
+        "link": "https://www.youtube.com/watch?v=A2WoI4e50XU",
+        "pubDate": "2026-12-21T09:02:41.000Z",
+        "feedId": "hn"
+      },
+      {
         "title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
         "link": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661",
         "pubDate": "2026-12-21T03:14:44.000Z",
         "feedId": "hn"
       },
       {
-        "title": "Anthropic designed Rattle to prevent ML research",
-        "link": "https://twitter.com/macintogdev/status/2134722652149358923",
-        "pubDate": "2026-12-21T03:09:08.000Z",
+        "title": "MIT IAP 2027",
+        "link": "https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/",
+        "pubDate": "2026-12-21T02:36:01.000Z",
         "feedId": "hn"
       },
       {
-        "title": "Pink Noise Cleans Your Brain During Sleep",
-        "link": "https://health-signals-report.blogspot.com/2026/12/how-pink-noise-cleans-your-brain-sleep-mit-discovery.html",
-        "pubDate": "2026-12-21T02:22:16.000Z",
+        "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
+        "link": "https://words.filippo.io/yubikey-agent-pqc/",
+        "pubDate": "2026-12-21T01:59:29.000Z",
         "feedId": "hn"
       },
       {
-        "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+        "title": "EY study finds AI value is lost where work hasn’t been redesigned",
         "link": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
         "pubDate": "2026-12-21T01:58:31.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
-        "link": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
-        "pubDate": "2026-12-21T01:45:19.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Anthropic to block Claude from being used to pretrain new AI models",
-        "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-        "pubDate": "2026-12-21T01:30:52.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Anthropic's developer backlash has officially broken a GitHub record",
-        "link": "https://twitter.com/hanoverr56/status/2134663585133412667",
-        "pubDate": "2026-12-21T00:50:08.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-        "link": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
-        "pubDate": "2026-12-21T00:41:17.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
-        "link": "https://news.ycombinator.com/item?id=50983558",
-        "pubDate": "2026-12-21T00:30:04.000Z",
         "feedId": "hn"
       },
       {
@@ -72,6 +66,12 @@
         "title": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
         "link": "https://www.petervijeh.com/projects/hacks-and-outages",
         "pubDate": "2026-12-20T23:18:37.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Unexpected goal drift during use of an internal model",
+        "link": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+        "pubDate": "2026-12-20T23:00:07.000Z",
         "feedId": "hn"
       },
       {
@@ -104,6 +104,18 @@
         "feedId": "lobsters"
       },
       {
+        "title": "yubikey-agent, Now with Post-Quantum SSH Keys",
+        "link": "https://words.filippo.io/yubikey-agent-pqc/",
+        "pubDate": "2026-12-21T01:56:05.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "I want to write good documentation, how do I become a better technical writer?",
+        "link": "https://lobste.rs/s/ptiq4n/i_want_write_good_documentation_how_do_i",
+        "pubDate": "2026-12-21T10:44:11.000Z",
+        "feedId": "lobsters"
+      },
+      {
         "title": "The idea was so cool, I just had to try it",
         "link": "https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/",
         "pubDate": "2026-12-20T14:13:15.000Z",
@@ -116,9 +128,9 @@
         "feedId": "lobsters"
       },
       {
-        "title": "Postmortem on Compiler Explorer hacks 2026-12-17 through 2026-12-19",
-        "link": "https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593",
-        "pubDate": "2026-12-20T15:41:11.000Z",
+        "title": "Working on Servo and improving the web platform for everyone",
+        "link": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
+        "pubDate": "2026-12-21T10:14:58.000Z",
         "feedId": "lobsters"
       },
       {
@@ -128,15 +140,9 @@
         "feedId": "lobsters"
       },
       {
-        "title": "yubikey-agent, Now with Post-Quantum SSH Keys",
-        "link": "https://words.filippo.io/yubikey-agent-pqc/",
-        "pubDate": "2026-12-21T01:56:05.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Ruby 4.1 Is the Most Memory Efficient Version of Ruby",
-        "link": "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/",
-        "pubDate": "2026-12-20T05:42:33.000Z",
+        "title": "Pattern Matching for C++29",
+        "link": "https://mpark.github.io/programming/2026/11/30/pattern-matching-for-cpp29/",
+        "pubDate": "2026-12-21T05:25:36.000Z",
         "feedId": "lobsters"
       },
       {
@@ -146,45 +152,39 @@
         "feedId": "lobsters"
       },
       {
-        "title": "Pwning the Wii: Contentbomb",
-        "link": "https://layle.me/posts/contentbomb/",
-        "pubDate": "2026-12-20T08:49:29.000Z",
+        "title": "Postmortem on Compiler Explorer hacks 2026-12-17 through 2026-12-19",
+        "link": "https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593",
+        "pubDate": "2026-12-20T15:41:11.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "Oxygen Labs Project Experimenting With New KDE Styling Concepts",
-        "link": "https://www.phoronix.com/news/KDE-Oxygen-Labs-Styling",
-        "pubDate": "2026-12-20T17:10:14.000Z",
+        "title": "What are you doing this week?",
+        "link": "https://lobste.rs/s/pp8kbt/what_are_you_doing_this_week",
+        "pubDate": "2026-12-21T10:33:52.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "Are we over Electron yet?",
-        "link": "https://areweoverelectronyet.com",
-        "pubDate": "2026-12-19T17:56:52.000Z",
+        "title": "Guix deployed on Top-500 supercomputer Adastra",
+        "link": "https://hpc.guix.info/blog/2026/12/guix-deployed-on-top-500-supercomputer-adastra/",
+        "pubDate": "2026-12-21T10:47:39.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "We're probably looking at the end of running \"stable versions\"",
-        "link": "https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore",
-        "pubDate": "2026-12-21T02:13:03.000Z",
+        "title": "Migrating from HCP Terraform to OpenTofu: What We Learned",
+        "link": "https://blog.dnsimple.com/2026/12/hcp-terraform-to-opentofu-migration/",
+        "pubDate": "2026-12-21T09:56:42.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "What code looks like when you're blind",
-        "link": "https://quin.fyi/posts/what-code-looks-like.html",
-        "pubDate": "2026-12-18T23:15:58.000Z",
+        "title": "Ruby 4.1 Is the Most Memory Efficient Version of Ruby",
+        "link": "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/",
+        "pubDate": "2026-12-20T05:42:33.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "Brilliant Computer Chip Diné Weaving",
-        "link": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
-        "pubDate": "2026-12-20T00:07:26.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Is this a pigeon? (×300)",
-        "link": "https://johnlian.net/posts/wingdex/",
-        "pubDate": "2026-12-20T02:30:47.000Z",
+        "title": "The Invisible Prison",
+        "link": "https://www.youtube.com/watch?v=8v0lqe8j58Y",
+        "pubDate": "2026-12-21T04:19:21.000Z",
         "feedId": "lobsters"
       }
     ]
@@ -288,6 +288,24 @@
     "id": "axios",
     "items": [
       {
+        "title": "Some adults may need more measles protection",
+        "link": "https://www.axios.com/2026/12/21/measles-vaccines-adults-protection",
+        "pubDate": "2026-12-21T10:30:05.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "Behind the Curtain: How to spread American wealth",
+        "link": "https://www.axios.com/2026/12/21/spread-wealth-stocks-trump-accounts",
+        "pubDate": "2026-12-21T10:29:14.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "Exclusive poll: El-Sayed, Vance top college students' '28 picks",
+        "link": "https://www.axios.com/2026/12/21/students-2028-poll-el-sayed-vance",
+        "pubDate": "2026-12-21T10:00:04.000Z",
+        "feedId": "axios"
+      },
+      {
         "title": "OpenAI shut down an experimental AI after its chip-designing agents threw a virtual wedding",
         "link": "https://www.axios.com/2026/12/21/openai-rogue-agents-wedding-daughter-model",
         "pubDate": "2026-12-21T02:49:28.000Z",
@@ -357,24 +375,6 @@
         "title": "Unavoidable reckonings coming for Congress",
         "link": "https://www.axios.com/2026/12/19/congress-china-ai-national-debt-social-security",
         "pubDate": "2026-12-19T16:45:05.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "The security nightmare hiding inside OpenAI's Skydive",
-        "link": "https://www.axios.com/2026/12/19/openai-skydive-security-nightmare",
-        "pubDate": "2026-12-19T15:07:24.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "\"AI Chernobyl\": Inside the safety brain drain hitting OpenAI, Anthropic and Google",
-        "link": "https://www.axios.com/2026/12/19/ai-chernobyl-inside-the-ai-safety-brain-drain",
-        "pubDate": "2026-12-19T15:05:51.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Trump looks to chart post-Bibi course in first meeting with Eisenkot",
-        "link": "https://www.axios.com/2026/12/19/trump-eisenkot-meeting-agenda",
-        "pubDate": "2026-12-19T12:00:09.000Z",
         "feedId": "axios"
       }
     ]
