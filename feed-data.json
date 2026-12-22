@@ -1,98 +1,8 @@
 {
   "hn": {
     "id": "hn",
-    "items": [
-      {
-        "title": "W3C Security incident of 19–20 December 2026",
-        "link": "https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/",
-        "pubDate": "2026-12-22T16:23:26.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-        "link": "https://mistral.ai/news/mistral-discovery/",
-        "pubDate": "2026-12-22T15:58:09.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Show HN: Native macOS Immich App",
-        "link": "https://semblense.ricobeck.de",
-        "pubDate": "2026-12-22T15:53:08.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Endometriosis: A Cancer-Like Phenomenon",
-        "link": "https://www.intechopen.com/chapters/1241764",
-        "pubDate": "2026-12-22T14:08:25.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control",
-        "link": "https://apollo.rokas.dev/",
-        "pubDate": "2026-12-22T14:07:34.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Linux on Apple Silicon M1-M6",
-        "link": "https://aurorasilicon.org/",
-        "pubDate": "2026-12-22T13:38:26.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "OpenWrt 25.12.7 fixes critical vulnerability",
-        "link": "https://lwn.net/Articles/1115634/",
-        "pubDate": "2026-12-22T13:37:05.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "A Language Model Built by Hand",
-        "link": "https://www.vals.ai/research/hand-built-language-model",
-        "pubDate": "2026-12-22T11:50:33.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Bosch launches official heat pump APIs for local and remote access",
-        "link": "https://developer.bosch-homecomfortgroup.com/",
-        "pubDate": "2026-12-22T11:36:06.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "A Little Gift: Inboxctl",
-        "link": "https://xlii.space/eng/little-gift-inboxctl/",
-        "pubDate": "2026-12-22T10:27:33.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Astra Refuses to Write Code",
-        "link": "https://news.ycombinator.com/item?id=51004152",
-        "pubDate": "2026-12-22T09:46:26.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-        "link": "https://news.ycombinator.com/item?id=51004044",
-        "pubDate": "2026-12-22T09:36:14.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "I'm canceling my Anthropic Max subscription",
-        "link": "https://news.ycombinator.com/item?id=51002983",
-        "pubDate": "2026-12-22T07:34:38.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Zotero 11",
-        "link": "https://www.zotero.org/blog/zotero-11/",
-        "pubDate": "2026-12-22T07:32:58.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Ask HN: Where did you move to from Claude Code",
-        "link": "https://news.ycombinator.com/item?id=51002896",
-        "pubDate": "2026-12-22T07:21:28.000Z",
-        "feedId": "hn"
-      }
-    ]
+    "error": "The operation was aborted due to timeout",
+    "items": []
   },
   "lobsters": {
     "id": "lobsters",
@@ -104,15 +14,15 @@
         "feedId": "lobsters"
       },
       {
-        "title": "Apple has a private CSS property to add Liquid Glass effects to web content",
-        "link": "https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/",
-        "pubDate": "2026-12-22T00:26:47.000Z",
+        "title": "The Rising Cost of Securing hyper",
+        "link": "https://seanmonstar.com/blog/rising-cost-of-hyper-security/",
+        "pubDate": "2026-12-22T18:05:54.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "The Death of Flash",
-        "link": "https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/",
-        "pubDate": "2026-12-21T23:11:01.000Z",
+        "title": "Apple has a private CSS property to add Liquid Glass effects to web content",
+        "link": "https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/",
+        "pubDate": "2026-12-22T00:26:47.000Z",
         "feedId": "lobsters"
       },
       {
@@ -128,9 +38,9 @@
         "feedId": "lobsters"
       },
       {
-        "title": "Curl 2026 unwrapped with graphs",
-        "link": "https://daniel.haxx.se/blog/2026/12/21/curl-2026-unwrapped-with-graphs/",
-        "pubDate": "2026-12-22T04:35:02.000Z",
+        "title": "The Death of Flash",
+        "link": "https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/",
+        "pubDate": "2026-12-21T23:11:01.000Z",
         "feedId": "lobsters"
       },
       {
@@ -140,27 +50,27 @@
         "feedId": "lobsters"
       },
       {
-        "title": "I want to write good documentation, how do I become a better technical writer?",
-        "link": "https://lobste.rs/s/ptiq4n/i_want_write_good_documentation_how_do_i",
-        "pubDate": "2026-12-21T10:44:11.000Z",
+        "title": "2027 will be a pivotal year for Rust",
+        "link": "https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/",
+        "pubDate": "2026-12-22T14:51:38.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "Lockfree Programming: A Mental Model (2023)",
-        "link": "https://xorvoid.com/lockfree_programming_a_mental_model.html",
-        "pubDate": "2026-12-21T21:50:17.000Z",
+        "title": "Spritely Goblins v0.19.0: End-to-end encrypted relays",
+        "link": "https://spritely.institute/news/spritely-goblins-v0-19-0-end-to-end-encrypted-relays.html",
+        "pubDate": "2026-12-22T21:30:20.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "Working on Servo and improving the web platform for everyone",
-        "link": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
-        "pubDate": "2026-12-21T10:14:58.000Z",
+        "title": "Farewell ETAOIN SHRDLU – The last day of hot metal typesetting at the NYT (1978)",
+        "link": "https://vimeo.com/127605643",
+        "pubDate": "2026-12-22T17:46:14.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "How well does your favorite database simplify a WHERE filter?",
-        "link": "https://theconsensus.dev/p/2026/12/13/databases-dont-simplify-where-filters.html?focus=1",
-        "pubDate": "2026-12-21T14:10:09.000Z",
+        "title": "Curl 2026 unwrapped with graphs",
+        "link": "https://daniel.haxx.se/blog/2026/12/21/curl-2026-unwrapped-with-graphs/",
+        "pubDate": "2026-12-22T04:35:02.000Z",
         "feedId": "lobsters"
       },
       {
@@ -170,21 +80,21 @@
         "feedId": "lobsters"
       },
       {
-        "title": "2027 will be a pivotal year for Rust",
-        "link": "https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/",
-        "pubDate": "2026-12-22T14:51:38.000Z",
+        "title": "Unflattening a singleton array to one with 85070591730234615847396907784232501249 elements",
+        "link": "https://futhark-lang.org/blog/2026-12-22-unflatten-and-overflow.html",
+        "pubDate": "2026-12-22T17:10:50.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "More Permissive Assignment Expression Grammar",
-        "link": "https://ziglang.org/devlog/2026/?2026-12-21#2026-12-21",
-        "pubDate": "2026-12-22T02:30:02.000Z",
+        "title": "Lockfree Programming: A Mental Model (2023)",
+        "link": "https://xorvoid.com/lockfree_programming_a_mental_model.html",
+        "pubDate": "2026-12-21T21:50:17.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "C Appreciation: curl",
-        "link": "https://aartaka.me/curl.html",
-        "pubDate": "2026-12-22T02:51:18.000Z",
+        "title": "I want to write good documentation, how do I become a better technical writer?",
+        "link": "https://lobste.rs/s/ptiq4n/i_want_write_good_documentation_how_do_i",
+        "pubDate": "2026-12-21T10:44:11.000Z",
         "feedId": "lobsters"
       }
     ]
@@ -192,6 +102,42 @@
   "arstechnica": {
     "id": "arstechnica",
     "items": [
+      {
+        "title": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
+        "link": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/",
+        "pubDate": "2026-12-22T22:30:19.000Z",
+        "feedId": "arstechnica"
+      },
+      {
+        "title": "Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws",
+        "link": "https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws/",
+        "pubDate": "2026-12-22T20:54:28.000Z",
+        "feedId": "arstechnica"
+      },
+      {
+        "title": "An 8-year-old Linux kernel flaw gives attackers root access",
+        "link": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
+        "pubDate": "2026-12-22T20:30:45.000Z",
+        "feedId": "arstechnica"
+      },
+      {
+        "title": "US unseals indictment unmasking two allegedly key ShinyHunters hackers",
+        "link": "https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/",
+        "pubDate": "2026-12-22T19:55:05.000Z",
+        "feedId": "arstechnica"
+      },
+      {
+        "title": "Live-action Legend of Zelda gets first trailer",
+        "link": "https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/",
+        "pubDate": "2026-12-22T19:30:18.000Z",
+        "feedId": "arstechnica"
+      },
+      {
+        "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+        "link": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
+        "pubDate": "2026-12-22T17:20:26.000Z",
+        "feedId": "arstechnica"
+      },
       {
         "title": "Uh-oh—Congress is no longer reaffirming support for its favorite rocket",
         "link": "https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system/",
@@ -245,42 +191,6 @@
         "link": "https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/",
         "pubDate": "2026-12-21T19:11:18.000Z",
         "feedId": "arstechnica"
-      },
-      {
-        "title": "Democrats want to expose terms of shady Trump deals buying stakes in tech firms",
-        "link": "https://arstechnica.com/tech-policy/2026/12/insiders-say-trump-rushed-deals-taking-us-stakes-in-untested-tech-firms/",
-        "pubDate": "2026-12-21T19:08:04.000Z",
-        "feedId": "arstechnica"
-      },
-      {
-        "title": "We may have spotted a cluster of the Universe's first stars",
-        "link": "https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars/",
-        "pubDate": "2026-12-21T16:54:31.000Z",
-        "feedId": "arstechnica"
-      },
-      {
-        "title": "Divisive styling, divine dynamics: The Mercedes-AMG GT 55 4-Door Coupe",
-        "link": "https://arstechnica.com/cars/2026/12/divisive-styling-divine-dynamics-the-mercedes-amg-gt-55-4-door-coupe/",
-        "pubDate": "2026-12-21T16:00:33.000Z",
-        "feedId": "arstechnica"
-      },
-      {
-        "title": "This off-road Aston Martin is Fernando Alonso’s new race car",
-        "link": "https://arstechnica.com/cars/2026/12/this-off-road-aston-martin-is-fernando-alonsos-new-race-car/",
-        "pubDate": "2026-12-21T15:19:10.000Z",
-        "feedId": "arstechnica"
-      },
-      {
-        "title": "New heart disease guidelines change how doctors calculate risk—and how you can lower it",
-        "link": "https://arstechnica.com/health/2026/12/new-heart-disease-guidelines-change-how-doctors-calculate-risk-and-how-you-can-lower-it/",
-        "pubDate": "2026-12-21T14:41:07.000Z",
-        "feedId": "arstechnica"
-      },
-      {
-        "title": "“The answer is no”: What comes next after Americans voted against data centers?",
-        "link": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
-        "pubDate": "2026-12-21T12:00:51.000Z",
-        "feedId": "arstechnica"
       }
     ]
   },
@@ -288,9 +198,27 @@
     "id": "axios",
     "items": [
       {
+        "title": "The U.S. lost measles elimination status. The CDC pitched a plan to get it back.",
+        "link": "https://www.axios.com/2026/12/22/cdc-measles-plan-elimination-status",
+        "pubDate": "2026-12-22T19:53:59.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "Exclusive: Trump names Jarrod Agen as White House communications director",
+        "link": "https://www.axios.com/2026/12/22/trump-jarrod-agen-white-house-communications-director",
+        "pubDate": "2026-12-22T18:32:43.000Z",
+        "feedId": "axios"
+      },
+      {
         "title": "Red Cross blindsided by Trump's plan to buy its headquarters",
         "link": "https://www.axios.com/2026/12/22/trump-red-cross-sale-presidents-library-foundation",
-        "pubDate": "2026-12-22T17:16:38.000Z",
+        "pubDate": "2026-12-22T18:02:06.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "Trump to size up Eisenkot and his staying power at their first meeting",
+        "link": "https://www.axios.com/2026/12/22/trump-eisenkot-meeting-netanyahu",
+        "pubDate": "2026-12-22T17:55:52.000Z",
         "feedId": "axios"
       },
       {
@@ -358,30 +286,18 @@
         "link": "https://www.axios.com/2026/12/21/interest-rates-corporate-america",
         "pubDate": "2026-12-21T17:13:04.000Z",
         "feedId": "axios"
-      },
-      {
-        "title": "SCOOP: OpenAI, Anthropic float multimillion-dollar deals for unreleased frontier AI",
-        "link": "https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models",
-        "pubDate": "2026-12-21T13:45:22.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Some adults may need more measles protection",
-        "link": "https://www.axios.com/2026/12/21/measles-vaccines-adults-protection",
-        "pubDate": "2026-12-21T10:30:05.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Behind the Curtain: How to spread American wealth",
-        "link": "https://www.axios.com/2026/12/21/spread-wealth-stocks-trump-accounts",
-        "pubDate": "2026-12-21T10:29:14.000Z",
-        "feedId": "axios"
       }
     ]
   },
   "longreads": {
     "id": "longreads",
     "items": [
+      {
+        "title": "Area Man Buys Paper",
+        "link": "https://longreads.com/2026/12/22/area-man-buys-paper/",
+        "pubDate": "2026-12-22T17:50:32.000Z",
+        "feedId": "longreads"
+      },
       {
         "title": "The Art of Aging",
         "link": "https://longreads.com/2026/12/22/japan-depopulation-art-festivals/",
@@ -464,12 +380,6 @@
         "title": "Navigating a New Body, She Found That a Rave Could Be a Refuge",
         "link": "https://longreads.com/2026/12/15/disability-rave/",
         "pubDate": "2026-12-15T14:00:00.000Z",
-        "feedId": "longreads"
-      },
-      {
-        "title": "Looking for the Formula to Stop an Apocalypse",
-        "link": "https://longreads.com/2026/12/15/ai-mathematics-equation-apocalypse/",
-        "pubDate": "2026-12-15T12:00:00.000Z",
         "feedId": "longreads"
       }
     ]
