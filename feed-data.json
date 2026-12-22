@@ -3,9 +3,75 @@
     "id": "hn",
     "items": [
       {
-        "title": "ASML Statement on Match Act",
-        "link": "https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act",
-        "pubDate": "2026-12-22T07:36:41.000Z",
+        "title": "W3C Security incident of 19–20 December 2026",
+        "link": "https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/",
+        "pubDate": "2026-12-22T16:23:26.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+        "link": "https://mistral.ai/news/mistral-discovery/",
+        "pubDate": "2026-12-22T15:58:09.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Show HN: Native macOS Immich App",
+        "link": "https://semblense.ricobeck.de",
+        "pubDate": "2026-12-22T15:53:08.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Endometriosis: A Cancer-Like Phenomenon",
+        "link": "https://www.intechopen.com/chapters/1241764",
+        "pubDate": "2026-12-22T14:08:25.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control",
+        "link": "https://apollo.rokas.dev/",
+        "pubDate": "2026-12-22T14:07:34.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Linux on Apple Silicon M1-M6",
+        "link": "https://aurorasilicon.org/",
+        "pubDate": "2026-12-22T13:38:26.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "OpenWrt 25.12.7 fixes critical vulnerability",
+        "link": "https://lwn.net/Articles/1115634/",
+        "pubDate": "2026-12-22T13:37:05.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "A Language Model Built by Hand",
+        "link": "https://www.vals.ai/research/hand-built-language-model",
+        "pubDate": "2026-12-22T11:50:33.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Bosch launches official heat pump APIs for local and remote access",
+        "link": "https://developer.bosch-homecomfortgroup.com/",
+        "pubDate": "2026-12-22T11:36:06.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "A Little Gift: Inboxctl",
+        "link": "https://xlii.space/eng/little-gift-inboxctl/",
+        "pubDate": "2026-12-22T10:27:33.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Astra Refuses to Write Code",
+        "link": "https://news.ycombinator.com/item?id=51004152",
+        "pubDate": "2026-12-22T09:46:26.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+        "link": "https://news.ycombinator.com/item?id=51004044",
+        "pubDate": "2026-12-22T09:36:14.000Z",
         "feedId": "hn"
       },
       {
@@ -15,81 +81,15 @@
         "feedId": "hn"
       },
       {
+        "title": "Zotero 11",
+        "link": "https://www.zotero.org/blog/zotero-11/",
+        "pubDate": "2026-12-22T07:32:58.000Z",
+        "feedId": "hn"
+      },
+      {
         "title": "Ask HN: Where did you move to from Claude Code",
         "link": "https://news.ycombinator.com/item?id=51002896",
         "pubDate": "2026-12-22T07:21:28.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-        "link": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-        "pubDate": "2026-12-22T06:05:14.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "A simple shot shows promise to reverse osteoarthritis within weeks",
-        "link": "https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks",
-        "pubDate": "2026-12-22T05:48:35.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Radiance Sweeping – Building Real-Time Global Illumination",
-        "link": "https://jason.today/radiance-sweeping-post",
-        "pubDate": "2026-12-22T04:53:09.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
-        "link": "https://github.com/day50-dev/unrefuse",
-        "pubDate": "2026-12-22T03:39:25.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "A map of almost 40k places in the US that have been renamed",
-        "link": "https://www.beautifulpublicdata.com/places-renamed/",
-        "pubDate": "2026-12-22T02:39:45.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
-        "link": "https://news.ycombinator.com/item?id=51000903",
-        "pubDate": "2026-12-22T02:25:42.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-        "link": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
-        "pubDate": "2026-12-22T02:18:16.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Kimi K3.2 Flash",
-        "link": "https://www.kimi.ai/blog/kimi-k3-2-flash",
-        "pubDate": "2026-12-22T02:10:43.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
-        "link": "https://mesmer.tools/free-tools/tts-generator",
-        "pubDate": "2026-12-22T00:48:53.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-        "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-        "pubDate": "2026-12-22T00:09:39.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
-        "link": "https://twitter.com/littmath/status/2135122318204526837",
-        "pubDate": "2026-12-21T23:59:00.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Apple Container (2025)",
-        "link": "https://github.com/apple/container",
-        "pubDate": "2026-12-21T23:42:42.000Z",
         "feedId": "hn"
       }
     ]
@@ -97,6 +97,12 @@
   "lobsters": {
     "id": "lobsters",
     "items": [
+      {
+        "title": "AI in programming languages theory: a position paper",
+        "link": "https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf",
+        "pubDate": "2026-12-22T10:59:44.000Z",
+        "feedId": "lobsters"
+      },
       {
         "title": "Apple has a private CSS property to add Liquid Glass effects to web content",
         "link": "https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/",
@@ -110,21 +116,15 @@
         "feedId": "lobsters"
       },
       {
-        "title": "I want to write good documentation, how do I become a better technical writer?",
-        "link": "https://lobste.rs/s/ptiq4n/i_want_write_good_documentation_how_do_i",
-        "pubDate": "2026-12-21T10:44:11.000Z",
+        "title": "The Joy of Missing Out",
+        "link": "https://luminousmen.com/post/the-joy-of-missing-out/",
+        "pubDate": "2026-12-22T05:42:17.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "Working on Servo and improving the web platform for everyone",
-        "link": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
-        "pubDate": "2026-12-21T10:14:58.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Lockfree Programming: A Mental Model (2023)",
-        "link": "https://xorvoid.com/lockfree_programming_a_mental_model.html",
-        "pubDate": "2026-12-21T21:50:17.000Z",
+        "title": "Investigating Pangram's false positives and building my own AI detector",
+        "link": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
+        "pubDate": "2026-12-22T10:13:44.000Z",
         "feedId": "lobsters"
       },
       {
@@ -134,21 +134,45 @@
         "feedId": "lobsters"
       },
       {
+        "title": "Dirigo: A fast and small Clojure HTTP request router engine",
+        "link": "https://www.alexvear.com/blog/dirigo/",
+        "pubDate": "2026-12-22T14:33:20.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "I want to write good documentation, how do I become a better technical writer?",
+        "link": "https://lobste.rs/s/ptiq4n/i_want_write_good_documentation_how_do_i",
+        "pubDate": "2026-12-21T10:44:11.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Lockfree Programming: A Mental Model (2023)",
+        "link": "https://xorvoid.com/lockfree_programming_a_mental_model.html",
+        "pubDate": "2026-12-21T21:50:17.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Working on Servo and improving the web platform for everyone",
+        "link": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
+        "pubDate": "2026-12-21T10:14:58.000Z",
+        "feedId": "lobsters"
+      },
+      {
         "title": "How well does your favorite database simplify a WHERE filter?",
         "link": "https://theconsensus.dev/p/2026/12/13/databases-dont-simplify-where-filters.html?focus=1",
         "pubDate": "2026-12-21T14:10:09.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "Guix deployed on Top-500 supercomputer Adastra",
-        "link": "https://hpc.guix.info/blog/2026/12/guix-deployed-on-top-500-supercomputer-adastra/",
-        "pubDate": "2026-12-21T10:47:39.000Z",
+        "title": "The Small Website Discoverability Crisis",
+        "link": "https://www.marginalia.nu/log/19-website-discoverability-crisis",
+        "pubDate": "2026-12-22T08:52:51.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "The Joy of Missing Out",
-        "link": "https://luminousmen.com/post/the-joy-of-missing-out/",
-        "pubDate": "2026-12-22T05:42:17.000Z",
+        "title": "2027 will be a pivotal year for Rust",
+        "link": "https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/",
+        "pubDate": "2026-12-22T14:51:38.000Z",
         "feedId": "lobsters"
       },
       {
@@ -158,33 +182,9 @@
         "feedId": "lobsters"
       },
       {
-        "title": "rammux: Why We Wrote Our Own TCP Multiplexer",
-        "link": "https://metalbear.com/blog/rammux/",
-        "pubDate": "2026-12-22T04:54:52.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "OpenWrt 25.12.7 - Service Release",
-        "link": "https://openwrt.org/releases/25.12/notes-25.12.7",
-        "pubDate": "2026-12-21T18:36:17.000Z",
-        "feedId": "lobsters"
-      },
-      {
         "title": "C Appreciation: curl",
         "link": "https://aartaka.me/curl.html",
         "pubDate": "2026-12-22T02:51:18.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "We have protobuf at home",
-        "link": "https://linkdd.github.io/blog/posts/2026-12-20-we-have-protobuf-at-home/",
-        "pubDate": "2026-12-20T21:15:44.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "yubikey-agent, Now with Post-Quantum SSH Keys",
-        "link": "https://words.filippo.io/yubikey-agent-pqc/",
-        "pubDate": "2026-12-21T01:56:05.000Z",
         "feedId": "lobsters"
       }
     ]
@@ -192,6 +192,18 @@
   "arstechnica": {
     "id": "arstechnica",
     "items": [
+      {
+        "title": "Uh-oh—Congress is no longer reaffirming support for its favorite rocket",
+        "link": "https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system/",
+        "pubDate": "2026-12-22T15:22:25.000Z",
+        "feedId": "arstechnica"
+      },
+      {
+        "title": "\"Pervert glasses\" are just the start of the wearable surveillance nightmare",
+        "link": "https://arstechnica.com/tech-policy/2026/12/pervert-glasses-are-just-the-start-of-the-wearable-surveillance-nightmare/",
+        "pubDate": "2026-12-22T14:12:21.000Z",
+        "feedId": "arstechnica"
+      },
       {
         "title": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
         "link": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/",
@@ -269,18 +281,6 @@
         "link": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
         "pubDate": "2026-12-21T12:00:51.000Z",
         "feedId": "arstechnica"
-      },
-      {
-        "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
-        "link": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
-        "pubDate": "2026-12-20T12:05:36.000Z",
-        "feedId": "arstechnica"
-      },
-      {
-        "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
-        "link": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
-        "pubDate": "2026-12-19T21:46:30.000Z",
-        "feedId": "arstechnica"
       }
     ]
   },
@@ -288,9 +288,51 @@
     "id": "axios",
     "items": [
       {
+        "title": "Red Cross blindsided by Trump's plan to buy its headquarters",
+        "link": "https://www.axios.com/2026/12/22/trump-red-cross-sale-presidents-library-foundation",
+        "pubDate": "2026-12-22T17:16:38.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "Trump bets old laws can contain new AI threats",
+        "link": "https://www.axios.com/2026/12/22/trump-ai-task-force-safety-regulation-laws",
+        "pubDate": "2026-12-22T17:12:23.000Z",
+        "feedId": "axios"
+      },
+      {
         "title": "Assassinated scientist led Iran's chemical weapons effort, sources say",
         "link": "https://www.axios.com/2026/12/22/assassinated-scientist-iran-chemical-weapons",
-        "pubDate": "2026-12-22T01:58:13.000Z",
+        "pubDate": "2026-12-22T12:16:50.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "Vance under siege after tough Turning Point",
+        "link": "https://www.axios.com/2026/12/22/vance-2028-turning-point-republican-critics",
+        "pubDate": "2026-12-22T10:44:39.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "The unfinished business on health care costs",
+        "link": "https://www.axios.com/2026/12/22/health-care-costs-unfinished-business-congress",
+        "pubDate": "2026-12-22T10:30:05.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "When Santa becomes a chatbot",
+        "link": "https://www.axios.com/2026/12/22/ai-chatbots-santa-claus",
+        "pubDate": "2026-12-22T10:20:08.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "Scoop: GOP mobilizes to save Electoral College",
+        "link": "https://www.axios.com/2026/12/22/national-popular-vote-compact-electoral-college",
+        "pubDate": "2026-12-22T10:20:07.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "Scoop: Anthropic's AI pause isn't actually slowing it down",
+        "link": "https://www.axios.com/2026/12/22/anthropic-ai-pause-safety-research",
+        "pubDate": "2026-12-22T10:10:05.000Z",
         "feedId": "axios"
       },
       {
@@ -334,54 +376,18 @@
         "link": "https://www.axios.com/2026/12/21/spread-wealth-stocks-trump-accounts",
         "pubDate": "2026-12-21T10:29:14.000Z",
         "feedId": "axios"
-      },
-      {
-        "title": "Exclusive poll: El-Sayed, Vance top college students' '28 picks",
-        "link": "https://www.axios.com/2026/12/21/students-2028-poll-el-sayed-vance",
-        "pubDate": "2026-12-21T10:00:04.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "OpenAI shut down an experimental AI after its chip-designing agents threw a virtual wedding",
-        "link": "https://www.axios.com/2026/12/21/openai-rogue-agents-wedding-daughter-model",
-        "pubDate": "2026-12-21T02:49:28.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Vance allies think Murdoch outlets are trying to sabotage the VP",
-        "link": "https://www.axios.com/2026/12/20/vance-murdoch-sabotage-2028",
-        "pubDate": "2026-12-20T22:50:08.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Restless Dems see a \"swipe left\" presidential primary",
-        "link": "https://www.axios.com/2026/12/20/democrats-swipe-left-primary-2028",
-        "pubDate": "2026-12-20T22:40:06.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Sarah Huckabee Sanders creates buzz about a 2028 run",
-        "link": "https://www.axios.com/2026/12/20/sarah-huckabee-sanders-2028-buzz",
-        "pubDate": "2026-12-20T22:30:09.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Eisenkot's message to Trump: I won't BS you",
-        "link": "https://www.axios.com/2026/12/20/eisenkots-message-to-trump-first-meeting",
-        "pubDate": "2026-12-20T17:44:41.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Axios interview: Sen. Elissa Slotkin warns of cyber 9/11, prods Congress to act",
-        "link": "https://www.axios.com/2026/12/20/elissa-slotkin-ai-911-congress-regulation",
-        "pubDate": "2026-12-20T16:02:21.000Z",
-        "feedId": "axios"
       }
     ]
   },
   "longreads": {
     "id": "longreads",
     "items": [
+      {
+        "title": "The Art of Aging",
+        "link": "https://longreads.com/2026/12/22/japan-depopulation-art-festivals/",
+        "pubDate": "2026-12-22T15:34:50.000Z",
+        "feedId": "longreads"
+      },
       {
         "title": "Inside 5 Hertford Street, Where the Right Goes to Plot",
         "link": "https://longreads.com/2026/12/21/members-only-london-club/",
@@ -464,12 +470,6 @@
         "title": "Looking for the Formula to Stop an Apocalypse",
         "link": "https://longreads.com/2026/12/15/ai-mathematics-equation-apocalypse/",
         "pubDate": "2026-12-15T12:00:00.000Z",
-        "feedId": "longreads"
-      },
-      {
-        "title": "Best of 2026: The Most Popular Editors’ Picks of the Year",
-        "link": "https://longreads.com/2026/12/15/most-popular-picks-audience-awards/",
-        "pubDate": "2026-12-15T11:00:00.000Z",
         "feedId": "longreads"
       }
     ]
