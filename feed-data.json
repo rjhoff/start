@@ -1,12 +1,108 @@
 {
   "hn": {
     "id": "hn",
-    "error": "The operation was aborted due to timeout",
-    "items": []
+    "items": [
+      {
+        "title": "Ask HN: AI Labs, are there adults in the room?",
+        "link": "https://news.ycombinator.com/item?id=51017485",
+        "pubDate": "2026-12-23T02:26:06.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Clint Eastwood Dead at 96",
+        "link": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+        "pubDate": "2026-12-23T01:42:43.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Tiny Hat Linux – the new distro for old computers",
+        "link": "https://github.com/xyproto/tinyhat",
+        "pubDate": "2026-12-23T01:16:36.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+        "link": "https://news.ycombinator.com/item?id=51016411",
+        "pubDate": "2026-12-23T00:28:03.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "What made Bell Labs special? (2012) [pdf]",
+        "link": "https://sites.stat.columbia.edu/gelman/research/published/bell.pdf",
+        "pubDate": "2026-12-23T00:16:32.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "A woman who mapped the moon",
+        "link": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
+        "pubDate": "2026-12-23T00:08:06.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "I love you, William Morris",
+        "link": "https://www.deadlanguagesociety.com/p/i-love-you-william-morris",
+        "pubDate": "2026-12-23T00:06:52.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Insectothopter, a tiny robot from the 70s by the CIA",
+        "link": "https://www.cia.gov/legacy/museum/artifact/insectothopter/",
+        "pubDate": "2026-12-22T23:19:13.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "VioletOS: Smartphone operating system built on the seL4 microkernel",
+        "link": "https://tellviolet.com/",
+        "pubDate": "2026-12-22T22:48:24.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "An update on OpenAI's approach to safety cases",
+        "link": "https://openai.com/index/openai-safety-cases-update/",
+        "pubDate": "2026-12-22T22:40:46.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Forgejo source repository compromised by disgruntled contributor",
+        "link": "https://social.anoxinon.de/@Codeberg/117831508891479730",
+        "pubDate": "2026-12-22T22:36:08.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+        "link": "https://mistral.ai/pricing/",
+        "pubDate": "2026-12-22T22:02:33.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "BOOX Picco",
+        "link": "https://shop.boox.com/products/picco",
+        "pubDate": "2026-12-22T21:37:04.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "The Blood programming language",
+        "link": "https://github.com/anomalyco/blood",
+        "pubDate": "2026-12-22T20:37:35.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "OpenRouter Introduces \"Verified ZDR\"",
+        "link": "https://openrouter.ai/blog/announcements/verified-zdr/",
+        "pubDate": "2026-12-22T20:33:31.000Z",
+        "feedId": "hn"
+      }
+    ]
   },
   "lobsters": {
     "id": "lobsters",
     "items": [
+      {
+        "title": "The Rising Cost of Securing hyper",
+        "link": "https://seanmonstar.com/blog/rising-cost-of-hyper-security/",
+        "pubDate": "2026-12-22T18:05:54.000Z",
+        "feedId": "lobsters"
+      },
       {
         "title": "AI in programming languages theory: a position paper",
         "link": "https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf",
@@ -14,9 +110,9 @@
         "feedId": "lobsters"
       },
       {
-        "title": "The Rising Cost of Securing hyper",
-        "link": "https://seanmonstar.com/blog/rising-cost-of-hyper-security/",
-        "pubDate": "2026-12-22T18:05:54.000Z",
+        "title": "Spritely Goblins v0.19.0: End-to-end encrypted relays",
+        "link": "https://spritely.institute/news/spritely-goblins-v0-19-0-end-to-end-encrypted-relays.html",
+        "pubDate": "2026-12-22T21:30:20.000Z",
         "feedId": "lobsters"
       },
       {
@@ -26,21 +122,21 @@
         "feedId": "lobsters"
       },
       {
-        "title": "The Joy of Missing Out",
-        "link": "https://luminousmen.com/post/the-joy-of-missing-out/",
-        "pubDate": "2026-12-22T05:42:17.000Z",
-        "feedId": "lobsters"
-      },
-      {
         "title": "Investigating Pangram's false positives and building my own AI detector",
         "link": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
         "pubDate": "2026-12-22T10:13:44.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "The Death of Flash",
-        "link": "https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/",
-        "pubDate": "2026-12-21T23:11:01.000Z",
+        "title": "The Joy of Missing Out",
+        "link": "https://luminousmen.com/post/the-joy-of-missing-out/",
+        "pubDate": "2026-12-22T05:42:17.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Farewell ETAOIN SHRDLU – The last day of hot metal typesetting at the NYT (1978)",
+        "link": "https://vimeo.com/127605643",
+        "pubDate": "2026-12-22T17:46:14.000Z",
         "feedId": "lobsters"
       },
       {
@@ -56,15 +152,9 @@
         "feedId": "lobsters"
       },
       {
-        "title": "Spritely Goblins v0.19.0: End-to-end encrypted relays",
-        "link": "https://spritely.institute/news/spritely-goblins-v0-19-0-end-to-end-encrypted-relays.html",
-        "pubDate": "2026-12-22T21:30:20.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Farewell ETAOIN SHRDLU – The last day of hot metal typesetting at the NYT (1978)",
-        "link": "https://vimeo.com/127605643",
-        "pubDate": "2026-12-22T17:46:14.000Z",
+        "title": "The Death of Flash",
+        "link": "https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/",
+        "pubDate": "2026-12-21T23:11:01.000Z",
         "feedId": "lobsters"
       },
       {
@@ -74,27 +164,27 @@
         "feedId": "lobsters"
       },
       {
-        "title": "The Small Website Discoverability Crisis",
-        "link": "https://www.marginalia.nu/log/19-website-discoverability-crisis",
-        "pubDate": "2026-12-22T08:52:51.000Z",
-        "feedId": "lobsters"
-      },
-      {
         "title": "Unflattening a singleton array to one with 85070591730234615847396907784232501249 elements",
         "link": "https://futhark-lang.org/blog/2026-12-22-unflatten-and-overflow.html",
         "pubDate": "2026-12-22T17:10:50.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "Lockfree Programming: A Mental Model (2023)",
-        "link": "https://xorvoid.com/lockfree_programming_a_mental_model.html",
-        "pubDate": "2026-12-21T21:50:17.000Z",
+        "title": "The Small Website Discoverability Crisis (2021)",
+        "link": "https://www.marginalia.nu/log/19-website-discoverability-crisis",
+        "pubDate": "2026-12-22T08:52:51.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "I want to write good documentation, how do I become a better technical writer?",
-        "link": "https://lobste.rs/s/ptiq4n/i_want_write_good_documentation_how_do_i",
-        "pubDate": "2026-12-21T10:44:11.000Z",
+        "title": "Jiggle physics in Excel",
+        "link": "https://www.youtube.com/watch?v=2v4gI2tIaNg",
+        "pubDate": "2026-12-22T19:23:25.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Only 1024 bytes to reveal your character encoding",
+        "link": "https://pawelgrzybek.com/only-1024-bytes-to-reveal-your-character-encoding/",
+        "pubDate": "2026-12-22T19:15:55.000Z",
         "feedId": "lobsters"
       }
     ]
@@ -102,6 +192,12 @@
   "arstechnica": {
     "id": "arstechnica",
     "items": [
+      {
+        "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
+        "link": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
+        "pubDate": "2026-12-22T23:14:44.000Z",
+        "feedId": "arstechnica"
+      },
       {
         "title": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
         "link": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/",
@@ -185,18 +281,18 @@
         "link": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
         "pubDate": "2026-12-21T20:29:59.000Z",
         "feedId": "arstechnica"
-      },
-      {
-        "title": "Private companies will land astronauts on the Moon. But who's calling the shots?",
-        "link": "https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/",
-        "pubDate": "2026-12-21T19:11:18.000Z",
-        "feedId": "arstechnica"
       }
     ]
   },
   "axios": {
     "id": "axios",
     "items": [
+      {
+        "title": "Trump says \"no immediate plan\" for Iran strikes after meeting Eisenkot",
+        "link": "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes",
+        "pubDate": "2026-12-23T00:52:28.000Z",
+        "feedId": "axios"
+      },
       {
         "title": "The U.S. lost measles elimination status. The CDC pitched a plan to get it back.",
         "link": "https://www.axios.com/2026/12/22/cdc-measles-plan-elimination-status",
@@ -279,12 +375,6 @@
         "title": "Netanyahu claims he ordered Iran strike on eve of Eisenkot's swearing-in",
         "link": "https://www.axios.com/2026/12/21/netanyahu-claims-ordered-iran-strike-eisenkot",
         "pubDate": "2026-12-21T19:51:53.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Why higher rates might pack less punch for corporate America",
-        "link": "https://www.axios.com/2026/12/21/interest-rates-corporate-america",
-        "pubDate": "2026-12-21T17:13:04.000Z",
         "feedId": "axios"
       }
     ]
