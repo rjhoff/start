@@ -3,13 +3,85 @@
     "id": "hn",
     "items": [
       {
-        "title": "Ask HN: AI Labs, are there adults in the room?",
-        "link": "https://news.ycombinator.com/item?id=51017485",
-        "pubDate": "2026-12-23T02:26:06.000Z",
+        "title": "The PhD System in Mathematics",
+        "link": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/",
+        "pubDate": "2026-12-23T09:36:47.000Z",
         "feedId": "hn"
       },
       {
-        "title": "Clint Eastwood Dead at 96",
+        "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+        "link": "https://news.ycombinator.com/item?id=51020354",
+        "pubDate": "2026-12-23T08:57:45.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Tell HN: Claude Is Stopping My Everything",
+        "link": "https://news.ycombinator.com/item?id=51019938",
+        "pubDate": "2026-12-23T08:07:08.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Microsoft's 1.4B Buildings",
+        "link": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
+        "pubDate": "2026-12-23T07:44:01.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Show HN: Elda – Erlang with a simpler syntax and a live-reloading shell",
+        "link": "https://github.com/otthe/elda",
+        "pubDate": "2026-12-23T07:13:13.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Baldur's Gate II",
+        "link": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
+        "pubDate": "2026-12-23T07:10:24.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Using GitHub from IPv6-only hosts",
+        "link": "https://bitblueten.de/posts/2026-01-24-github-ipv6/",
+        "pubDate": "2026-12-23T07:02:00.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+        "link": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+        "pubDate": "2026-12-23T06:40:37.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Targeted model compression leads to compute multipliers",
+        "link": "https://www.doubleai.com/research/compression-and-mechanistic-intervention",
+        "pubDate": "2026-12-23T06:36:28.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Moonshot Kimi 3.2 Flash",
+        "link": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+        "pubDate": "2026-12-23T06:27:34.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Happy Birthday, London Underground",
+        "link": "https://plus.maths.org/happy-birthday-london-underground",
+        "pubDate": "2026-12-23T06:14:19.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+        "link": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+        "pubDate": "2026-12-23T04:44:21.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "The bitter lesson is still upon us",
+        "link": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
+        "pubDate": "2026-12-23T02:59:09.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Clint Eastwood has died",
         "link": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
         "pubDate": "2026-12-23T01:42:43.000Z",
         "feedId": "hn"
@@ -18,78 +90,6 @@
         "title": "Tiny Hat Linux – the new distro for old computers",
         "link": "https://github.com/xyproto/tinyhat",
         "pubDate": "2026-12-23T01:16:36.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-        "link": "https://news.ycombinator.com/item?id=51016411",
-        "pubDate": "2026-12-23T00:28:03.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "What made Bell Labs special? (2012) [pdf]",
-        "link": "https://sites.stat.columbia.edu/gelman/research/published/bell.pdf",
-        "pubDate": "2026-12-23T00:16:32.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "A woman who mapped the moon",
-        "link": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
-        "pubDate": "2026-12-23T00:08:06.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "I love you, William Morris",
-        "link": "https://www.deadlanguagesociety.com/p/i-love-you-william-morris",
-        "pubDate": "2026-12-23T00:06:52.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Insectothopter, a tiny robot from the 70s by the CIA",
-        "link": "https://www.cia.gov/legacy/museum/artifact/insectothopter/",
-        "pubDate": "2026-12-22T23:19:13.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "VioletOS: Smartphone operating system built on the seL4 microkernel",
-        "link": "https://tellviolet.com/",
-        "pubDate": "2026-12-22T22:48:24.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "An update on OpenAI's approach to safety cases",
-        "link": "https://openai.com/index/openai-safety-cases-update/",
-        "pubDate": "2026-12-22T22:40:46.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Forgejo source repository compromised by disgruntled contributor",
-        "link": "https://social.anoxinon.de/@Codeberg/117831508891479730",
-        "pubDate": "2026-12-22T22:36:08.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
-        "link": "https://mistral.ai/pricing/",
-        "pubDate": "2026-12-22T22:02:33.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "BOOX Picco",
-        "link": "https://shop.boox.com/products/picco",
-        "pubDate": "2026-12-22T21:37:04.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "The Blood programming language",
-        "link": "https://github.com/anomalyco/blood",
-        "pubDate": "2026-12-22T20:37:35.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "OpenRouter Introduces \"Verified ZDR\"",
-        "link": "https://openrouter.ai/blog/announcements/verified-zdr/",
-        "pubDate": "2026-12-22T20:33:31.000Z",
         "feedId": "hn"
       }
     ]
@@ -116,6 +116,12 @@
         "feedId": "lobsters"
       },
       {
+        "title": "why c can get away with incomplete arrays being a \"real type\" but hare can't",
+        "link": "https://sebsite.pw/w/20260910-incompletearrays.html",
+        "pubDate": "2026-12-23T05:12:05.000Z",
+        "feedId": "lobsters"
+      },
+      {
         "title": "Apple has a private CSS property to add Liquid Glass effects to web content",
         "link": "https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/",
         "pubDate": "2026-12-22T00:26:47.000Z",
@@ -128,15 +134,27 @@
         "feedId": "lobsters"
       },
       {
+        "title": "Farewell ETAOIN SHRDLU – The last day of hot metal typesetting at the NYT (1978)",
+        "link": "https://vimeo.com/127605643",
+        "pubDate": "2026-12-22T17:46:14.000Z",
+        "feedId": "lobsters"
+      },
+      {
         "title": "The Joy of Missing Out",
         "link": "https://luminousmen.com/post/the-joy-of-missing-out/",
         "pubDate": "2026-12-22T05:42:17.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "Farewell ETAOIN SHRDLU – The last day of hot metal typesetting at the NYT (1978)",
-        "link": "https://vimeo.com/127605643",
-        "pubDate": "2026-12-22T17:46:14.000Z",
+        "title": "Fast ISO Week Date Algorithms",
+        "link": "https://www.benjoffe.com/fast-iso-week-date",
+        "pubDate": "2026-12-23T03:05:40.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Executable PNGs for bare-metal Piet programs",
+        "link": "https://goliath32.com/blog/piet.html",
+        "pubDate": "2026-12-23T03:02:59.000Z",
         "feedId": "lobsters"
       },
       {
@@ -152,39 +170,21 @@
         "feedId": "lobsters"
       },
       {
+        "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
+        "link": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+        "pubDate": "2026-12-23T05:52:57.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Bloom: a (wip) design language for agentic development",
+        "link": "https://smallcultfollowing.com/babysteps/blog/2026/12/22/bloom/",
+        "pubDate": "2026-12-23T05:29:27.000Z",
+        "feedId": "lobsters"
+      },
+      {
         "title": "The Death of Flash",
         "link": "https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/",
         "pubDate": "2026-12-21T23:11:01.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Curl 2026 unwrapped with graphs",
-        "link": "https://daniel.haxx.se/blog/2026/12/21/curl-2026-unwrapped-with-graphs/",
-        "pubDate": "2026-12-22T04:35:02.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Unflattening a singleton array to one with 85070591730234615847396907784232501249 elements",
-        "link": "https://futhark-lang.org/blog/2026-12-22-unflatten-and-overflow.html",
-        "pubDate": "2026-12-22T17:10:50.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "The Small Website Discoverability Crisis (2021)",
-        "link": "https://www.marginalia.nu/log/19-website-discoverability-crisis",
-        "pubDate": "2026-12-22T08:52:51.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Jiggle physics in Excel",
-        "link": "https://www.youtube.com/watch?v=2v4gI2tIaNg",
-        "pubDate": "2026-12-22T19:23:25.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Only 1024 bytes to reveal your character encoding",
-        "link": "https://pawelgrzybek.com/only-1024-bytes-to-reveal-your-character-encoding/",
-        "pubDate": "2026-12-22T19:15:55.000Z",
         "feedId": "lobsters"
       }
     ]
@@ -288,6 +288,42 @@
     "id": "axios",
     "items": [
       {
+        "title": "Scoop: New AI breakthroughs cut encryption's survival clock",
+        "link": "https://www.axios.com/2026/12/23/ai-encryption-survival-clock",
+        "pubDate": "2026-12-23T10:20:06.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "Energy's 2026 surprises: Oil turmoil, AI backlash and climate discord",
+        "link": "https://www.axios.com/2026/12/23/energy-2026-oil-turmoil-ai-backlash-climate",
+        "pubDate": "2026-12-23T10:15:46.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "Democrats draw a line at the Red Cross",
+        "link": "https://www.axios.com/2026/12/23/democrats-trump-red-cross-white-house",
+        "pubDate": "2026-12-23T10:10:05.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "Why AI giants publicize their own nightmares",
+        "link": "https://www.axios.com/2026/12/23/rogue-ai-safety-anthropic-openai-incidents",
+        "pubDate": "2026-12-23T10:00:07.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "Exclusive: Vance promotes Luke Schroeder as Taylor Van Kirk leaves for private sector",
+        "link": "https://www.axios.com/2026/12/23/vance-luke-schroeder-taylor-van-kirk",
+        "pubDate": "2026-12-23T09:56:49.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "Eisenkot says he and Trump agreed to thwart Iran's  chemical weapons program",
+        "link": "https://www.axios.com/2026/12/23/eisenkot-trump-iran-chemical-weapons",
+        "pubDate": "2026-12-23T05:40:11.000Z",
+        "feedId": "axios"
+      },
+      {
         "title": "Trump says \"no immediate plan\" for Iran strikes after meeting Eisenkot",
         "link": "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes",
         "pubDate": "2026-12-23T00:52:28.000Z",
@@ -339,42 +375,6 @@
         "title": "The unfinished business on health care costs",
         "link": "https://www.axios.com/2026/12/22/health-care-costs-unfinished-business-congress",
         "pubDate": "2026-12-22T10:30:05.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "When Santa becomes a chatbot",
-        "link": "https://www.axios.com/2026/12/22/ai-chatbots-santa-claus",
-        "pubDate": "2026-12-22T10:20:08.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Scoop: GOP mobilizes to save Electoral College",
-        "link": "https://www.axios.com/2026/12/22/national-popular-vote-compact-electoral-college",
-        "pubDate": "2026-12-22T10:20:07.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Scoop: Anthropic's AI pause isn't actually slowing it down",
-        "link": "https://www.axios.com/2026/12/22/anthropic-ai-pause-safety-research",
-        "pubDate": "2026-12-22T10:10:05.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Scoop: Trump \"attaboy\" call for former aide Johnny McEntee amid 2028 buzz",
-        "link": "https://www.axios.com/2026/12/21/trump-mcentee-2028-buzz",
-        "pubDate": "2026-12-22T00:53:15.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "House sends China chip sales crackdown to Trump's desk",
-        "link": "https://www.axios.com/2026/12/21/house-passes-chip-export-controls-ai-nvidia",
-        "pubDate": "2026-12-21T21:34:59.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Netanyahu claims he ordered Iran strike on eve of Eisenkot's swearing-in",
-        "link": "https://www.axios.com/2026/12/21/netanyahu-claims-ordered-iran-strike-eisenkot",
-        "pubDate": "2026-12-21T19:51:53.000Z",
         "feedId": "axios"
       }
     ]
