@@ -3,6 +3,54 @@
     "id": "hn",
     "items": [
       {
+        "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+        "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+        "pubDate": "2026-12-24T11:33:09.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+        "link": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+        "pubDate": "2026-12-24T11:23:22.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+        "link": "https://mackgrenfell.com/berlin-wall",
+        "pubDate": "2026-12-24T11:07:04.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "New technology can diagnose four deadly diseases in an hour with little blood",
+        "link": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
+        "pubDate": "2026-12-24T10:20:46.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Samsung moves SmartThings API access behind paywall",
+        "link": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
+        "pubDate": "2026-12-24T08:12:25.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Derek Lowe: A Clinical Trial Nightmare",
+        "link": "https://www.science.org/content/blog-post/clinical-trial-nightmare",
+        "pubDate": "2026-12-24T07:18:00.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "OneText (YC W23) Is Hiring an Engineering Leader (Remote or SF Bay Area)",
+        "link": "https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c",
+        "pubDate": "2026-12-24T07:01:01.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+        "link": "https://www.fermionresearch.com/research/neutrino-2/",
+        "pubDate": "2026-12-24T06:01:58.000Z",
+        "feedId": "hn"
+      },
+      {
         "title": "A sonnet for another machine",
         "link": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
         "pubDate": "2026-12-24T02:13:48.000Z",
@@ -12,12 +60,6 @@
         "title": "Warn HN: Vultr server down for 3 days, support unreachable",
         "link": "https://news.ycombinator.com/item?id=51031812",
         "pubDate": "2026-12-24T01:38:28.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes",
-        "link": "https://nissestyrelsen.dk/en/index.html",
-        "pubDate": "2026-12-24T00:50:46.000Z",
         "feedId": "hn"
       },
       {
@@ -33,33 +75,9 @@
         "feedId": "hn"
       },
       {
-        "title": "DOSember 2026: Super VGA and the Edge of Yesterday",
-        "link": "https://bumbershootsoft.wordpress.com/2026/12/19/dosember-2026-super-vga-and-the-edge-of-yesterday/",
-        "pubDate": "2026-12-23T23:22:17.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "I Stand with ASML",
-        "link": "https://lithowar.com/stand-with-asml/",
-        "pubDate": "2026-12-23T23:10:10.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Ono-Sendai Model 7",
-        "link": "https://runbeyondreality.com/",
-        "pubDate": "2026-12-23T23:06:06.000Z",
-        "feedId": "hn"
-      },
-      {
         "title": "The Tragedy of WebRTC",
         "link": "https://pion.ly/blog/the-tragedy-of-webrtc/",
         "pubDate": "2026-12-23T22:12:22.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Ironies of Automation [pdf] (1983)",
-        "link": "https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf",
-        "pubDate": "2026-12-23T21:53:41.000Z",
         "feedId": "hn"
       },
       {
@@ -72,24 +90,6 @@
         "title": "Exercise does not cause atrial fibrillation in men, new research suggests",
         "link": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
         "pubDate": "2026-12-23T21:04:41.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Paged Out Issue #10 [pdf]",
-        "link": "https://pagedout.institute/download/PagedOut_010.pdf",
-        "pubDate": "2026-12-23T20:57:30.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Integer Factorization Reduces to Finding Nash Equilibrium",
-        "link": "https://hexagonmath.org/2612.06298v1",
-        "pubDate": "2026-12-23T20:45:35.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Perplexity for Engineering",
-        "link": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
-        "pubDate": "2026-12-23T20:41:53.000Z",
         "feedId": "hn"
       }
     ]
@@ -107,6 +107,12 @@
         "title": "The Shellvetica Font Operating System",
         "link": "https://eieio.games/shellvetica/",
         "pubDate": "2026-12-23T20:00:34.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Hundreds of papers include randomly generated data (follow-up)",
+        "link": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
+        "pubDate": "2026-12-24T05:58:33.000Z",
         "feedId": "lobsters"
       },
       {
@@ -134,9 +140,27 @@
         "feedId": "lobsters"
       },
       {
+        "title": "Futhark 1.0 released",
+        "link": "https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html",
+        "pubDate": "2026-12-24T11:49:05.000Z",
+        "feedId": "lobsters"
+      },
+      {
         "title": "Predictive store forwarding on Zen 3",
         "link": "https://hexrat.cc/pages/blog/2026_12_23",
         "pubDate": "2026-12-23T14:20:08.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "If You Give a Module a Subtype",
+        "link": "https://blog.polybdenum.com/2026/12/19/if-you-give-a-module-a-subtype.html",
+        "pubDate": "2026-12-24T01:50:45.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Lock SSH keys to your laptop by using its Trusted Platform Module",
+        "link": "https://mkir.ch/2026-12-23/ssh-keys-with-tpm.html",
+        "pubDate": "2026-12-24T08:18:22.000Z",
         "feedId": "lobsters"
       },
       {
@@ -158,33 +182,9 @@
         "feedId": "lobsters"
       },
       {
-        "title": "Spritely Goblins v0.19.0: End-to-end encrypted relays",
-        "link": "https://spritely.institute/news/spritely-goblins-v0-19-0-end-to-end-encrypted-relays.html",
-        "pubDate": "2026-12-22T21:30:20.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "why c can get away with incomplete arrays being a \"real type\" but hare can't",
-        "link": "https://sebsite.pw/w/20260910-incompletearrays.html",
-        "pubDate": "2026-12-23T05:12:05.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "If You Give a Module a Subtype",
-        "link": "https://blog.polybdenum.com/2026/12/19/if-you-give-a-module-a-subtype.html",
-        "pubDate": "2026-12-24T01:50:45.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "AI in programming languages theory: a position paper",
-        "link": "https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf",
-        "pubDate": "2026-12-22T10:59:44.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "An 8-year-old Linux kernel flaw gives attackers root access",
-        "link": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
-        "pubDate": "2026-12-23T21:50:56.000Z",
+        "title": "Database theory in Lean · DBLib",
+        "link": "https://databasetheory.github.io/DBLib/",
+        "pubDate": "2026-12-24T11:33:44.000Z",
         "feedId": "lobsters"
       }
     ]
@@ -192,6 +192,12 @@
   "arstechnica": {
     "id": "arstechnica",
     "items": [
+      {
+        "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
+        "link": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
+        "pubDate": "2026-12-24T12:00:10.000Z",
+        "feedId": "arstechnica"
+      },
       {
         "title": "In Memoriam: Clint Eastwood",
         "link": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
@@ -275,18 +281,30 @@
         "link": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
         "pubDate": "2026-12-22T23:14:44.000Z",
         "feedId": "arstechnica"
-      },
-      {
-        "title": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
-        "link": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/",
-        "pubDate": "2026-12-22T22:30:19.000Z",
-        "feedId": "arstechnica"
       }
     ]
   },
   "axios": {
     "id": "axios",
     "items": [
+      {
+        "title": "The Senate's new Instagram celebrities",
+        "link": "https://www.axios.com/2026/12/24/instagram-senate-talarico-el-sayed-tiktok",
+        "pubDate": "2026-12-24T10:45:06.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "Superintelligence is here, and we're not ready",
+        "link": "https://www.axios.com/2026/12/24/superintelligence-were-not-ready",
+        "pubDate": "2026-12-24T10:30:08.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "Santa's new helpers: Robots, AI and autonomous trucks",
+        "link": "https://www.axios.com/2026/12/24/santas-new-helpers-robots-ai-autonomous-trucks",
+        "pubDate": "2026-12-24T10:30:07.000Z",
+        "feedId": "axios"
+      },
       {
         "title": "SpaceX admits to throttling Ukraine's Starlink, hampering its defenses",
         "link": "https://www.axios.com/2026/12/24/spacex-admits-throttling-ukraine-starlink",
@@ -358,30 +376,18 @@
         "link": "https://www.axios.com/2026/12/22/trump-jarrod-agen-white-house-communications-director",
         "pubDate": "2026-12-22T18:32:43.000Z",
         "feedId": "axios"
-      },
-      {
-        "title": "Red Cross blindsided by Trump's plan to buy its headquarters",
-        "link": "https://www.axios.com/2026/12/22/trump-red-cross-sale-presidents-library-foundation",
-        "pubDate": "2026-12-22T18:02:06.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Trump to size up Eisenkot and his staying power at their first meeting",
-        "link": "https://www.axios.com/2026/12/22/trump-eisenkot-meeting-netanyahu",
-        "pubDate": "2026-12-22T17:55:52.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Trump bets old laws can contain new AI threats",
-        "link": "https://www.axios.com/2026/12/22/trump-ai-task-force-safety-regulation-laws",
-        "pubDate": "2026-12-22T17:12:23.000Z",
-        "feedId": "axios"
       }
     ]
   },
   "longreads": {
     "id": "longreads",
     "items": [
+      {
+        "title": "The Muggles Who Never Left Hogwarts",
+        "link": "https://longreads.com/2026/12/24/harry-potter-ai-fandom/",
+        "pubDate": "2026-12-24T12:00:00.000Z",
+        "feedId": "longreads"
+      },
       {
         "title": "The Fast and the Furious",
         "link": "https://longreads.com/2026/12/23/road-rage-science-infrastructure-driving-texas/",
@@ -464,12 +470,6 @@
         "title": "Past Imperfect",
         "link": "https://longreads.com/2026/12/16/past-storytelling-yiyun-li/",
         "pubDate": "2026-12-16T12:00:00.000Z",
-        "feedId": "longreads"
-      },
-      {
-        "title": "When the Miracle Arrives",
-        "link": "https://longreads.com/2026/12/16/hanif-abdurraqib-chronicles-of-prydain/",
-        "pubDate": "2026-12-16T11:00:00.000Z",
         "feedId": "longreads"
       }
     ]
