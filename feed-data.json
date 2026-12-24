@@ -3,6 +3,48 @@
     "id": "hn",
     "items": [
       {
+        "title": "A sonnet for another machine",
+        "link": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+        "pubDate": "2026-12-24T02:13:48.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Warn HN: Vultr server down for 3 days, support unreachable",
+        "link": "https://news.ycombinator.com/item?id=51031812",
+        "pubDate": "2026-12-24T01:38:28.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes",
+        "link": "https://nissestyrelsen.dk/en/index.html",
+        "pubDate": "2026-12-24T00:50:46.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+        "link": "https://micjm.com/blog/opus-5.6-most-condescending/",
+        "pubDate": "2026-12-23T23:53:32.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+        "link": "https://devin.ai/blog/neon-vs-opus",
+        "pubDate": "2026-12-23T23:51:07.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "DOSember 2026: Super VGA and the Edge of Yesterday",
+        "link": "https://bumbershootsoft.wordpress.com/2026/12/19/dosember-2026-super-vga-and-the-edge-of-yesterday/",
+        "pubDate": "2026-12-23T23:22:17.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "I Stand with ASML",
+        "link": "https://lithowar.com/stand-with-asml/",
+        "pubDate": "2026-12-23T23:10:10.000Z",
+        "feedId": "hn"
+      },
+      {
         "title": "Ono-Sendai Model 7",
         "link": "https://runbeyondreality.com/",
         "pubDate": "2026-12-23T23:06:06.000Z",
@@ -15,7 +57,7 @@
         "feedId": "hn"
       },
       {
-        "title": "Ironies of Automation [pdf]",
+        "title": "Ironies of Automation [pdf] (1983)",
         "link": "https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf",
         "pubDate": "2026-12-23T21:53:41.000Z",
         "feedId": "hn"
@@ -27,7 +69,7 @@
         "feedId": "hn"
       },
       {
-        "title": "Exercise does not cause Atrial Fibrillation in men",
+        "title": "Exercise does not cause atrial fibrillation in men, new research suggests",
         "link": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
         "pubDate": "2026-12-23T21:04:41.000Z",
         "feedId": "hn"
@@ -36,12 +78,6 @@
         "title": "Paged Out Issue #10 [pdf]",
         "link": "https://pagedout.institute/download/PagedOut_010.pdf",
         "pubDate": "2026-12-23T20:57:30.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Ask HN: Books where one page holds what took you years to learn?",
-        "link": "https://news.ycombinator.com/item?id=51028704",
-        "pubDate": "2026-12-23T20:49:18.000Z",
         "feedId": "hn"
       },
       {
@@ -55,42 +91,6 @@
         "link": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
         "pubDate": "2026-12-23T20:41:53.000Z",
         "feedId": "hn"
-      },
-      {
-        "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
-        "link": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
-        "pubDate": "2026-12-23T20:02:11.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-        "link": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-        "pubDate": "2026-12-23T19:56:25.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
-        "link": "https://news.ycombinator.com/item?id=51027707",
-        "pubDate": "2026-12-23T19:26:21.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "The Technobenedictine Way",
-        "link": "https://longnow.org/ideas/digital-monasticism-benedict-john-last/",
-        "pubDate": "2026-12-23T19:21:30.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "What happened to SkyMall's IP addresses?",
-        "link": "https://quin.fyi/posts/skymall.html",
-        "pubDate": "2026-12-23T17:58:39.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-        "link": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-        "pubDate": "2026-12-23T17:46:50.000Z",
-        "feedId": "hn"
       }
     ]
   },
@@ -101,6 +101,12 @@
         "title": "What the hell happened to SkyMall's IP addresses?",
         "link": "https://quin.fyi/posts/skymall.html",
         "pubDate": "2026-12-23T17:31:31.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "The Shellvetica Font Operating System",
+        "link": "https://eieio.games/shellvetica/",
+        "pubDate": "2026-12-23T20:00:34.000Z",
         "feedId": "lobsters"
       },
       {
@@ -116,39 +122,9 @@
         "feedId": "lobsters"
       },
       {
-        "title": "The Shellvetica Font Operating System",
-        "link": "https://eieio.games/shellvetica/",
-        "pubDate": "2026-12-23T20:00:34.000Z",
-        "feedId": "lobsters"
-      },
-      {
         "title": "Migrating off Gmail in 14 easy steps",
         "link": "https://leahneukirchen.org/blog/archive/2026/12/migrating-off-gmail-in-14-easy-steps.html",
         "pubDate": "2026-12-23T21:12:05.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "The Rising Cost of Securing hyper",
-        "link": "https://seanmonstar.com/blog/rising-cost-of-hyper-security/",
-        "pubDate": "2026-12-22T18:05:54.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Predictive store forwarding on Zen 3",
-        "link": "https://hexrat.cc/pages/blog/2026_12_23",
-        "pubDate": "2026-12-23T14:20:08.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
-        "link": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
-        "pubDate": "2026-12-23T05:52:57.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Spritely Goblins v0.19.0: End-to-end encrypted relays",
-        "link": "https://spritely.institute/news/spritely-goblins-v0-19-0-end-to-end-encrypted-relays.html",
-        "pubDate": "2026-12-22T21:30:20.000Z",
         "feedId": "lobsters"
       },
       {
@@ -158,9 +134,45 @@
         "feedId": "lobsters"
       },
       {
+        "title": "Predictive store forwarding on Zen 3",
+        "link": "https://hexrat.cc/pages/blog/2026_12_23",
+        "pubDate": "2026-12-23T14:20:08.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "The Rising Cost of Securing hyper",
+        "link": "https://seanmonstar.com/blog/rising-cost-of-hyper-security/",
+        "pubDate": "2026-12-22T18:05:54.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
+        "link": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+        "pubDate": "2026-12-23T05:52:57.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Standing on the shoulders of giants",
+        "link": "https://www.paulox.net/2026/12/23/standing-on-the-shoulders-of-giants/",
+        "pubDate": "2026-12-24T01:45:53.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Spritely Goblins v0.19.0: End-to-end encrypted relays",
+        "link": "https://spritely.institute/news/spritely-goblins-v0-19-0-end-to-end-encrypted-relays.html",
+        "pubDate": "2026-12-22T21:30:20.000Z",
+        "feedId": "lobsters"
+      },
+      {
         "title": "why c can get away with incomplete arrays being a \"real type\" but hare can't",
         "link": "https://sebsite.pw/w/20260910-incompletearrays.html",
         "pubDate": "2026-12-23T05:12:05.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "If You Give a Module a Subtype",
+        "link": "https://blog.polybdenum.com/2026/12/19/if-you-give-a-module-a-subtype.html",
+        "pubDate": "2026-12-24T01:50:45.000Z",
         "feedId": "lobsters"
       },
       {
@@ -173,18 +185,6 @@
         "title": "An 8-year-old Linux kernel flaw gives attackers root access",
         "link": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
         "pubDate": "2026-12-23T21:50:56.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Executable PNGs for bare-metal Piet programs",
-        "link": "https://goliath32.com/blog/piet.html",
-        "pubDate": "2026-12-23T03:02:59.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "So, I rewrote my game in C3",
-        "link": "https://www.youtube.com/watch?v=Cz3uqZJfPNA",
-        "pubDate": "2026-12-23T12:49:15.000Z",
         "feedId": "lobsters"
       }
     ]
@@ -288,6 +288,12 @@
     "id": "axios",
     "items": [
       {
+        "title": "SpaceX admits to throttling Ukraine's Starlink, hampering its defenses",
+        "link": "https://www.axios.com/2026/12/24/spacex-admits-throttling-ukraine-starlink",
+        "pubDate": "2026-12-24T00:11:14.000Z",
+        "feedId": "axios"
+      },
+      {
         "title": "After \"great meeting\" with Eisenkot, Trump tells Axios Iran strikes \"not urgent\"",
         "link": "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes",
         "pubDate": "2026-12-23T19:44:25.000Z",
@@ -369,12 +375,6 @@
         "title": "Trump bets old laws can contain new AI threats",
         "link": "https://www.axios.com/2026/12/22/trump-ai-task-force-safety-regulation-laws",
         "pubDate": "2026-12-22T17:12:23.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Assassinated scientist led Iran's chemical weapons effort, sources say",
-        "link": "https://www.axios.com/2026/12/22/assassinated-scientist-iran-chemical-weapons",
-        "pubDate": "2026-12-22T12:16:50.000Z",
         "feedId": "axios"
       }
     ]
