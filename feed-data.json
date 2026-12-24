@@ -3,6 +3,48 @@
     "id": "hn",
     "items": [
       {
+        "title": "An Ode to Header Files",
+        "link": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
+        "pubDate": "2026-12-24T18:33:57.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "NitroUI builds native iOS and Android apps with React and TypeScript",
+        "link": "https://github.com/margelo/nitro-ui",
+        "pubDate": "2026-12-24T18:29:22.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "The App Store and the end of software scarcity",
+        "link": "https://www.manton.org/2026/12/24/the-app-store-and-the.html",
+        "pubDate": "2026-12-24T17:56:56.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "How A Solar Storm Early Warning System Will Alert Earth",
+        "link": "https://spectrum.ieee.org/guarding-from-solar-storms",
+        "pubDate": "2026-12-24T17:36:43.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+        "link": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+        "pubDate": "2026-12-24T17:05:01.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Tell HN: Merry Christmas",
+        "link": "https://news.ycombinator.com/item?id=51039205",
+        "pubDate": "2026-12-24T15:58:26.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+        "link": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+        "pubDate": "2026-12-24T15:42:51.000Z",
+        "feedId": "hn"
+      },
+      {
         "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
         "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
         "pubDate": "2026-12-24T11:33:09.000Z",
@@ -21,21 +63,21 @@
         "feedId": "hn"
       },
       {
+        "title": "I built a live commentator for my kids' table hockey game",
+        "link": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
+        "pubDate": "2026-12-24T10:33:33.000Z",
+        "feedId": "hn"
+      },
+      {
         "title": "New technology can diagnose four deadly diseases in an hour with little blood",
         "link": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
         "pubDate": "2026-12-24T10:20:46.000Z",
         "feedId": "hn"
       },
       {
-        "title": "Samsung moves SmartThings API access behind paywall",
-        "link": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
-        "pubDate": "2026-12-24T08:12:25.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Derek Lowe: A Clinical Trial Nightmare",
-        "link": "https://www.science.org/content/blog-post/clinical-trial-nightmare",
-        "pubDate": "2026-12-24T07:18:00.000Z",
+        "title": "Show HN: Wikimile: Pokémon Go for Wikipedia",
+        "link": "https://wikimile.com/",
+        "pubDate": "2026-12-24T07:51:17.000Z",
         "feedId": "hn"
       },
       {
@@ -49,48 +91,6 @@
         "link": "https://www.fermionresearch.com/research/neutrino-2/",
         "pubDate": "2026-12-24T06:01:58.000Z",
         "feedId": "hn"
-      },
-      {
-        "title": "A sonnet for another machine",
-        "link": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
-        "pubDate": "2026-12-24T02:13:48.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Warn HN: Vultr server down for 3 days, support unreachable",
-        "link": "https://news.ycombinator.com/item?id=51031812",
-        "pubDate": "2026-12-24T01:38:28.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
-        "link": "https://micjm.com/blog/opus-5.6-most-condescending/",
-        "pubDate": "2026-12-23T23:53:32.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
-        "link": "https://devin.ai/blog/neon-vs-opus",
-        "pubDate": "2026-12-23T23:51:07.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "The Tragedy of WebRTC",
-        "link": "https://pion.ly/blog/the-tragedy-of-webrtc/",
-        "pubDate": "2026-12-23T22:12:22.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
-        "link": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
-        "pubDate": "2026-12-23T21:18:15.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Exercise does not cause atrial fibrillation in men, new research suggests",
-        "link": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
-        "pubDate": "2026-12-23T21:04:41.000Z",
-        "feedId": "hn"
       }
     ]
   },
@@ -98,9 +98,21 @@
     "id": "lobsters",
     "items": [
       {
-        "title": "What the hell happened to SkyMall's IP addresses?",
-        "link": "https://quin.fyi/posts/skymall.html",
-        "pubDate": "2026-12-23T17:31:31.000Z",
+        "title": "Futhark 1.0 released",
+        "link": "https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html",
+        "pubDate": "2026-12-24T11:49:05.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Gram 3.8.0 released",
+        "link": "https://gram-editor.com/posts/release-3.8.0/",
+        "pubDate": "2026-12-24T13:23:53.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Announcing Rust 1.101.0",
+        "link": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
+        "pubDate": "2026-12-24T15:13:31.000Z",
         "feedId": "lobsters"
       },
       {
@@ -110,9 +122,45 @@
         "feedId": "lobsters"
       },
       {
+        "title": "Happy Holidays to you and all of your folks",
+        "link": "https://lobste.rs/s/rnxsrv/happy_holidays_you_all_your_folks",
+        "pubDate": "2026-12-24T15:44:49.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "What the hell happened to SkyMall's IP addresses?",
+        "link": "https://quin.fyi/posts/skymall.html",
+        "pubDate": "2026-12-23T17:31:31.000Z",
+        "feedId": "lobsters"
+      },
+      {
         "title": "Hundreds of papers include randomly generated data (follow-up)",
         "link": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
         "pubDate": "2026-12-24T05:58:33.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "mGBA 0.11.0",
+        "link": "https://mgba.io/2026/12/23/mgba-0.11.0/",
+        "pubDate": "2026-12-24T13:03:34.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Lock SSH keys to your laptop by using its Trusted Platform Module",
+        "link": "https://mkir.ch/2026-12-23/ssh-keys-with-tpm.html",
+        "pubDate": "2026-12-24T08:18:22.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Rendering HTML with SXML and GNU Guile (2015)",
+        "link": "https://dthompson.dev/posts/rendering-html-with-sxml-and-gnu-guile.html",
+        "pubDate": "2026-12-24T13:05:37.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Migrating off Gmail in 14 easy steps",
+        "link": "https://leahneukirchen.org/blog/archive/2026/12/migrating-off-gmail-in-14-easy-steps.html",
+        "pubDate": "2026-12-23T21:12:05.000Z",
         "feedId": "lobsters"
       },
       {
@@ -128,63 +176,15 @@
         "feedId": "lobsters"
       },
       {
-        "title": "Migrating off Gmail in 14 easy steps",
-        "link": "https://leahneukirchen.org/blog/archive/2026/12/migrating-off-gmail-in-14-easy-steps.html",
-        "pubDate": "2026-12-23T21:12:05.000Z",
-        "feedId": "lobsters"
-      },
-      {
         "title": "Paged Out! Issue #10",
         "link": "https://pagedout.institute/download/PagedOut_010.pdf",
         "pubDate": "2026-12-23T19:59:45.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "Futhark 1.0 released",
-        "link": "https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html",
-        "pubDate": "2026-12-24T11:49:05.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Predictive store forwarding on Zen 3",
-        "link": "https://hexrat.cc/pages/blog/2026_12_23",
-        "pubDate": "2026-12-23T14:20:08.000Z",
-        "feedId": "lobsters"
-      },
-      {
         "title": "If You Give a Module a Subtype",
         "link": "https://blog.polybdenum.com/2026/12/19/if-you-give-a-module-a-subtype.html",
         "pubDate": "2026-12-24T01:50:45.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Lock SSH keys to your laptop by using its Trusted Platform Module",
-        "link": "https://mkir.ch/2026-12-23/ssh-keys-with-tpm.html",
-        "pubDate": "2026-12-24T08:18:22.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "The Rising Cost of Securing hyper",
-        "link": "https://seanmonstar.com/blog/rising-cost-of-hyper-security/",
-        "pubDate": "2026-12-22T18:05:54.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
-        "link": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
-        "pubDate": "2026-12-23T05:52:57.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Standing on the shoulders of giants",
-        "link": "https://www.paulox.net/2026/12/23/standing-on-the-shoulders-of-giants/",
-        "pubDate": "2026-12-24T01:45:53.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Database theory in Lean · DBLib",
-        "link": "https://databasetheory.github.io/DBLib/",
-        "pubDate": "2026-12-24T11:33:44.000Z",
         "feedId": "lobsters"
       }
     ]
@@ -193,13 +193,31 @@
     "id": "arstechnica",
     "items": [
       {
+        "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+        "link": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
+        "pubDate": "2026-12-24T18:44:38.000Z",
+        "feedId": "arstechnica"
+      },
+      {
+        "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
+        "link": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
+        "pubDate": "2026-12-24T15:00:23.000Z",
+        "feedId": "arstechnica"
+      },
+      {
+        "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
+        "link": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
+        "pubDate": "2026-12-24T13:00:41.000Z",
+        "feedId": "arstechnica"
+      },
+      {
         "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
         "link": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
         "pubDate": "2026-12-24T12:00:10.000Z",
         "feedId": "arstechnica"
       },
       {
-        "title": "In Memoriam: Clint Eastwood",
+        "title": "In Memoriam: Our top 12 Clint Eastwood films",
         "link": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
         "pubDate": "2026-12-23T23:10:59.000Z",
         "feedId": "arstechnica"
@@ -262,24 +280,6 @@
         "title": "Slate starts truck production, says deliveries will start in 2026",
         "link": "https://arstechnica.com/cars/2026/12/slates-sub-25k-electric-truck-goes-into-production/",
         "pubDate": "2026-12-23T14:41:35.000Z",
-        "feedId": "arstechnica"
-      },
-      {
-        "title": "Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit",
-        "link": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/",
-        "pubDate": "2026-12-23T12:00:55.000Z",
-        "feedId": "arstechnica"
-      },
-      {
-        "title": "Ars Technica's top video games of 2026",
-        "link": "https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026/",
-        "pubDate": "2026-12-23T12:00:48.000Z",
-        "feedId": "arstechnica"
-      },
-      {
-        "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
-        "link": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
-        "pubDate": "2026-12-22T23:14:44.000Z",
         "feedId": "arstechnica"
       }
     ]
@@ -383,6 +383,24 @@
     "id": "longreads",
     "items": [
       {
+        "title": "Bad Santa",
+        "link": "https://longreads.com/2026/12/24/santa-claus-stockbroker-kidnapping-pittsburgh/",
+        "pubDate": "2026-12-24T18:19:36.000Z",
+        "feedId": "longreads"
+      },
+      {
+        "title": "Unbuilding the Chicken of Tomorrow",
+        "link": "https://longreads.com/2026/12/24/unbuilding-the-chicken-of-tomorrow/",
+        "pubDate": "2026-12-24T16:00:00.000Z",
+        "feedId": "longreads"
+      },
+      {
+        "title": "In Praise of the Imaginative Writer",
+        "link": "https://longreads.com/2026/12/24/gatekeeping-the-american-scholar/",
+        "pubDate": "2026-12-24T14:00:00.000Z",
+        "feedId": "longreads"
+      },
+      {
         "title": "The Muggles Who Never Left Hogwarts",
         "link": "https://longreads.com/2026/12/24/harry-potter-ai-fandom/",
         "pubDate": "2026-12-24T12:00:00.000Z",
@@ -452,24 +470,6 @@
         "title": "The Lost Senior Year",
         "link": "https://longreads.com/2026/12/17/the-lost-senior-year/",
         "pubDate": "2026-12-17T12:00:00.000Z",
-        "feedId": "longreads"
-      },
-      {
-        "title": "Best of 2026: All Our Number Five Story Picks",
-        "link": "https://longreads.com/2026/12/17/best-of-2026-number-five-story-picks/",
-        "pubDate": "2026-12-17T10:00:00.000Z",
-        "feedId": "longreads"
-      },
-      {
-        "title": "The People Who Can’t Escape Their Daydreams",
-        "link": "https://longreads.com/2026/12/16/daydreamers-the-new-yorker/",
-        "pubDate": "2026-12-16T16:06:25.000Z",
-        "feedId": "longreads"
-      },
-      {
-        "title": "Past Imperfect",
-        "link": "https://longreads.com/2026/12/16/past-storytelling-yiyun-li/",
-        "pubDate": "2026-12-16T12:00:00.000Z",
         "feedId": "longreads"
       }
     ]
