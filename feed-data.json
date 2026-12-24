@@ -3,6 +3,42 @@
     "id": "hn",
     "items": [
       {
+        "title": "Ombrine – a web browser written from scratch in Go",
+        "link": "https://github.com/ombrine/ombrine",
+        "pubDate": "2026-12-24T22:37:23.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
+        "link": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
+        "pubDate": "2026-12-24T21:58:46.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "A full 0-click AirDrop chain from a TLS bug",
+        "link": "https://calif.io/research/airdrop",
+        "pubDate": "2026-12-24T21:42:31.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Roc is sans-io",
+        "link": "https://arjunbajaj.com/roc-is-sans-io/",
+        "pubDate": "2026-12-24T20:40:16.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+        "link": "https://github.com/openai/codex/issues/70477",
+        "pubDate": "2026-12-24T20:02:13.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Backdoor in upstream anacron since Dec 2025",
+        "link": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+        "pubDate": "2026-12-24T19:48:05.000Z",
+        "feedId": "hn"
+      },
+      {
         "title": "An Ode to Header Files",
         "link": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
         "pubDate": "2026-12-24T18:33:57.000Z",
@@ -18,12 +54,6 @@
         "title": "The App Store and the end of software scarcity",
         "link": "https://www.manton.org/2026/12/24/the-app-store-and-the.html",
         "pubDate": "2026-12-24T17:56:56.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "How A Solar Storm Early Warning System Will Alert Earth",
-        "link": "https://spectrum.ieee.org/guarding-from-solar-storms",
-        "pubDate": "2026-12-24T17:36:43.000Z",
         "feedId": "hn"
       },
       {
@@ -61,36 +91,6 @@
         "link": "https://mackgrenfell.com/berlin-wall",
         "pubDate": "2026-12-24T11:07:04.000Z",
         "feedId": "hn"
-      },
-      {
-        "title": "I built a live commentator for my kids' table hockey game",
-        "link": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
-        "pubDate": "2026-12-24T10:33:33.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "New technology can diagnose four deadly diseases in an hour with little blood",
-        "link": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
-        "pubDate": "2026-12-24T10:20:46.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Show HN: Wikimile: Pokémon Go for Wikipedia",
-        "link": "https://wikimile.com/",
-        "pubDate": "2026-12-24T07:51:17.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "OneText (YC W23) Is Hiring an Engineering Leader (Remote or SF Bay Area)",
-        "link": "https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c",
-        "pubDate": "2026-12-24T07:01:01.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
-        "link": "https://www.fermionresearch.com/research/neutrino-2/",
-        "pubDate": "2026-12-24T06:01:58.000Z",
-        "feedId": "hn"
       }
     ]
   },
@@ -98,15 +98,21 @@
     "id": "lobsters",
     "items": [
       {
-        "title": "Futhark 1.0 released",
-        "link": "https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html",
-        "pubDate": "2026-12-24T11:49:05.000Z",
+        "title": "Happy Holidays to you and all of your folks",
+        "link": "https://lobste.rs/s/rnxsrv/happy_holidays_you_all_your_folks",
+        "pubDate": "2026-12-24T15:44:49.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "Gram 3.8.0 released",
-        "link": "https://gram-editor.com/posts/release-3.8.0/",
-        "pubDate": "2026-12-24T13:23:53.000Z",
+        "title": "backdoor in upstream anacron since Dec 2025",
+        "link": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+        "pubDate": "2026-12-24T20:11:52.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Futhark 1.0 released",
+        "link": "https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html",
+        "pubDate": "2026-12-24T11:49:05.000Z",
         "feedId": "lobsters"
       },
       {
@@ -116,15 +122,33 @@
         "feedId": "lobsters"
       },
       {
+        "title": "Gram 3.8.0 released",
+        "link": "https://gram-editor.com/posts/release-3.8.0/",
+        "pubDate": "2026-12-24T13:23:53.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Lock SSH keys to your laptop by using its Trusted Platform Module",
+        "link": "https://mkir.ch/2026-12-23/ssh-keys-with-tpm.html",
+        "pubDate": "2026-12-24T08:18:22.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "mGBA 0.11.0",
+        "link": "https://mgba.io/2026/12/23/mgba-0.11.0/",
+        "pubDate": "2026-12-24T13:03:34.000Z",
+        "feedId": "lobsters"
+      },
+      {
         "title": "The Shellvetica Font Operating System",
         "link": "https://eieio.games/shellvetica/",
         "pubDate": "2026-12-23T20:00:34.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "Happy Holidays to you and all of your folks",
-        "link": "https://lobste.rs/s/rnxsrv/happy_holidays_you_all_your_folks",
-        "pubDate": "2026-12-24T15:44:49.000Z",
+        "title": "I Got an E-Ink Keychain Thing",
+        "link": "https://abhi.now/blog/an-eink-keychain-thing/",
+        "pubDate": "2026-12-24T22:47:48.000Z",
         "feedId": "lobsters"
       },
       {
@@ -140,18 +164,6 @@
         "feedId": "lobsters"
       },
       {
-        "title": "mGBA 0.11.0",
-        "link": "https://mgba.io/2026/12/23/mgba-0.11.0/",
-        "pubDate": "2026-12-24T13:03:34.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Lock SSH keys to your laptop by using its Trusted Platform Module",
-        "link": "https://mkir.ch/2026-12-23/ssh-keys-with-tpm.html",
-        "pubDate": "2026-12-24T08:18:22.000Z",
-        "feedId": "lobsters"
-      },
-      {
         "title": "Rendering HTML with SXML and GNU Guile (2015)",
         "link": "https://dthompson.dev/posts/rendering-html-with-sxml-and-gnu-guile.html",
         "pubDate": "2026-12-24T13:05:37.000Z",
@@ -164,27 +176,15 @@
         "feedId": "lobsters"
       },
       {
-        "title": "Radicle 1.11.0",
-        "link": "https://radicle.dev/2026/12/23/radicle-1.11.0.html",
-        "pubDate": "2026-12-23T18:58:47.000Z",
+        "title": "What if I told you Matrix can be 100% metadata private?",
+        "link": "https://matrix.org/blog/2026/12/24/metadata-private-matrix/",
+        "pubDate": "2026-12-24T22:39:19.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "Please just email me security reports",
-        "link": "https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports",
-        "pubDate": "2026-12-23T14:38:59.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Paged Out! Issue #10",
-        "link": "https://pagedout.institute/download/PagedOut_010.pdf",
-        "pubDate": "2026-12-23T19:59:45.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "If You Give a Module a Subtype",
-        "link": "https://blog.polybdenum.com/2026/12/19/if-you-give-a-module-a-subtype.html",
-        "pubDate": "2026-12-24T01:50:45.000Z",
+        "title": "AirDrop Me If You Can",
+        "link": "https://calif.io/research/airdrop",
+        "pubDate": "2026-12-24T22:22:00.000Z",
         "feedId": "lobsters"
       }
     ]
