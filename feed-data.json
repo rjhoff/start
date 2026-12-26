@@ -3,9 +3,39 @@
     "id": "hn",
     "items": [
       {
-        "title": "The Coming Technological Singularity, Vernor Vinge (1993)",
-        "link": "https://mindstalk.net/vinge/vinge-sing.html",
-        "pubDate": "2026-12-26T02:23:44.000Z",
+        "title": "London's facial recognition cameras blur the lines between security and privacy",
+        "link": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
+        "pubDate": "2026-12-26T11:10:31.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+        "link": "https://github.com/MaxGramser/homeassistant_espscreen",
+        "pubDate": "2026-12-26T10:26:18.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Claude Opus 5.6 Sabotaged My App Behind 98 Green PRs",
+        "link": "https://levi-blog.pages.dev/blog/claude-opus-5-6-codebase-sabotage-audit-en/",
+        "pubDate": "2026-12-26T09:23:22.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Happy Eyeballs v3 in Firefox",
+        "link": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
+        "pubDate": "2026-12-26T06:49:32.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Bookworm is a 3D PDF reader",
+        "link": "https://github.com/resarytrew/bookworm",
+        "pubDate": "2026-12-26T06:32:15.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+        "link": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+        "pubDate": "2026-12-26T06:21:09.000Z",
         "feedId": "hn"
       },
       {
@@ -21,24 +51,6 @@
         "feedId": "hn"
       },
       {
-        "title": "Dolphin Progress Release 2612",
-        "link": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
-        "pubDate": "2026-12-26T00:37:41.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Bash is the only tool a coding agent needs",
-        "link": "https://ytimesy.com/blog/bash-only",
-        "pubDate": "2026-12-26T00:25:10.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Hardening Neural Networks for Space",
-        "link": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
-        "pubDate": "2026-12-26T00:19:57.000Z",
-        "feedId": "hn"
-      },
-      {
         "title": "Evil Attractor States in LLMs",
         "link": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
         "pubDate": "2026-12-25T23:17:07.000Z",
@@ -48,6 +60,12 @@
         "title": "150 Years of the Telephone",
         "link": "https://spectrum.ieee.org/ieee-150-years-telephone",
         "pubDate": "2026-12-25T22:34:07.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "End of an Era",
+        "link": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+        "pubDate": "2026-12-25T21:29:57.000Z",
         "feedId": "hn"
       },
       {
@@ -73,30 +91,18 @@
         "link": "https://news.ycombinator.com/item?id=51053147",
         "pubDate": "2026-12-25T19:53:20.000Z",
         "feedId": "hn"
-      },
-      {
-        "title": "Hy4.1 Flash",
-        "link": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
-        "pubDate": "2026-12-25T19:50:33.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
-        "link": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
-        "pubDate": "2026-12-25T18:32:19.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Challenging projects every programmer should try (2019)",
-        "link": "https://austinhenley.com/blog/challengingprojects.html",
-        "pubDate": "2026-12-25T18:26:27.000Z",
-        "feedId": "hn"
       }
     ]
   },
   "lobsters": {
     "id": "lobsters",
     "items": [
+      {
+        "title": "Freenet 1.0",
+        "link": "https://freenet.org/about/news/freenet-1-0/",
+        "pubDate": "2026-12-26T04:30:05.000Z",
+        "feedId": "lobsters"
+      },
       {
         "title": "The Grug Brained AI-Developer: An LLM appendix",
         "link": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
@@ -116,6 +122,12 @@
         "feedId": "lobsters"
       },
       {
+        "title": "Comparing parallel functional array languages: Programming and performance",
+        "link": "https://www.sciencedirect.com/science/article/pii/S074373152600153X",
+        "pubDate": "2026-12-26T04:50:51.000Z",
+        "feedId": "lobsters"
+      },
+      {
         "title": "Happy Holidays to you and all of your folks",
         "link": "https://lobste.rs/s/rnxsrv/happy_holidays_you_all_your_folks",
         "pubDate": "2026-12-24T15:44:49.000Z",
@@ -128,9 +140,21 @@
         "feedId": "lobsters"
       },
       {
+        "title": "Microsoft to bring native NVMe driver to Windows 11, dramatically improving SSD performance and reducing CPU usage",
+        "link": "https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders",
+        "pubDate": "2026-12-25T15:02:41.000Z",
+        "feedId": "lobsters"
+      },
+      {
         "title": "What are you doing this weekend?",
         "link": "https://lobste.rs/s/fny2xq/what_are_you_doing_this_weekend",
         "pubDate": "2026-12-25T16:41:37.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Ruby 4.1.0 Released",
+        "link": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
+        "pubDate": "2026-12-25T13:56:29.000Z",
         "feedId": "lobsters"
       },
       {
@@ -146,18 +170,6 @@
         "feedId": "lobsters"
       },
       {
-        "title": "Ruby 4.1.0 Released",
-        "link": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
-        "pubDate": "2026-12-25T13:56:29.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Microsoft to bring native NVMe driver to Windows 11, dramatically improving SSD performance and reducing CPU usage",
-        "link": "https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders",
-        "pubDate": "2026-12-25T15:02:41.000Z",
-        "feedId": "lobsters"
-      },
-      {
         "title": "Dev Mystery Hunt",
         "link": "https://www.youtube.com/watch?v=GLnhonvVacE",
         "pubDate": "2026-12-25T18:02:55.000Z",
@@ -170,21 +182,9 @@
         "feedId": "lobsters"
       },
       {
-        "title": "Futhark 1.0 released",
-        "link": "https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html",
-        "pubDate": "2026-12-24T11:49:05.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Roc is sans-io",
-        "link": "https://arjunbajaj.com/roc-is-sans-io/",
-        "pubDate": "2026-12-24T23:17:34.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Distrobox 2.0.0 released (rewritten in Go)",
-        "link": "https://www.phoronix.com/news/Distrobox-2.0-Released",
-        "pubDate": "2026-12-25T12:41:56.000Z",
+        "title": "Static site hosting, only slightly overengineered",
+        "link": "https://overengineer.dev/blog/2026/12/26/static-site-hosting/",
+        "pubDate": "2026-12-26T10:22:50.000Z",
         "feedId": "lobsters"
       }
     ]
