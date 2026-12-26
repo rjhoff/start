@@ -3,27 +3,51 @@
     "id": "hn",
     "items": [
       {
-        "title": "IEEE Commemorates 150 Years of the Telephone",
+        "title": "The Coming Technological Singularity, Vernor Vinge (1993)",
+        "link": "https://mindstalk.net/vinge/vinge-sing.html",
+        "pubDate": "2026-12-26T02:23:44.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "In-browser STM32 bare metal Arduino-like IDE",
+        "link": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
+        "pubDate": "2026-12-26T01:53:14.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Thin NbP wires outperform copper in computer chips",
+        "link": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+        "pubDate": "2026-12-26T00:39:14.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Dolphin Progress Release 2612",
+        "link": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
+        "pubDate": "2026-12-26T00:37:41.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Bash is the only tool a coding agent needs",
+        "link": "https://ytimesy.com/blog/bash-only",
+        "pubDate": "2026-12-26T00:25:10.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Hardening Neural Networks for Space",
+        "link": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+        "pubDate": "2026-12-26T00:19:57.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Evil Attractor States in LLMs",
+        "link": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+        "pubDate": "2026-12-25T23:17:07.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "150 Years of the Telephone",
         "link": "https://spectrum.ieee.org/ieee-150-years-telephone",
         "pubDate": "2026-12-25T22:34:07.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "End of an Era",
-        "link": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
-        "pubDate": "2026-12-25T21:29:57.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "/visualize (open-source skill to visualize anything)",
-        "link": "https://aaryan1524.github.io/Visualize/",
-        "pubDate": "2026-12-25T21:11:10.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Recreation of the EIM-1 wedding alignment incident",
-        "link": "https://heartofthelake.art/",
-        "pubDate": "2026-12-25T20:44:57.000Z",
         "feedId": "hn"
       },
       {
@@ -57,18 +81,6 @@
         "feedId": "hn"
       },
       {
-        "title": "Jev 1.16",
-        "link": "https://typesafe.ai/blog/jev-1-16",
-        "pubDate": "2026-12-25T19:15:02.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Why does England have green belts?",
-        "link": "https://worksinprogress.co/issue/why-does-england-have-green-belts/",
-        "pubDate": "2026-12-25T18:49:05.000Z",
-        "feedId": "hn"
-      },
-      {
         "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
         "link": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
         "pubDate": "2026-12-25T18:32:19.000Z",
@@ -78,18 +90,6 @@
         "title": "Challenging projects every programmer should try (2019)",
         "link": "https://austinhenley.com/blog/challengingprojects.html",
         "pubDate": "2026-12-25T18:26:27.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Freenet 1.0",
-        "link": "https://freenet.org/about/news/freenet-1-0/",
-        "pubDate": "2026-12-25T18:01:56.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "What makes a quantum programming language?",
-        "link": "https://abhamra.com/blog/what-makes-a-quantum-pl/",
-        "pubDate": "2026-12-25T17:59:16.000Z",
         "feedId": "hn"
       }
     ]
@@ -110,6 +110,12 @@
         "feedId": "lobsters"
       },
       {
+        "title": "My vibe-coded Go WiFi supplicant gets me online",
+        "link": "https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/",
+        "pubDate": "2026-12-25T08:41:55.000Z",
+        "feedId": "lobsters"
+      },
+      {
         "title": "Happy Holidays to you and all of your folks",
         "link": "https://lobste.rs/s/rnxsrv/happy_holidays_you_all_your_folks",
         "pubDate": "2026-12-24T15:44:49.000Z",
@@ -122,21 +128,9 @@
         "feedId": "lobsters"
       },
       {
-        "title": "My vibe-coded Go WiFi supplicant gets me online",
-        "link": "https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/",
-        "pubDate": "2026-12-25T08:41:55.000Z",
-        "feedId": "lobsters"
-      },
-      {
         "title": "What are you doing this weekend?",
         "link": "https://lobste.rs/s/fny2xq/what_are_you_doing_this_weekend",
         "pubDate": "2026-12-25T16:41:37.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "IRC docs and links",
-        "link": "https://ircdocs.horse/",
-        "pubDate": "2026-12-25T05:03:31.000Z",
         "feedId": "lobsters"
       },
       {
@@ -146,9 +140,33 @@
         "feedId": "lobsters"
       },
       {
+        "title": "IRC docs and links",
+        "link": "https://ircdocs.horse/",
+        "pubDate": "2026-12-25T05:03:31.000Z",
+        "feedId": "lobsters"
+      },
+      {
         "title": "Ruby 4.1.0 Released",
         "link": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
         "pubDate": "2026-12-25T13:56:29.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Microsoft to bring native NVMe driver to Windows 11, dramatically improving SSD performance and reducing CPU usage",
+        "link": "https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders",
+        "pubDate": "2026-12-25T15:02:41.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Dev Mystery Hunt",
+        "link": "https://www.youtube.com/watch?v=GLnhonvVacE",
+        "pubDate": "2026-12-25T18:02:55.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "What makes a Quantum Programming Language?",
+        "link": "https://abhamra.com/blog/what-makes-a-quantum-pl/",
+        "pubDate": "2026-12-25T17:32:22.000Z",
         "feedId": "lobsters"
       },
       {
@@ -161,24 +179,6 @@
         "title": "Roc is sans-io",
         "link": "https://arjunbajaj.com/roc-is-sans-io/",
         "pubDate": "2026-12-24T23:17:34.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Dev Mystery Hunt",
-        "link": "https://www.youtube.com/watch?v=GLnhonvVacE",
-        "pubDate": "2026-12-25T18:02:55.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Microsoft to bring native NVMe driver to Windows 11, dramatically improving SSD performance and reducing CPU usage",
-        "link": "https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders",
-        "pubDate": "2026-12-25T15:02:41.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "What if I told you Matrix can be 100% metadata private?",
-        "link": "https://matrix.org/blog/2026/12/24/metadata-private-matrix/",
-        "pubDate": "2026-12-24T22:39:19.000Z",
         "feedId": "lobsters"
       },
       {
