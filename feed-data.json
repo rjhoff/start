@@ -3,21 +3,63 @@
     "id": "hn",
     "items": [
       {
+        "title": "The anime girl blocking bots from websites",
+        "link": "https://www.keyspace.blog/p/the-anime-girl-protecting-websites",
+        "pubDate": "2026-12-27T19:34:00.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "AI debt insurance cost surges to record level",
+        "link": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+        "pubDate": "2026-12-27T19:28:49.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Things AI won't do in 2027",
+        "link": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+        "pubDate": "2026-12-27T19:18:59.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "New stool test detects 90% of colorectal cancer cases",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+        "pubDate": "2026-12-27T18:46:34.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Windows 3.1 source code leaked",
+        "link": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
+        "pubDate": "2026-12-27T16:58:30.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+        "link": "http://chunkofcoal.com/posts/gpu-json/",
+        "pubDate": "2026-12-27T16:51:00.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Jucheware: The Everyday Software of North Korean IT Workers [video]",
+        "link": "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers",
+        "pubDate": "2026-12-27T16:16:26.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Model_Citizens: 40th Chaos Communication Congress",
+        "link": "https://events.ccc.de/congress/2026/infos/startpage.html",
+        "pubDate": "2026-12-27T15:05:27.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Pulling Up the Ladder, Locking Down the Future",
+        "link": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+        "pubDate": "2026-12-27T15:02:38.000Z",
+        "feedId": "hn"
+      },
+      {
         "title": "Dedicated Cryptanalysis Safeguards for Gemini",
         "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
         "pubDate": "2026-12-27T15:01:07.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Rust's LLM policy doesn't work",
-        "link": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/",
-        "pubDate": "2026-12-27T14:29:52.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Ask HN: What software is made by humans?",
-        "link": "https://news.ycombinator.com/item?id=51073954",
-        "pubDate": "2026-12-27T14:08:15.000Z",
         "feedId": "hn"
       },
       {
@@ -39,57 +81,15 @@
         "feedId": "hn"
       },
       {
-        "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+        "title": "New Collision Attacks on SHA-512",
         "link": "https://eprint.iacr.org/2026/3595",
         "pubDate": "2026-12-27T11:10:56.000Z",
         "feedId": "hn"
       },
       {
-        "title": "He was one of the World's most wanted men. So he bought a west African country",
-        "link": "https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone",
+        "title": "He was one of the world’s most wanted men, so he bought a west African country",
+        "link": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
         "pubDate": "2026-12-27T10:48:46.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Asahi Linux Progress Linux 7.4",
-        "link": "https://asahilinux.org/2026/12/progress-report-7-4/",
-        "pubDate": "2026-12-27T10:13:54.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Full Birch and Swinnerton-Dyer Conjecture",
-        "link": "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026",
-        "pubDate": "2026-12-27T10:10:21.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-        "link": "https://www.nippon.com/en/articles/-/58275",
-        "pubDate": "2026-12-27T09:16:39.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Dav1d 1.6.0 Concorde",
-        "link": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
-        "pubDate": "2026-12-27T06:48:48.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Intel GPU D270: Software Ready for Evolving AI Models",
-        "link": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-        "pubDate": "2026-12-27T04:46:00.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
-        "link": "https://tianxingwu.github.io/pages/WorldFlow/",
-        "pubDate": "2026-12-27T04:36:46.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Dither is a programming language for creative coding",
-        "link": "https://dither-lang.netlify.app/",
-        "pubDate": "2026-12-27T03:57:34.000Z",
         "feedId": "hn"
       }
     ]
@@ -97,6 +97,12 @@
   "lobsters": {
     "id": "lobsters",
     "items": [
+      {
+        "title": "\"Goodbye, World!\" A funeral for coding",
+        "link": "https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/",
+        "pubDate": "2026-12-27T13:49:48.000Z",
+        "feedId": "lobsters"
+      },
       {
         "title": "Asahi Linux Progress Report: Linux 7.4",
         "link": "https://asahilinux.org/2026/12/progress-report-7-4/",
@@ -110,15 +116,9 @@
         "feedId": "lobsters"
       },
       {
-        "title": "\"Goodbye, World!\" A funeral for coding",
-        "link": "https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/",
-        "pubDate": "2026-12-27T13:49:48.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Filling Arbitrary Shapes with Non-Overlapping Procedural Floral Patterns",
-        "link": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
-        "pubDate": "2026-12-26T19:56:57.000Z",
+        "title": "JSON Huang: an algorithm for parsing JSON on GPUs. Maps, monoids, and prefix scans",
+        "link": "https://chunkofcoal.com/posts/gpu-json/",
+        "pubDate": "2026-12-27T16:49:14.000Z",
         "feedId": "lobsters"
       },
       {
@@ -128,51 +128,9 @@
         "feedId": "lobsters"
       },
       {
-        "title": "Publishing Git repos with a static site generator",
-        "link": "https://alexwlchan.net/2026/static-git/",
-        "pubDate": "2026-12-26T13:41:39.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Glibc cbrt is not monotonic",
-        "link": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
-        "pubDate": "2026-12-26T15:02:29.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "News/Merry Christmas 2026! NEVER SEEN",
-        "link": "https://hiddenpalace.org/News/Merry_Christmas_2026!_NEVER_SEEN",
-        "pubDate": "2026-12-27T01:05:41.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Moonotype, a font that runs Lua",
-        "link": "https://moonotype.jross.dev/",
-        "pubDate": "2026-12-26T15:50:37.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "My blog does not have DNSSEC any more (or, a case study in how not to handle configuration changes)",
-        "link": "https://www.ralfj.de/blog/2026/12/22/dnssec.html",
-        "pubDate": "2026-12-26T16:40:00.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Rust’s LLM policy doesn’t work",
-        "link": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/",
-        "pubDate": "2026-12-27T08:19:01.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "ShardStow: offline neural ebook vault in Rust (integer-only, no mmap)",
-        "link": "https://softwaremechanic.mataroa.blog/blog/neural-compression-for-quick-moving-a-bunch-of-e-books-from-computer-to-an-android-app/",
-        "pubDate": "2026-12-27T14:37:41.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "[sic] is by humans, for humans and about humans - statement of purpose",
-        "link": "https://sic.pm/about/purpose/",
-        "pubDate": "2026-12-27T01:47:06.000Z",
+        "title": "Windows 3.1 source code leaked",
+        "link": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
+        "pubDate": "2026-12-27T16:16:47.000Z",
         "feedId": "lobsters"
       },
       {
@@ -182,9 +140,51 @@
         "feedId": "lobsters"
       },
       {
+        "title": "Filling Arbitrary Shapes with Non-Overlapping Procedural Floral Patterns",
+        "link": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+        "pubDate": "2026-12-26T19:56:57.000Z",
+        "feedId": "lobsters"
+      },
+      {
         "title": "Adventures in hipsterland: trying out JJ",
         "link": "https://rmpr.xyz/Adventures-in-hipsterland-trying-out-JJ/",
         "pubDate": "2026-12-27T13:48:43.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Spooky False Sharing at a Distance",
+        "link": "https://orlp.net/blog/spooky-false-sharing/",
+        "pubDate": "2026-12-27T17:05:54.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Publishing Git repos with a static site generator",
+        "link": "https://alexwlchan.net/2026/static-git/",
+        "pubDate": "2026-12-26T13:41:39.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "News/Merry Christmas 2026! NEVER SEEN",
+        "link": "https://hiddenpalace.org/News/Merry_Christmas_2026!_NEVER_SEEN",
+        "pubDate": "2026-12-27T01:05:41.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Glibc cbrt is not monotonic",
+        "link": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
+        "pubDate": "2026-12-26T15:02:29.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "ARMing Java: digging into an obscure hardware JVM",
+        "link": "https://fractalfir.github.io/generated_html/jazelle.html",
+        "pubDate": "2026-12-27T18:09:04.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Moonotype, a font that runs Lua",
+        "link": "https://moonotype.jross.dev/",
+        "pubDate": "2026-12-26T15:50:37.000Z",
         "feedId": "lobsters"
       }
     ]
@@ -288,6 +288,18 @@
     "id": "axios",
     "items": [
       {
+        "title": "Scoop: Vance and Bessent told Iran direct talks needed \"to avoid escalation\"",
+        "link": "https://www.axios.com/2026/12/27/vance-bessent-iran-direct-talks",
+        "pubDate": "2026-12-27T19:37:11.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "Exclusive: White House warns chip bill makes Chinese attack on Taiwan \"inevitable\"",
+        "link": "https://www.axios.com/2026/12/27/trump-china-taiwan-invasion",
+        "pubDate": "2026-12-27T18:51:36.000Z",
+        "feedId": "axios"
+      },
+      {
         "title": "Cancer treatments leapt forward in 2026",
         "link": "https://www.axios.com/2026/12/27/cancer-vaccines-2026",
         "pubDate": "2026-12-27T14:05:22.000Z",
@@ -363,18 +375,6 @@
         "title": "The Senate's new Instagram celebrities",
         "link": "https://www.axios.com/2026/12/24/instagram-senate-talarico-el-sayed-tiktok",
         "pubDate": "2026-12-24T10:45:06.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Superintelligence is here, and we're not ready",
-        "link": "https://www.axios.com/2026/12/24/superintelligence-were-not-ready",
-        "pubDate": "2026-12-24T10:30:08.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Santa's new helpers: Robots, AI and autonomous trucks",
-        "link": "https://www.axios.com/2026/12/24/santas-new-helpers-robots-ai-autonomous-trucks",
-        "pubDate": "2026-12-24T10:30:07.000Z",
         "feedId": "axios"
       }
     ]
