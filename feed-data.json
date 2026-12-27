@@ -3,15 +3,75 @@
     "id": "hn",
     "items": [
       {
-        "title": "Dav1d 1.6.0 Concorde",
-        "link": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
-        "pubDate": "2026-12-27T06:48:48.000Z",
+        "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+        "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+        "pubDate": "2026-12-27T15:01:07.000Z",
         "feedId": "hn"
       },
       {
-        "title": "Stryker – What is mutation testing?",
-        "link": "https://stryker-mutator.io/docs/",
-        "pubDate": "2026-12-27T06:47:44.000Z",
+        "title": "Rust's LLM policy doesn't work",
+        "link": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/",
+        "pubDate": "2026-12-27T14:29:52.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Ask HN: What software is made by humans?",
+        "link": "https://news.ycombinator.com/item?id=51073954",
+        "pubDate": "2026-12-27T14:08:15.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+        "link": "https://tinyapps.org/",
+        "pubDate": "2026-12-27T13:45:12.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+        "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+        "pubDate": "2026-12-27T13:29:24.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
+        "link": "https://news.ycombinator.com/item?id=51073273",
+        "pubDate": "2026-12-27T12:48:39.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+        "link": "https://eprint.iacr.org/2026/3595",
+        "pubDate": "2026-12-27T11:10:56.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "He was one of the World's most wanted men. So he bought a west African country",
+        "link": "https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone",
+        "pubDate": "2026-12-27T10:48:46.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Asahi Linux Progress Linux 7.4",
+        "link": "https://asahilinux.org/2026/12/progress-report-7-4/",
+        "pubDate": "2026-12-27T10:13:54.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Full Birch and Swinnerton-Dyer Conjecture",
+        "link": "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026",
+        "pubDate": "2026-12-27T10:10:21.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+        "link": "https://www.nippon.com/en/articles/-/58275",
+        "pubDate": "2026-12-27T09:16:39.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Dav1d 1.6.0 Concorde",
+        "link": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+        "pubDate": "2026-12-27T06:48:48.000Z",
         "feedId": "hn"
       },
       {
@@ -27,69 +87,9 @@
         "feedId": "hn"
       },
       {
-        "title": "New Model Decay",
-        "link": "https://jeremycai.com/writing/new-model-decay",
-        "pubDate": "2026-12-27T04:25:33.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "OSAI Defense",
-        "link": "https://osaidefense.org/",
-        "pubDate": "2026-12-27T04:16:32.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Parrot – Find tests that pass without testing anything",
-        "link": "https://github.com/ghassan-gaidi/parrot",
-        "pubDate": "2026-12-27T04:11:48.000Z",
-        "feedId": "hn"
-      },
-      {
         "title": "Dither is a programming language for creative coding",
         "link": "https://dither-lang.netlify.app/",
         "pubDate": "2026-12-27T03:57:34.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
-        "link": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
-        "pubDate": "2026-12-27T03:47:52.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Show HN: An ESP32 Car Gauge",
-        "link": "https://github.com/zhengnanli/round-gauge",
-        "pubDate": "2026-12-27T02:35:48.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Offline 2026 IRS Schedule C bank CSV categorizer",
-        "link": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
-        "pubDate": "2026-12-27T02:28:47.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "The Art of the Holzhausen",
-        "link": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
-        "pubDate": "2026-12-26T23:19:56.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Is buffer overflow detection already clean in Qwen3-32B?",
-        "link": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
-        "pubDate": "2026-12-26T21:18:28.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "UK Pirate Radio – Archive of British pirate radio stations",
-        "link": "https://ukpirateradio.co.uk/",
-        "pubDate": "2026-12-26T20:44:20.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "C/C++: Faster Than Light Compiler",
-        "link": "https://rysana.com/ftlc",
-        "pubDate": "2026-12-26T20:23:20.000Z",
         "feedId": "hn"
       }
     ]
@@ -98,9 +98,33 @@
     "id": "lobsters",
     "items": [
       {
+        "title": "Asahi Linux Progress Report: Linux 7.4",
+        "link": "https://asahilinux.org/2026/12/progress-report-7-4/",
+        "pubDate": "2026-12-27T09:33:17.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "conflagrate.software",
+        "link": "https://conflagrate.software",
+        "pubDate": "2026-12-27T10:43:16.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "\"Goodbye, World!\" A funeral for coding",
+        "link": "https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/",
+        "pubDate": "2026-12-27T13:49:48.000Z",
+        "feedId": "lobsters"
+      },
+      {
         "title": "Filling Arbitrary Shapes with Non-Overlapping Procedural Floral Patterns",
         "link": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
         "pubDate": "2026-12-26T19:56:57.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "40C3: Model Citizens Streaming",
+        "link": "https://streaming.media.ccc.de/40c3",
+        "pubDate": "2026-12-27T12:36:57.000Z",
         "feedId": "lobsters"
       },
       {
@@ -116,6 +140,12 @@
         "feedId": "lobsters"
       },
       {
+        "title": "News/Merry Christmas 2026! NEVER SEEN",
+        "link": "https://hiddenpalace.org/News/Merry_Christmas_2026!_NEVER_SEEN",
+        "pubDate": "2026-12-27T01:05:41.000Z",
+        "feedId": "lobsters"
+      },
+      {
         "title": "Moonotype, a font that runs Lua",
         "link": "https://moonotype.jross.dev/",
         "pubDate": "2026-12-26T15:50:37.000Z",
@@ -128,27 +158,15 @@
         "feedId": "lobsters"
       },
       {
-        "title": "News/Merry Christmas 2026! NEVER SEEN",
-        "link": "https://hiddenpalace.org/News/Merry_Christmas_2026!_NEVER_SEEN",
-        "pubDate": "2026-12-27T01:05:41.000Z",
+        "title": "Rust’s LLM policy doesn’t work",
+        "link": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/",
+        "pubDate": "2026-12-27T08:19:01.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "Freenet 1.0",
-        "link": "https://freenet.org/about/news/freenet-1-0/",
-        "pubDate": "2026-12-26T04:30:05.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Static site hosting, only slightly overengineered",
-        "link": "https://overengineer.dev/blog/2026/12/26/static-site-hosting/",
-        "pubDate": "2026-12-26T10:22:50.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "How BART works",
-        "link": "https://gaissmai.github.io/bart/",
-        "pubDate": "2026-12-26T14:38:31.000Z",
+        "title": "ShardStow: offline neural ebook vault in Rust (integer-only, no mmap)",
+        "link": "https://softwaremechanic.mataroa.blog/blog/neural-compression-for-quick-moving-a-bunch-of-e-books-from-computer-to-an-android-app/",
+        "pubDate": "2026-12-27T14:37:41.000Z",
         "feedId": "lobsters"
       },
       {
@@ -158,33 +176,15 @@
         "feedId": "lobsters"
       },
       {
-        "title": "A protocol for malleable software",
-        "link": "https://stevekrouse.com/fabric",
-        "pubDate": "2026-12-26T19:28:34.000Z",
+        "title": "New Collision Attacks on SHA-512",
+        "link": "https://eprint.iacr.org/2026/3595",
+        "pubDate": "2026-12-27T13:50:58.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "NetBSD The operating system that refuses to retire",
-        "link": "https://yespress.io/netbsd",
-        "pubDate": "2026-12-27T08:03:08.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "CLF: A Dependent Logical Framework for Concurrent Computations (2004)",
-        "link": "https://www.cs.cmu.edu/~fp/papers/clf04.pdf",
-        "pubDate": "2026-12-26T22:02:16.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "The Grug Brained AI-Developer: An LLM appendix (2025)",
-        "link": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
-        "pubDate": "2026-12-25T15:10:08.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Comparing parallel functional array languages: Programming and performance",
-        "link": "https://www.sciencedirect.com/science/article/pii/S074373152600153X",
-        "pubDate": "2026-12-26T04:50:51.000Z",
+        "title": "Adventures in hipsterland: trying out JJ",
+        "link": "https://rmpr.xyz/Adventures-in-hipsterland-trying-out-JJ/",
+        "pubDate": "2026-12-27T13:48:43.000Z",
         "feedId": "lobsters"
       }
     ]
@@ -288,6 +288,24 @@
     "id": "axios",
     "items": [
       {
+        "title": "Cancer treatments leapt forward in 2026",
+        "link": "https://www.axios.com/2026/12/27/cancer-vaccines-2026",
+        "pubDate": "2026-12-27T14:05:22.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "GOP women call out \"boys' club\" after midterm losses",
+        "link": "https://www.axios.com/2026/12/27/women-congress-republicans-democrats-record-number",
+        "pubDate": "2026-12-27T14:01:49.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "AI is done waiting for your prompts, heralding a new era",
+        "link": "https://www.axios.com/2026/12/27/proactive-ai-agents-prompts",
+        "pubDate": "2026-12-27T13:55:38.000Z",
+        "feedId": "axios"
+      },
+      {
         "title": "Hezbollah confirms its top military commander was assassinated by Israel",
         "link": "https://www.axios.com/2026/12/26/israel-targets-hezbollah-commander",
         "pubDate": "2026-12-27T04:22:52.000Z",
@@ -357,24 +375,6 @@
         "title": "Santa's new helpers: Robots, AI and autonomous trucks",
         "link": "https://www.axios.com/2026/12/24/santas-new-helpers-robots-ai-autonomous-trucks",
         "pubDate": "2026-12-24T10:30:07.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "SpaceX admits to throttling Ukraine's Starlink, hampering its defenses",
-        "link": "https://www.axios.com/2026/12/24/spacex-admits-throttling-ukraine-starlink",
-        "pubDate": "2026-12-24T00:11:14.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "After \"great meeting\" with Eisenkot, Trump tells Axios Iran strikes \"not urgent\"",
-        "link": "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes",
-        "pubDate": "2026-12-23T19:44:25.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Exclusive: Zelensky says he warned Trump hours before massive Russian attack",
-        "link": "https://www.axios.com/2026/12/23/zelensky-warned-trump-russian-attack-ceasefire",
-        "pubDate": "2026-12-23T19:19:02.000Z",
         "feedId": "axios"
       }
     ]
