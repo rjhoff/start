@@ -3,9 +3,15 @@
     "id": "hn",
     "items": [
       {
-        "title": "The anime girl blocking bots from websites",
-        "link": "https://www.keyspace.blog/p/the-anime-girl-protecting-websites",
-        "pubDate": "2026-12-27T19:34:00.000Z",
+        "title": "Everything Wrong With Anubis('s default configuration)",
+        "link": "https://hackerdude.tech/vault/Anubis/",
+        "pubDate": "2026-12-27T21:31:43.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "US AI Compute to More Than Quintuple by 2028",
+        "link": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
+        "pubDate": "2026-12-27T21:24:28.000Z",
         "feedId": "hn"
       },
       {
@@ -15,9 +21,9 @@
         "feedId": "hn"
       },
       {
-        "title": "Things AI won't do in 2027",
-        "link": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
-        "pubDate": "2026-12-27T19:18:59.000Z",
+        "title": "Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",
+        "link": "https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/",
+        "pubDate": "2026-12-27T19:02:55.000Z",
         "feedId": "hn"
       },
       {
@@ -54,12 +60,6 @@
         "title": "Pulling Up the Ladder, Locking Down the Future",
         "link": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
         "pubDate": "2026-12-27T15:02:38.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Dedicated Cryptanalysis Safeguards for Gemini",
-        "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-        "pubDate": "2026-12-27T15:01:07.000Z",
         "feedId": "hn"
       },
       {
@@ -110,15 +110,27 @@
         "feedId": "lobsters"
       },
       {
+        "title": "JSON Huang: an algorithm for parsing JSON on GPUs. Maps, monoids, and prefix scans",
+        "link": "https://chunkofcoal.com/posts/gpu-json/",
+        "pubDate": "2026-12-27T16:49:14.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Windows 3.1 source code leaked",
+        "link": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
+        "pubDate": "2026-12-27T16:16:47.000Z",
+        "feedId": "lobsters"
+      },
+      {
         "title": "conflagrate.software",
         "link": "https://conflagrate.software",
         "pubDate": "2026-12-27T10:43:16.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "JSON Huang: an algorithm for parsing JSON on GPUs. Maps, monoids, and prefix scans",
-        "link": "https://chunkofcoal.com/posts/gpu-json/",
-        "pubDate": "2026-12-27T16:49:14.000Z",
+        "title": "ARMing Java: digging into an obscure hardware JVM",
+        "link": "https://fractalfir.github.io/generated_html/jazelle.html",
+        "pubDate": "2026-12-27T18:09:04.000Z",
         "feedId": "lobsters"
       },
       {
@@ -128,9 +140,9 @@
         "feedId": "lobsters"
       },
       {
-        "title": "Windows 3.1 source code leaked",
-        "link": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
-        "pubDate": "2026-12-27T16:16:47.000Z",
+        "title": "Dither Programming Language",
+        "link": "https://dither-lang.netlify.app/",
+        "pubDate": "2026-12-27T21:14:02.000Z",
         "feedId": "lobsters"
       },
       {
@@ -146,9 +158,9 @@
         "feedId": "lobsters"
       },
       {
-        "title": "Adventures in hipsterland: trying out JJ",
-        "link": "https://rmpr.xyz/Adventures-in-hipsterland-trying-out-JJ/",
-        "pubDate": "2026-12-27T13:48:43.000Z",
+        "title": "Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",
+        "link": "https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/",
+        "pubDate": "2026-12-27T18:10:59.000Z",
         "feedId": "lobsters"
       },
       {
@@ -170,21 +182,9 @@
         "feedId": "lobsters"
       },
       {
-        "title": "Glibc cbrt is not monotonic",
-        "link": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
-        "pubDate": "2026-12-26T15:02:29.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "ARMing Java: digging into an obscure hardware JVM",
-        "link": "https://fractalfir.github.io/generated_html/jazelle.html",
-        "pubDate": "2026-12-27T18:09:04.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Moonotype, a font that runs Lua",
-        "link": "https://moonotype.jross.dev/",
-        "pubDate": "2026-12-26T15:50:37.000Z",
+        "title": "Adventures in hipsterland: trying out JJ",
+        "link": "https://rmpr.xyz/Adventures-in-hipsterland-trying-out-JJ/",
+        "pubDate": "2026-12-27T13:48:43.000Z",
         "feedId": "lobsters"
       }
     ]
@@ -288,15 +288,27 @@
     "id": "axios",
     "items": [
       {
-        "title": "Scoop: Vance and Bessent told Iran direct talks needed \"to avoid escalation\"",
-        "link": "https://www.axios.com/2026/12/27/vance-bessent-iran-direct-talks",
-        "pubDate": "2026-12-27T19:37:11.000Z",
+        "title": "Exclusive: Trump warns chip bill could lead to World War III",
+        "link": "https://www.axios.com/2026/12/27/trump-china-taiwan-invasion",
+        "pubDate": "2026-12-27T21:52:33.000Z",
         "feedId": "axios"
       },
       {
-        "title": "Exclusive: White House warns chip bill makes Chinese attack on Taiwan \"inevitable\"",
-        "link": "https://www.axios.com/2026/12/27/trump-china-taiwan-invasion",
-        "pubDate": "2026-12-27T18:51:36.000Z",
+        "title": "Trump says he'll let chip export bill \"move forward\" but won't sign it",
+        "link": "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill",
+        "pubDate": "2026-12-27T21:49:17.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "Trump wants to stop Americans from sending money to Somalia",
+        "link": "https://www.axios.com/2026/12/27/trump-somalia-remittances-ban-terrorism",
+        "pubDate": "2026-12-27T20:35:09.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "Scoop: Vance and Bessent told Iran direct talks needed \"to avoid escalation\"",
+        "link": "https://www.axios.com/2026/12/27/vance-bessent-iran-direct-talks",
+        "pubDate": "2026-12-27T19:37:11.000Z",
         "feedId": "axios"
       },
       {
@@ -363,18 +375,6 @@
         "title": "Why sad Christmas songs make us feel good",
         "link": "https://www.axios.com/2026/12/25/sad-christmas-music-why-we-like",
         "pubDate": "2026-12-25T12:00:10.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Witkoff's secret Taliban talks uncovered missing American's fate",
-        "link": "https://www.axios.com/2026/12/24/witkoff-backchannel-taliban-pakistan-missing-american-habibi",
-        "pubDate": "2026-12-24T22:45:43.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "The Senate's new Instagram celebrities",
-        "link": "https://www.axios.com/2026/12/24/instagram-senate-talarico-el-sayed-tiktok",
-        "pubDate": "2026-12-24T10:45:06.000Z",
         "feedId": "axios"
       }
     ]
