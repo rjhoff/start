@@ -3,9 +3,39 @@
     "id": "hn",
     "items": [
       {
+        "title": "Debunking the cats vs. snakes response time myth",
+        "link": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/",
+        "pubDate": "2026-12-30T14:28:52.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
+        "link": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
+        "pubDate": "2026-12-30T13:37:33.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Show HN: Websites that closed for the holidays for security reasons",
+        "link": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+        "pubDate": "2026-12-30T10:37:45.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "A fast, formally verified, and trustworthy Wasm compiler",
+        "link": "https://arxiv.org/abs/2612.42643",
+        "pubDate": "2026-12-30T07:55:12.000Z",
+        "feedId": "hn"
+      },
+      {
         "title": "Beating Neural Nets with Code",
         "link": "https://trinkle23897.github.io/beating-neural-nets/",
         "pubDate": "2026-12-30T06:35:19.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Beating Super Mario Bros. In Under 1 Minute",
+        "link": "https://0fps.net/2026/12/30/finding-code-execution-in-world-1-2-of-super-mario-bros/",
+        "pubDate": "2026-12-30T05:06:33.000Z",
         "feedId": "hn"
       },
       {
@@ -15,27 +45,9 @@
         "feedId": "hn"
       },
       {
-        "title": "France's National Assembly website defaced",
-        "link": "https://www.assemblee-nationale.fr/",
-        "pubDate": "2026-12-30T04:01:11.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "ChatGPT is not your friend",
-        "link": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
-        "pubDate": "2026-12-30T01:09:28.000Z",
-        "feedId": "hn"
-      },
-      {
         "title": "Happy 17th Birthday to Krebsonsecurity.com",
         "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
         "pubDate": "2026-12-29T23:33:38.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Why is everyone making the same game?",
-        "link": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
-        "pubDate": "2026-12-29T22:09:08.000Z",
         "feedId": "hn"
       },
       {
@@ -57,12 +69,6 @@
         "feedId": "hn"
       },
       {
-        "title": "5.4M Solar Panels",
-        "link": "https://tech.marksblogg.com/american-solar-farms-v3.html",
-        "pubDate": "2026-12-29T20:13:52.000Z",
-        "feedId": "hn"
-      },
-      {
         "title": "A 26-year-old glibc bug that gives you root without a password",
         "link": "https://wakefield.co/research/glibc-local-privilege-escalation",
         "pubDate": "2026-12-29T20:01:30.000Z",
@@ -81,12 +87,6 @@
         "feedId": "hn"
       },
       {
-        "title": "TexFont: A font that typesets LaTeX",
-        "link": "https://theblazehen.github.io/texfont/",
-        "pubDate": "2026-12-29T17:13:12.000Z",
-        "feedId": "hn"
-      },
-      {
         "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
         "link": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
         "pubDate": "2026-12-29T17:06:32.000Z",
@@ -98,9 +98,21 @@
     "id": "lobsters",
     "items": [
       {
-        "title": "Why is everyone excited to be unemployed?",
-        "link": "https://foal.neocities.org/post/llm_programming",
-        "pubDate": "2026-12-29T10:21:24.000Z",
+        "title": "Banning ZeroVer and verifying SemVer | Gleam v1.20.0",
+        "link": "https://gleam.run/news/banning-zerover-and-verifying-semver/",
+        "pubDate": "2026-12-30T13:00:26.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "I'm Leaving GitHub, Personally",
+        "link": "https://matthewsanabria.com/posts/leaving-github-personally/",
+        "pubDate": "2026-12-30T01:32:46.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Upgrading SSH keys",
+        "link": "https://hugovk.dev/blog/2026/upgrading-ssh-keys/",
+        "pubDate": "2026-12-30T12:03:40.000Z",
         "feedId": "lobsters"
       },
       {
@@ -110,9 +122,39 @@
         "feedId": "lobsters"
       },
       {
+        "title": "Why I love Julia",
+        "link": "https://blog.ofdisorder.de/blogs/006.html",
+        "pubDate": "2026-12-30T08:26:57.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "The story of my reward check from Don Knuth",
+        "link": "https://mathstodon.xyz/@byorgey/117673139818437657",
+        "pubDate": "2026-12-30T10:58:40.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Why is everyone excited to be unemployed?",
+        "link": "https://foal.neocities.org/post/llm_programming",
+        "pubDate": "2026-12-29T10:21:24.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "String operations are evil (2025)",
+        "link": "https://boppreh.com/strings",
+        "pubDate": "2026-12-30T03:20:37.000Z",
+        "feedId": "lobsters"
+      },
+      {
         "title": "The next wave of software innovation will come from removing layers",
         "link": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
         "pubDate": "2026-12-29T15:20:08.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "niri v26.12 released",
+        "link": "https://mastodon.online/@YaLTeR/117870110467920545",
+        "pubDate": "2026-12-29T17:00:23.000Z",
         "feedId": "lobsters"
       },
       {
@@ -122,9 +164,9 @@
         "feedId": "lobsters"
       },
       {
-        "title": "niri v26.12 released",
-        "link": "https://mastodon.online/@YaLTeR/117870110467920545",
-        "pubDate": "2026-12-29T17:00:23.000Z",
+        "title": "Troomi Wireless: \"Military-Grade Security\" for Kids, Zero-Grade Security in Practice",
+        "link": "https://pentester.ca/blog/troomi",
+        "pubDate": "2026-12-30T06:40:17.000Z",
         "feedId": "lobsters"
       },
       {
@@ -140,51 +182,9 @@
         "feedId": "lobsters"
       },
       {
-        "title": "I'm Leaving GitHub, Personally",
-        "link": "https://matthewsanabria.com/posts/leaving-github-personally/",
-        "pubDate": "2026-12-30T01:32:46.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "oss-security - CVE-2026-157840 \"ConfusedTCP\": Linux remote kernel memory corruption on default configuration from v3.6 (2012-09-30) to v7.4",
-        "link": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
-        "pubDate": "2026-12-29T22:02:02.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Unauthorized exfiltration from a testing environment",
-        "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-        "pubDate": "2026-12-29T15:03:43.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Why you can't just run a newer OS on your phone (or: Device trees considered harmful)",
-        "link": "https://sporks.space/2026/12/28/why-you-cant-just-run-a-newer-os-on-your-phone-or-device-trees-considered-harmful/",
-        "pubDate": "2026-12-28T17:51:01.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "How Quake 3 changed my life",
-        "link": "https://microfox.dev/blog/12-09-btx",
-        "pubDate": "2026-12-29T16:55:25.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "String operations are evil (2025)",
-        "link": "https://boppreh.com/strings",
-        "pubDate": "2026-12-30T03:20:37.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "BeanDeck: a Z80 SBC \"cyber deck\"",
-        "link": "https://painfuldiodes.wordpress.com/2026/01/22/beandeck-z80-cyberdeck/",
-        "pubDate": "2026-12-29T21:27:00.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "File descriptors with strings attached",
-        "link": "https://lwn.net/SubscriberLink/1114754/fc455c25ce466a37/",
-        "pubDate": "2026-12-30T02:08:21.000Z",
+        "title": "Kol-Ot: an OpenType font that adds spoken Hebrew vowels offline",
+        "link": "https://kol-ot.org/en/",
+        "pubDate": "2026-12-30T12:10:24.000Z",
         "feedId": "lobsters"
       }
     ]
@@ -192,6 +192,18 @@
   "arstechnica": {
     "id": "arstechnica",
     "items": [
+      {
+        "title": "Customers paid the price for smart gadget companies’ growing pains in 2026",
+        "link": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
+        "pubDate": "2026-12-30T13:00:27.000Z",
+        "feedId": "arstechnica"
+      },
+      {
+        "title": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
+        "link": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
+        "pubDate": "2026-12-30T12:00:04.000Z",
+        "feedId": "arstechnica"
+      },
       {
         "title": "Politics overrules personal experience: partisanship and antidepressants",
         "link": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
@@ -269,24 +281,48 @@
         "link": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
         "pubDate": "2026-12-24T18:44:38.000Z",
         "feedId": "arstechnica"
-      },
-      {
-        "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
-        "link": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
-        "pubDate": "2026-12-24T15:00:23.000Z",
-        "feedId": "arstechnica"
-      },
-      {
-        "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
-        "link": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
-        "pubDate": "2026-12-24T13:00:41.000Z",
-        "feedId": "arstechnica"
       }
     ]
   },
   "axios": {
     "id": "axios",
     "items": [
+      {
+        "title": "Trump and Putin discuss final steps of fragile holiday truce",
+        "link": "https://www.axios.com/2026/12/30/trump-putin-prisoner-exchange-ceasefire",
+        "pubDate": "2026-12-30T15:16:36.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "Snap joins Meta in striking historic social media settlement over child safety",
+        "link": "https://www.axios.com/2026/12/30/snap-meta-social-media-settlement",
+        "pubDate": "2026-12-30T14:17:40.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "AI models are teaching themselves to drive real cars",
+        "link": "https://www.axios.com/2026/12/30/ai-language-models-drive-car-test",
+        "pubDate": "2026-12-30T10:20:05.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "Medicare for All faces an uncertain 2028 fate among Democrats",
+        "link": "https://www.axios.com/2026/12/30/medicare-for-all-democrats-2028-presidential-primary",
+        "pubDate": "2026-12-30T10:15:06.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "The 2026 IPO market was top-heavy",
+        "link": "https://www.axios.com/2026/12/30/ipo-market-spacex-anthropic-openai",
+        "pubDate": "2026-12-30T10:10:07.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "The stories that captured America's attention in 2026",
+        "link": "https://www.axios.com/2026/12/30/google-trends-2026-iran-world-cup-trump-ai",
+        "pubDate": "2026-12-30T10:00:06.000Z",
+        "feedId": "axios"
+      },
       {
         "title": "Claude users are canceling in fury over Anthropic's hidden tracking tool",
         "link": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool",
@@ -340,48 +376,24 @@
         "link": "https://www.axios.com/2026/12/29/stocks-5-key-questions-2027",
         "pubDate": "2026-12-29T10:10:08.000Z",
         "feedId": "axios"
-      },
-      {
-        "title": "Inside Democrats' game plan to fight Trump on Cuba",
-        "link": "https://www.axios.com/2026/12/28/cuba-democrats-trump-war-powers-congress-jeffries",
-        "pubDate": "2026-12-28T23:46:23.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Why Cuban Americans are celebrating Trump's Cuba strike",
-        "link": "https://www.axios.com/local/miami/2026/12/28/why-cuban-americans-in-miami-are-celebrating-trump-strike-cuba",
-        "pubDate": "2026-12-28T21:21:47.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Trump's Cuba strikes draw Republican cheers and rebukes",
-        "link": "https://www.axios.com/2026/12/28/trump-cuba-strikes-congress-reactions",
-        "pubDate": "2026-12-28T18:43:24.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Trump is talking about Cuba like he talked about Iran",
-        "link": "https://www.axios.com/2026/12/28/trump-cuba-strikes-iran-war-rhetoric",
-        "pubDate": "2026-12-28T18:02:59.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Energy analysts are skeptical of White House claims that Cuba posed risks to U.S. energy",
-        "link": "https://www.axios.com/2026/12/28/trump-cuba-strikes-us-energy-threat",
-        "pubDate": "2026-12-28T17:53:58.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "China, Russia condemn U.S. strikes on Cuba, pledge support for Havana",
-        "link": "https://www.axios.com/2026/12/28/china-russia-cuba-us-strikes",
-        "pubDate": "2026-12-28T17:38:20.000Z",
-        "feedId": "axios"
       }
     ]
   },
   "longreads": {
     "id": "longreads",
     "items": [
+      {
+        "title": "Doulas at the Threshold",
+        "link": "https://longreads.com/2026/12/30/doulas-birth-pregnancy/",
+        "pubDate": "2026-12-30T14:00:00.000Z",
+        "feedId": "longreads"
+      },
+      {
+        "title": "You’ve Called Us a Broken and Wasted Generation. Here’s My Response.",
+        "link": "https://longreads.com/2026/12/30/generation-z-identified-patient/",
+        "pubDate": "2026-12-30T12:00:00.000Z",
+        "feedId": "longreads"
+      },
       {
         "title": "The Secrets of Dragon Inn",
         "link": "https://longreads.com/2026/12/29/victoria-chang-chinese-restaurant-immigration-family/",
@@ -458,18 +470,6 @@
         "title": "Seeing the Lord God Bird",
         "link": "https://longreads.com/2026/12/23/lord-god-bird-oxford-american/",
         "pubDate": "2026-12-23T14:00:00.000Z",
-        "feedId": "longreads"
-      },
-      {
-        "title": "I Went to Ireland in Search of My Roots—and Kept Thinking About Home",
-        "link": "https://longreads.com/2026/12/23/ireland-canada-ancestry/",
-        "pubDate": "2026-12-23T12:00:00.000Z",
-        "feedId": "longreads"
-      },
-      {
-        "title": "Area Man Buys Paper",
-        "link": "https://longreads.com/2026/12/22/area-man-buys-paper/",
-        "pubDate": "2026-12-22T17:50:32.000Z",
         "feedId": "longreads"
       }
     ]
