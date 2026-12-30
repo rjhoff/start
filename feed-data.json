@@ -1,8 +1,98 @@
 {
   "hn": {
     "id": "hn",
-    "error": "The operation was aborted due to timeout",
-    "items": []
+    "items": [
+      {
+        "title": "Beating Neural Nets with Code",
+        "link": "https://trinkle23897.github.io/beating-neural-nets/",
+        "pubDate": "2026-12-30T06:35:19.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+        "link": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+        "pubDate": "2026-12-30T04:39:27.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "France's National Assembly website defaced",
+        "link": "https://www.assemblee-nationale.fr/",
+        "pubDate": "2026-12-30T04:01:11.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "ChatGPT is not your friend",
+        "link": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+        "pubDate": "2026-12-30T01:09:28.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Happy 17th Birthday to Krebsonsecurity.com",
+        "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+        "pubDate": "2026-12-29T23:33:38.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Why is everyone making the same game?",
+        "link": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+        "pubDate": "2026-12-29T22:09:08.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "String operations are evil",
+        "link": "https://boppreh.com/strings",
+        "pubDate": "2026-12-29T21:29:12.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Ask HN: Best short but information dense books?",
+        "link": "https://news.ycombinator.com/item?id=51109767",
+        "pubDate": "2026-12-29T20:50:58.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+        "link": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+        "pubDate": "2026-12-29T20:17:47.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "5.4M Solar Panels",
+        "link": "https://tech.marksblogg.com/american-solar-farms-v3.html",
+        "pubDate": "2026-12-29T20:13:52.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "A 26-year-old glibc bug that gives you root without a password",
+        "link": "https://wakefield.co/research/glibc-local-privilege-escalation",
+        "pubDate": "2026-12-29T20:01:30.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "We have forgotten that privacy is a means, not a goal [video]",
+        "link": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
+        "pubDate": "2026-12-29T19:14:09.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Troomi: “Military-grade security” for kids, zero-grade security in practice",
+        "link": "https://pentester.ca/blog/troomi",
+        "pubDate": "2026-12-29T19:11:52.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "TexFont: A font that typesets LaTeX",
+        "link": "https://theblazehen.github.io/texfont/",
+        "pubDate": "2026-12-29T17:13:12.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+        "link": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+        "pubDate": "2026-12-29T17:06:32.000Z",
+        "feedId": "hn"
+      }
+    ]
   },
   "lobsters": {
     "id": "lobsters",
@@ -14,15 +104,21 @@
         "feedId": "lobsters"
       },
       {
-        "title": "Linux man-pages are no longer maintained due to lack of funding",
-        "link": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan/",
-        "pubDate": "2026-12-29T01:08:58.000Z",
+        "title": "glibc local privilege escalation bug",
+        "link": "https://wakefield.co/research/glibc-local-privilege-escalation",
+        "pubDate": "2026-12-29T20:41:35.000Z",
         "feedId": "lobsters"
       },
       {
         "title": "The next wave of software innovation will come from removing layers",
         "link": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
         "pubDate": "2026-12-29T15:20:08.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Linux man-pages are no longer maintained due to lack of funding",
+        "link": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan/",
+        "pubDate": "2026-12-29T01:08:58.000Z",
         "feedId": "lobsters"
       },
       {
@@ -44,6 +140,18 @@
         "feedId": "lobsters"
       },
       {
+        "title": "I'm Leaving GitHub, Personally",
+        "link": "https://matthewsanabria.com/posts/leaving-github-personally/",
+        "pubDate": "2026-12-30T01:32:46.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "oss-security - CVE-2026-157840 \"ConfusedTCP\": Linux remote kernel memory corruption on default configuration from v3.6 (2012-09-30) to v7.4",
+        "link": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+        "pubDate": "2026-12-29T22:02:02.000Z",
+        "feedId": "lobsters"
+      },
+      {
         "title": "Unauthorized exfiltration from a testing environment",
         "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
         "pubDate": "2026-12-29T15:03:43.000Z",
@@ -56,45 +164,27 @@
         "feedId": "lobsters"
       },
       {
-        "title": "glibc local privilege escalation bug",
-        "link": "https://wakefield.co/research/glibc-local-privilege-escalation",
-        "pubDate": "2026-12-29T20:41:35.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Insecure RSA Keys in China's Passport-issuing certificates",
-        "link": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
-        "pubDate": "2026-12-28T11:08:43.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "HTML Cheat Sheet",
-        "link": "https://syntaxsimplified.com/cheatsheet/HTML/hypertext_markup_language.html",
-        "pubDate": "2026-12-29T05:58:05.000Z",
-        "feedId": "lobsters"
-      },
-      {
         "title": "How Quake 3 changed my life",
         "link": "https://microfox.dev/blog/12-09-btx",
         "pubDate": "2026-12-29T16:55:25.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "oss-security - CVE-2026-157840 \"ConfusedTCP\": Linux remote kernel memory corruption on default configuration from v3.6 (2012-09-30) to v7.4",
-        "link": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
-        "pubDate": "2026-12-29T22:02:02.000Z",
+        "title": "String operations are evil (2025)",
+        "link": "https://boppreh.com/strings",
+        "pubDate": "2026-12-30T03:20:37.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "The recovery of the Morris Worm's original source code, after 38 years",
-        "link": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
-        "pubDate": "2026-12-29T02:54:04.000Z",
+        "title": "BeanDeck: a Z80 SBC \"cyber deck\"",
+        "link": "https://painfuldiodes.wordpress.com/2026/01/22/beandeck-z80-cyberdeck/",
+        "pubDate": "2026-12-29T21:27:00.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "Tips for git e-mail patch workflows in meli",
-        "link": "https://meli-email.org/posts/2026-12-28-Patch-workflow.html",
-        "pubDate": "2026-12-29T08:43:37.000Z",
+        "title": "File descriptors with strings attached",
+        "link": "https://lwn.net/SubscriberLink/1114754/fc455c25ce466a37/",
+        "pubDate": "2026-12-30T02:08:21.000Z",
         "feedId": "lobsters"
       }
     ]
@@ -198,6 +288,12 @@
     "id": "axios",
     "items": [
       {
+        "title": "Claude users are canceling in fury over Anthropic's hidden tracking tool",
+        "link": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool",
+        "pubDate": "2026-12-30T02:28:17.000Z",
+        "feedId": "axios"
+      },
+      {
         "title": "White House: US prepared to \"destroy\" space threats",
         "link": "https://www.axios.com/2026/12/29/white-house-space-national-security-strategy",
         "pubDate": "2026-12-29T22:45:45.000Z",
@@ -243,12 +339,6 @@
         "title": "Five key questions the market faces in 2027",
         "link": "https://www.axios.com/2026/12/29/stocks-5-key-questions-2027",
         "pubDate": "2026-12-29T10:10:08.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Claude users are canceling in fury over Anthropic's hidden tracking tool",
-        "link": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool",
-        "pubDate": "2026-12-29T10:10:07.000Z",
         "feedId": "axios"
       },
       {
