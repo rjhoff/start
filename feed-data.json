@@ -1,112 +1,22 @@
 {
   "hn": {
     "id": "hn",
-    "items": [
-      {
-        "title": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
-        "link": "https://github.com/kpdyer/dualcoll",
-        "pubDate": "2026-12-29T17:38:47.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Europe's Electricity, Live",
-        "link": "https://380kv.eu/",
-        "pubDate": "2026-12-29T16:56:17.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "TSMC is looking to raise prices by 5% to 10% next year",
-        "link": "https://www.neowin.net/news/tsmcs-reported-2027-price-hike-could-make-your-next-pc-or-phone-cost-more/",
-        "pubDate": "2026-12-29T16:49:53.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
-        "link": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
-        "pubDate": "2026-12-29T16:35:56.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Building language models from scratch [video]",
-        "link": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
-        "pubDate": "2026-12-29T16:30:26.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "F/OSS Comics #18: The Birth of 386BSD",
-        "link": "https://fosscomics.com/posts/18.%20The%20Birth%20of%20386BSD/",
-        "pubDate": "2026-12-29T16:15:51.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-        "link": "https://github.com/simeronAI/marlin",
-        "pubDate": "2026-12-29T15:45:09.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Be careful, you cannot trust vibe coded projects even if they are open source",
-        "link": "https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html",
-        "pubDate": "2026-12-29T15:20:13.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
-        "link": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
-        "pubDate": "2026-12-29T15:18:47.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
-        "link": "https://kantiai.com/",
-        "pubDate": "2026-12-29T14:34:56.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "1700 rave tapes uploaded to the Internet Archive",
-        "link": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
-        "pubDate": "2026-12-29T14:34:50.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
-        "link": "https://twitter.com/dennisivy11/status/2137618379943084101",
-        "pubDate": "2026-12-29T14:26:54.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
-        "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-        "pubDate": "2026-12-29T14:16:35.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
-        "link": "https://github.com/constantterm/gln",
-        "pubDate": "2026-12-29T11:58:22.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-        "link": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
-        "pubDate": "2026-12-29T11:37:46.000Z",
-        "feedId": "hn"
-      }
-    ]
+    "error": "The operation was aborted due to timeout",
+    "items": []
   },
   "lobsters": {
     "id": "lobsters",
     "items": [
       {
-        "title": "Linux man-pages are no longer maintained due to lack of funding",
-        "link": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan/",
-        "pubDate": "2026-12-29T01:08:58.000Z",
-        "feedId": "lobsters"
-      },
-      {
         "title": "Why is everyone excited to be unemployed?",
         "link": "https://foal.neocities.org/post/llm_programming",
         "pubDate": "2026-12-29T10:21:24.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Linux man-pages are no longer maintained due to lack of funding",
+        "link": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan/",
+        "pubDate": "2026-12-29T01:08:58.000Z",
         "feedId": "lobsters"
       },
       {
@@ -116,9 +26,39 @@
         "feedId": "lobsters"
       },
       {
+        "title": "niri v26.12 released",
+        "link": "https://mastodon.online/@YaLTeR/117870110467920545",
+        "pubDate": "2026-12-29T17:00:23.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Building a statically typed shell",
+        "link": "https://crowdhailer.me/2026-12-29/statically-typed-shell/",
+        "pubDate": "2026-12-29T13:14:05.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Nice Plaintext Formats",
+        "link": "https://aartaka.me/plaintext-formats.html",
+        "pubDate": "2026-12-29T17:08:16.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Unauthorized exfiltration from a testing environment",
+        "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+        "pubDate": "2026-12-29T15:03:43.000Z",
+        "feedId": "lobsters"
+      },
+      {
         "title": "Why you can't just run a newer OS on your phone (or: Device trees considered harmful)",
         "link": "https://sporks.space/2026/12/28/why-you-cant-just-run-a-newer-os-on-your-phone-or-device-trees-considered-harmful/",
         "pubDate": "2026-12-28T17:51:01.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "glibc local privilege escalation bug",
+        "link": "https://wakefield.co/research/glibc-local-privilege-escalation",
+        "pubDate": "2026-12-29T20:41:35.000Z",
         "feedId": "lobsters"
       },
       {
@@ -134,9 +74,15 @@
         "feedId": "lobsters"
       },
       {
-        "title": "Building a statically typed shell",
-        "link": "https://crowdhailer.me/2026-12-29/statically-typed-shell/",
-        "pubDate": "2026-12-29T13:14:05.000Z",
+        "title": "How Quake 3 changed my life",
+        "link": "https://microfox.dev/blog/12-09-btx",
+        "pubDate": "2026-12-29T16:55:25.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "oss-security - CVE-2026-157840 \"ConfusedTCP\": Linux remote kernel memory corruption on default configuration from v3.6 (2012-09-30) to v7.4",
+        "link": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+        "pubDate": "2026-12-29T22:02:02.000Z",
         "feedId": "lobsters"
       },
       {
@@ -146,45 +92,9 @@
         "feedId": "lobsters"
       },
       {
-        "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
-        "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-        "pubDate": "2026-12-29T15:03:43.000Z",
-        "feedId": "lobsters"
-      },
-      {
         "title": "Tips for git e-mail patch workflows in meli",
         "link": "https://meli-email.org/posts/2026-12-28-Patch-workflow.html",
         "pubDate": "2026-12-29T08:43:37.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "deployhut: Deploy configs for sourcehut pages",
-        "link": "https://deployhut.site/",
-        "pubDate": "2026-12-29T13:33:45.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Nice Plaintext Formats",
-        "link": "https://aartaka.me/plaintext-formats.html",
-        "pubDate": "2026-12-29T17:08:16.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Lite XL compiled into WebAssembly",
-        "link": "https://lite-xl.com/playground/",
-        "pubDate": "2026-12-29T10:44:57.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "youre telling me a QR coded this?",
-        "link": "https://media.ccc.de/v/40c3-2813-youre-telling-me-a-qr-coded-this",
-        "pubDate": "2026-12-28T13:42:12.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Using Merkle trees as a final line of defense (and a challenge!)",
-        "link": "https://blog.magnolia-ca.eu/signer/",
-        "pubDate": "2026-12-29T02:09:25.000Z",
         "feedId": "lobsters"
       }
     ]
@@ -192,6 +102,12 @@
   "arstechnica": {
     "id": "arstechnica",
     "items": [
+      {
+        "title": "Politics overrules personal experience: partisanship and antidepressants",
+        "link": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
+        "pubDate": "2026-12-29T20:41:40.000Z",
+        "feedId": "arstechnica"
+      },
       {
         "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
         "link": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
@@ -275,12 +191,6 @@
         "link": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
         "pubDate": "2026-12-24T13:00:41.000Z",
         "feedId": "arstechnica"
-      },
-      {
-        "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
-        "link": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
-        "pubDate": "2026-12-24T12:00:10.000Z",
-        "feedId": "arstechnica"
       }
     ]
   },
@@ -288,15 +198,27 @@
     "id": "axios",
     "items": [
       {
-        "title": "Amodei, Altman, Musk and Zuckerberg to testify to Congress at a Feb. 9 hearing on AI",
-        "link": "https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing",
-        "pubDate": "2026-12-29T15:57:08.000Z",
+        "title": "White House: US prepared to \"destroy\" space threats",
+        "link": "https://www.axios.com/2026/12/29/white-house-space-national-security-strategy",
+        "pubDate": "2026-12-29T22:45:45.000Z",
         "feedId": "axios"
       },
       {
         "title": "Scoop: Vance meets Israeli security chief as Trump weighs next move in Iran",
         "link": "https://www.axios.com/2026/12/29/vance-iran-war-meeting-israel",
-        "pubDate": "2026-12-29T15:49:20.000Z",
+        "pubDate": "2026-12-29T22:23:55.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "U.S. allies and foes unite at UN against Trump's Cuba strikes",
+        "link": "https://www.axios.com/2026/12/29/trump-cuba-strikes-un-security-council-mike-waltz",
+        "pubDate": "2026-12-29T19:30:26.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "Amodei, Altman, Musk and Zuckerberg to testify to Congress at a Feb. 9 hearing on AI",
+        "link": "https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing",
+        "pubDate": "2026-12-29T15:57:08.000Z",
         "feedId": "axios"
       },
       {
@@ -363,18 +285,6 @@
         "title": "China, Russia condemn U.S. strikes on Cuba, pledge support for Havana",
         "link": "https://www.axios.com/2026/12/28/china-russia-cuba-us-strikes",
         "pubDate": "2026-12-28T17:38:20.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Trump, lawmakers clash over Cuba strike notifications",
-        "link": "https://www.axios.com/2026/12/28/trump-cuba-congress-war-powers",
-        "pubDate": "2026-12-28T17:23:36.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Exclusive: Hate crimes jump in multiple categories in 2026",
-        "link": "https://www.axios.com/2026/12/28/muslim-lds-sikh-hate-crimes-2026",
-        "pubDate": "2026-12-28T16:25:20.000Z",
         "feedId": "axios"
       }
     ]
