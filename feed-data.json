@@ -3,19 +3,61 @@
     "id": "hn",
     "items": [
       {
+        "title": "ARTEX attacks and how to stop them",
+        "link": "https://stopartex.com/ttps",
+        "pubDate": "2026-12-31T09:42:04.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Claude Sift Beacon Evidence",
+        "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+        "pubDate": "2026-12-31T08:50:46.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "California outlaws free AI tools that won't tag your pictures",
+        "link": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+        "pubDate": "2026-12-31T08:00:01.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
+        "link": "https://github.com/sunmodza/picgrep",
+        "pubDate": "2026-12-31T07:55:34.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+        "link": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+        "pubDate": "2026-12-31T07:49:12.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Local privilege escalation in touchpad driver old Asus laptops",
+        "link": "https://www.cve.org/CVERecord?id=CVE-2026-137719",
+        "pubDate": "2026-12-31T07:40:24.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "The Global Impact of El Niño, as Shown in NASA Imagery",
+        "link": "https://e360.yale.edu/digest/nasa-satellite-images-2026",
+        "pubDate": "2026-12-31T07:40:04.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "WhatsApp's metadata collection undermines end-to-end encryption",
+        "link": "https://symbolic.software/blog/2026-12-30-whatsapp/",
+        "pubDate": "2026-12-31T06:05:35.000Z",
+        "feedId": "hn"
+      },
+      {
         "title": "Computer, Please",
         "link": "https://computerplease.dev/",
         "pubDate": "2026-12-31T01:19:32.000Z",
         "feedId": "hn"
       },
       {
-        "title": "How to install Anubis on SteamOS",
-        "link": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
-        "pubDate": "2026-12-30T23:00:52.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "NIST – Cryptographic Algorithm Transitions",
+        "title": "Cryptographic Algorithm Transitions",
         "link": "https://csrc.nist.gov/projects/crypto-transitions",
         "pubDate": "2026-12-30T22:47:32.000Z",
         "feedId": "hn"
@@ -27,31 +69,13 @@
         "feedId": "hn"
       },
       {
-        "title": "When models prefer what humans strongly reject: Revision in open-ended domains",
-        "link": "https://arxiv.org/abs/2612.40127",
-        "pubDate": "2026-12-30T22:34:47.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
-        "link": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
-        "pubDate": "2026-12-30T22:10:02.000Z",
-        "feedId": "hn"
-      },
-      {
         "title": "BBB(3, 3) > 10 ↑↑↑ 3",
         "link": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
         "pubDate": "2026-12-30T22:09:49.000Z",
         "feedId": "hn"
       },
       {
-        "title": "Cryptography's Main-Character-Syndrome Problem",
-        "link": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
-        "pubDate": "2026-12-30T21:55:29.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "RSS is the best social media network/platform/protocol, here's why",
+        "title": "RSS is the modern web at a more sensible pace",
         "link": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
         "pubDate": "2026-12-30T20:12:23.000Z",
         "feedId": "hn"
@@ -63,33 +87,9 @@
         "feedId": "hn"
       },
       {
-        "title": "Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean",
-        "link": "https://massr.net/maths/two-synthetic-rh/",
-        "pubDate": "2026-12-30T19:38:51.000Z",
-        "feedId": "hn"
-      },
-      {
         "title": "Card skimmer hiding inside an icon as an invisible 1px image",
         "link": "https://twitter.com/Scott_Helme/status/2138230239595503641",
         "pubDate": "2026-12-30T18:58:40.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Safety recall: Oru woodstove temperature monitors",
-        "link": "https://www.getoru.com/recall#refund",
-        "pubDate": "2026-12-30T18:06:46.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Down the USB-C rabbit hole",
-        "link": "https://chuck.is/usb-c/",
-        "pubDate": "2026-12-30T17:21:28.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Ladybird is now available for Windows",
-        "link": "https://ladybird.org/posts/windows-alpha/",
-        "pubDate": "2026-12-30T16:50:14.000Z",
         "feedId": "hn"
       }
     ]
@@ -98,15 +98,15 @@
     "id": "lobsters",
     "items": [
       {
-        "title": "Banning ZeroVer and verifying SemVer | Gleam v1.20.0",
-        "link": "https://gleam.run/news/banning-zerover-and-verifying-semver/",
-        "pubDate": "2026-12-30T13:00:26.000Z",
+        "title": "I just stole $960 from the lemmy.1095.me spambots",
+        "link": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
+        "pubDate": "2026-12-31T00:07:36.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "Upgrading SSH keys",
-        "link": "https://hugovk.dev/blog/2026/upgrading-ssh-keys/",
-        "pubDate": "2026-12-30T12:03:40.000Z",
+        "title": "Banning ZeroVer and verifying SemVer | Gleam v1.20.0",
+        "link": "https://gleam.run/news/banning-zerover-and-verifying-semver/",
+        "pubDate": "2026-12-30T13:00:26.000Z",
         "feedId": "lobsters"
       },
       {
@@ -116,9 +116,33 @@
         "feedId": "lobsters"
       },
       {
+        "title": "Please Do Not Install Code Generated By LLMs Into GNU Packages",
+        "link": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
+        "pubDate": "2026-12-31T07:19:44.000Z",
+        "feedId": "lobsters"
+      },
+      {
         "title": "Drawing 2D SDFs as if they were vector shapes",
         "link": "https://hugodaniel.com/posts/drawing-2d-sdfs-as-if-they-were-vector-shapes/",
         "pubDate": "2026-12-30T22:52:05.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Upgrading SSH keys",
+        "link": "https://hugovk.dev/blog/2026/upgrading-ssh-keys/",
+        "pubDate": "2026-12-30T12:03:40.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Introduction to Hyperdimensional Computing with Gistish",
+        "link": "https://alexalejandre.com/programming/lisp/gistish-intro/",
+        "pubDate": "2026-12-31T02:27:41.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Cryptographic Algorithm Transitions",
+        "link": "https://csrc.nist.gov/projects/crypto-transitions",
+        "pubDate": "2026-12-31T00:47:14.000Z",
         "feedId": "lobsters"
       },
       {
@@ -128,15 +152,27 @@
         "feedId": "lobsters"
       },
       {
-        "title": "I just stole $960 from the lemmy.1095.me spambots",
-        "link": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
-        "pubDate": "2026-12-31T00:07:36.000Z",
-        "feedId": "lobsters"
-      },
-      {
         "title": "Why I love Julia",
         "link": "https://blog.ofdisorder.de/blogs/006.html",
         "pubDate": "2026-12-30T08:26:57.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Lobsters Interview with Doug Moen",
+        "link": "https://alexalejandre.com/interviews/doug-moen/",
+        "pubDate": "2026-12-31T10:02:48.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Multistep Machines",
+        "link": "https://blog.cofree.coffee/2026-12-30-multistep-machines/",
+        "pubDate": "2026-12-31T03:00:43.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "What's under VLC's Santa Hat?",
+        "link": "https://priyavr.at/blog/vlc-santa-hat/",
+        "pubDate": "2026-12-31T01:31:20.000Z",
         "feedId": "lobsters"
       },
       {
@@ -146,45 +182,9 @@
         "feedId": "lobsters"
       },
       {
-        "title": "I'm Leaving GitHub, Personally",
-        "link": "https://matthewsanabria.com/posts/leaving-github-personally/",
-        "pubDate": "2026-12-30T01:32:46.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Break or die",
-        "link": "https://fzakaria.com/2026/12/30/break-or-die",
-        "pubDate": "2026-12-30T20:01:03.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Fonts can do WHAT?",
-        "link": "https://techiavellian.com/fonts-can-do-what/",
-        "pubDate": "2026-12-30T17:38:27.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "glibc local privilege escalation bug",
-        "link": "https://wakefield.co/research/glibc-local-privilege-escalation",
-        "pubDate": "2026-12-29T20:41:35.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Troomi Wireless: \"Military-Grade Security\" for Kids, Zero-Grade Security in Practice",
-        "link": "https://pentester.ca/blog/troomi",
-        "pubDate": "2026-12-30T06:40:17.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "London meetup - 24th Jan 2027",
-        "link": "https://lobste.rs/s/nsavgg/london_meetup_24th_jan_2027",
-        "pubDate": "2026-12-30T14:19:12.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "32 of the top 100 Clojure projects have licensing or provenance gaps",
-        "link": "https://tomekw.com/clojure-licensing-gaps/",
-        "pubDate": "2026-12-30T15:06:20.000Z",
+        "title": "permacomputing 101 (2025)",
+        "link": "https://100r.co/site/permacomputing_101.html",
+        "pubDate": "2026-12-31T07:19:40.000Z",
         "feedId": "lobsters"
       }
     ]
@@ -288,9 +288,9 @@
     "id": "axios",
     "items": [
       {
-        "title": "Trump convenes Iran meeting as he considers fresh strikes",
+        "title": "Trump meets with national security team to weigh fresh strikes on Iran",
         "link": "https://www.axios.com/2026/12/30/trump-iran-meeting-national-security-team",
-        "pubDate": "2026-12-30T21:13:14.000Z",
+        "pubDate": "2026-12-31T03:11:43.000Z",
         "feedId": "axios"
       },
       {
