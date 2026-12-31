@@ -3,9 +3,51 @@
     "id": "hn",
     "items": [
       {
-        "title": "Nobody asked for this AI future",
-        "link": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
-        "pubDate": "2026-12-30T20:14:05.000Z",
+        "title": "Computer, Please",
+        "link": "https://computerplease.dev/",
+        "pubDate": "2026-12-31T01:19:32.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "How to install Anubis on SteamOS",
+        "link": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
+        "pubDate": "2026-12-30T23:00:52.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "NIST – Cryptographic Algorithm Transitions",
+        "link": "https://csrc.nist.gov/projects/crypto-transitions",
+        "pubDate": "2026-12-30T22:47:32.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Running Windows NT on a PlayStation 2",
+        "link": "https://rgsilva.com/blog/ps2-nt/",
+        "pubDate": "2026-12-30T22:37:27.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "When models prefer what humans strongly reject: Revision in open-ended domains",
+        "link": "https://arxiv.org/abs/2612.40127",
+        "pubDate": "2026-12-30T22:34:47.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+        "link": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+        "pubDate": "2026-12-30T22:10:02.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "BBB(3, 3) > 10 ↑↑↑ 3",
+        "link": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+        "pubDate": "2026-12-30T22:09:49.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Cryptography's Main-Character-Syndrome Problem",
+        "link": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
+        "pubDate": "2026-12-30T21:55:29.000Z",
         "feedId": "hn"
       },
       {
@@ -27,45 +69,15 @@
         "feedId": "hn"
       },
       {
-        "title": "Past Imperfect: The art of telling the full story",
-        "link": "https://yalereview.org/article/yiyun-li-past-imperfect",
-        "pubDate": "2026-12-30T19:22:42.000Z",
+        "title": "Card skimmer hiding inside an icon as an invisible 1px image",
+        "link": "https://twitter.com/Scott_Helme/status/2138230239595503641",
+        "pubDate": "2026-12-30T18:58:40.000Z",
         "feedId": "hn"
       },
       {
-        "title": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
-        "link": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
-        "pubDate": "2026-12-30T19:16:35.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "My Dinner with Rasputin (1924)",
-        "link": "https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/",
-        "pubDate": "2026-12-30T19:16:23.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "SpaceX used Anthropic AI to train Grok",
-        "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-        "pubDate": "2026-12-30T18:09:34.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "All Oru woodburning stove monitors recalled",
+        "title": "Safety recall: Oru woodstove temperature monitors",
         "link": "https://www.getoru.com/recall#refund",
         "pubDate": "2026-12-30T18:06:46.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "IBM ends U.S. visa sponsorship for most positions in its consulting division",
-        "link": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
-        "pubDate": "2026-12-30T17:52:33.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Withings' reverses banning GrapheneOS after pressure",
-        "link": "https://support.withings.com/hc/en-us/community/posts/54581480694033",
-        "pubDate": "2026-12-30T17:30:17.000Z",
         "feedId": "hn"
       },
       {
@@ -78,18 +90,6 @@
         "title": "Ladybird is now available for Windows",
         "link": "https://ladybird.org/posts/windows-alpha/",
         "pubDate": "2026-12-30T16:50:14.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "How LLMs work, an intuitive and visual guide",
-        "link": "https://www.jonathanlhuang.com/llms/",
-        "pubDate": "2026-12-30T16:38:29.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Shrooms.md – recreational drugs for your agent",
-        "link": "https://github.com/xraymemory/shrooms.md",
-        "pubDate": "2026-12-30T16:34:35.000Z",
         "feedId": "hn"
       }
     ]
@@ -110,9 +110,27 @@
         "feedId": "lobsters"
       },
       {
+        "title": "How to install Anubis on SteamOS",
+        "link": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
+        "pubDate": "2026-12-30T23:09:34.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Drawing 2D SDFs as if they were vector shapes",
+        "link": "https://hugodaniel.com/posts/drawing-2d-sdfs-as-if-they-were-vector-shapes/",
+        "pubDate": "2026-12-30T22:52:05.000Z",
+        "feedId": "lobsters"
+      },
+      {
         "title": "The story of my reward check from Don Knuth",
         "link": "https://mathstodon.xyz/@byorgey/117673139818437657",
         "pubDate": "2026-12-30T10:58:40.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "I just stole $960 from the lemmy.1095.me spambots",
+        "link": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
+        "pubDate": "2026-12-31T00:07:36.000Z",
         "feedId": "lobsters"
       },
       {
@@ -134,39 +152,9 @@
         "feedId": "lobsters"
       },
       {
-        "title": "glibc local privilege escalation bug",
-        "link": "https://wakefield.co/research/glibc-local-privilege-escalation",
-        "pubDate": "2026-12-29T20:41:35.000Z",
-        "feedId": "lobsters"
-      },
-      {
         "title": "Break or die",
         "link": "https://fzakaria.com/2026/12/30/break-or-die",
         "pubDate": "2026-12-30T20:01:03.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "London meetup - 24th Jan 2027",
-        "link": "https://lobste.rs/s/nsavgg/london_meetup_24th_jan_2027",
-        "pubDate": "2026-12-30T14:19:12.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Troomi Wireless: \"Military-Grade Security\" for Kids, Zero-Grade Security in Practice",
-        "link": "https://pentester.ca/blog/troomi",
-        "pubDate": "2026-12-30T06:40:17.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Why is everyone excited to be unemployed?",
-        "link": "https://foal.neocities.org/post/llm_programming",
-        "pubDate": "2026-12-29T10:21:24.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Kol-Ot: an OpenType font that adds spoken Hebrew vowels offline",
-        "link": "https://kol-ot.org/en/",
-        "pubDate": "2026-12-30T12:10:24.000Z",
         "feedId": "lobsters"
       },
       {
@@ -176,15 +164,27 @@
         "feedId": "lobsters"
       },
       {
-        "title": "32 of the top 100 Clojure projects have licensing or provenance gaps",
-        "link": "https://tomekw.com/clojure-licensing-gaps/",
-        "pubDate": "2026-12-30T15:06:20.000Z",
+        "title": "glibc local privilege escalation bug",
+        "link": "https://wakefield.co/research/glibc-local-privilege-escalation",
+        "pubDate": "2026-12-29T20:41:35.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "The next wave of software innovation will come from removing layers",
-        "link": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
-        "pubDate": "2026-12-29T15:20:08.000Z",
+        "title": "Troomi Wireless: \"Military-Grade Security\" for Kids, Zero-Grade Security in Practice",
+        "link": "https://pentester.ca/blog/troomi",
+        "pubDate": "2026-12-30T06:40:17.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "London meetup - 24th Jan 2027",
+        "link": "https://lobste.rs/s/nsavgg/london_meetup_24th_jan_2027",
+        "pubDate": "2026-12-30T14:19:12.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "32 of the top 100 Clojure projects have licensing or provenance gaps",
+        "link": "https://tomekw.com/clojure-licensing-gaps/",
+        "pubDate": "2026-12-30T15:06:20.000Z",
         "feedId": "lobsters"
       }
     ]
