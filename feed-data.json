@@ -3,13 +3,37 @@
     "id": "hn",
     "items": [
       {
-        "title": "Plaud – Cybersecurity Incident",
-        "link": "https://security.plaud.ai/notice",
-        "pubDate": "2026-12-31T23:32:05.000Z",
+        "title": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube",
+        "link": "https://henrygetz.github.io/PhotoBomb3D/",
+        "pubDate": "2027-01-01T06:00:27.000Z",
         "feedId": "hn"
       },
       {
-        "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+        "title": "The Joy of Kintsugi",
+        "link": "https://www.autodidacts.io/the-joy-of-kintsugi/",
+        "pubDate": "2027-01-01T04:28:53.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "The Rest Is Noise",
+        "link": "https://blog.coredump.cx/p/the-rest-is-noise",
+        "pubDate": "2027-01-01T01:23:40.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Keeping SSH keys off my laptop",
+        "link": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
+        "pubDate": "2027-01-01T01:13:03.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "The $25B Eigenvector (2006) [pdf]",
+        "link": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
+        "pubDate": "2027-01-01T00:33:49.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
         "link": "https://news.ycombinator.com/item?id=51139671",
         "pubDate": "2026-12-31T22:33:02.000Z",
         "feedId": "hn"
@@ -18,12 +42,6 @@
         "title": "Open Problems in History",
         "link": "https://historyproblems.com/about",
         "pubDate": "2026-12-31T22:28:34.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Satoshi's miner, the PS3, and a 17-year-old memory leak",
-        "link": "https://bitslog.com/2026/12/30/satoshis-miner-the-ps3-and-a-17-year-old-memory-leak/",
-        "pubDate": "2026-12-31T22:13:04.000Z",
         "feedId": "hn"
       },
       {
@@ -39,7 +57,7 @@
         "feedId": "hn"
       },
       {
-        "title": "Ask HN: Good Alternatives to Claude?",
+        "title": "Ask HN: Good alternatives to Claude?",
         "link": "https://news.ycombinator.com/item?id=51139409",
         "pubDate": "2026-12-31T22:05:00.000Z",
         "feedId": "hn"
@@ -51,15 +69,9 @@
         "feedId": "hn"
       },
       {
-        "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
-        "link": "https://twitter.com/thdxr/status/2138493207973376212",
-        "pubDate": "2026-12-31T21:12:35.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "No One Knows What's Coming",
-        "link": "https://journal.stuffwithstuff.com/2026/12/31/no-one-knows-whats-coming/",
-        "pubDate": "2026-12-31T21:00:27.000Z",
+        "title": "Squid reveal a different evolutionary route to complex nervous systems",
+        "link": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
+        "pubDate": "2026-12-31T21:37:17.000Z",
         "feedId": "hn"
       },
       {
@@ -69,27 +81,15 @@
         "feedId": "hn"
       },
       {
-        "title": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf] (2023)",
-        "link": "https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf",
-        "pubDate": "2026-12-31T20:11:10.000Z",
+        "title": "Humans will walk on the moon again before HS2 is finished",
+        "link": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
+        "pubDate": "2026-12-31T19:26:24.000Z",
         "feedId": "hn"
       },
       {
-        "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
-        "link": "https://orlp.net/blog/anchorsort/",
-        "pubDate": "2026-12-31T19:20:25.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "River-1-Base: 2.66T-parameter open-weight model",
-        "link": "https://river.ai/river-1-base",
-        "pubDate": "2026-12-31T18:35:42.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Nimony 6.0.0 – The final evolution of Nim",
-        "link": "https://nimony.org/version_6_0_0.html",
-        "pubDate": "2026-12-31T16:39:45.000Z",
+        "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+        "link": "https://thelastshelf.org/",
+        "pubDate": "2026-12-31T19:19:02.000Z",
         "feedId": "hn"
       }
     ]
@@ -104,9 +104,9 @@
         "feedId": "lobsters"
       },
       {
-        "title": "Sysadmins: Just use RSA-4096 and stop caring",
-        "link": "https://just-use-rsa-4096-and-stop-caring.com/",
-        "pubDate": "2026-12-31T16:04:45.000Z",
+        "title": "The Mac I Want is Linux",
+        "link": "https://ignorethecode.net/blog/2026/12/30/the_mac_i_want_is_linux/",
+        "pubDate": "2026-12-31T22:35:04.000Z",
         "feedId": "lobsters"
       },
       {
@@ -116,9 +116,9 @@
         "feedId": "lobsters"
       },
       {
-        "title": "Please Do Not Install Code Generated By LLMs Into GNU Packages",
-        "link": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
-        "pubDate": "2026-12-31T07:19:44.000Z",
+        "title": "Sysadmins: Just use RSA-4096 and stop caring",
+        "link": "https://just-use-rsa-4096-and-stop-caring.com/",
+        "pubDate": "2026-12-31T16:04:45.000Z",
         "feedId": "lobsters"
       },
       {
@@ -128,9 +128,21 @@
         "feedId": "lobsters"
       },
       {
-        "title": "I just stole $960 from the lemmy.1095.me spambots",
-        "link": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
-        "pubDate": "2026-12-31T00:07:36.000Z",
+        "title": "Please Do Not Install Code Generated By LLMs Into GNU Packages",
+        "link": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
+        "pubDate": "2026-12-31T07:19:44.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "The Contract Is the DRM, or, That One Time I Was an Expert Witness",
+        "link": "https://zyghost.com/articles/expert-witness.html",
+        "pubDate": "2026-12-31T20:13:39.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "ChatGPT Desktop uploads local code with training and analytics off",
+        "link": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+        "pubDate": "2026-12-31T16:52:31.000Z",
         "feedId": "lobsters"
       },
       {
@@ -146,15 +158,15 @@
         "feedId": "lobsters"
       },
       {
-        "title": "ChatGPT Desktop uploads local code with training and analytics off",
-        "link": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-        "pubDate": "2026-12-31T16:52:31.000Z",
+        "title": "I just stole $960 from the lemmy.1095.me spambots",
+        "link": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
+        "pubDate": "2026-12-31T00:07:36.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "The Mac I Want is Linux",
-        "link": "https://ignorethecode.net/blog/2026/12/30/the_mac_i_want_is_linux/",
-        "pubDate": "2026-12-31T22:35:04.000Z",
+        "title": "Cookies refreshed: RFC 10025",
+        "link": "https://daniel.haxx.se/blog/2027/01/01/cookies-refreshed-rfc-10025/",
+        "pubDate": "2027-01-01T00:34:36.000Z",
         "feedId": "lobsters"
       },
       {
@@ -164,27 +176,15 @@
         "feedId": "lobsters"
       },
       {
-        "title": "How to install Anubis on SteamOS",
-        "link": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
-        "pubDate": "2026-12-30T23:09:34.000Z",
+        "title": "Ruby 4.1 changes",
+        "link": "https://rubyreferences.github.io/rubychanges/4.1.html",
+        "pubDate": "2026-12-31T18:26:15.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "Banning ZeroVer and verifying SemVer | Gleam v1.20.0",
-        "link": "https://gleam.run/news/banning-zerover-and-verifying-semver/",
-        "pubDate": "2026-12-30T13:00:26.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "The Contract Is the DRM, or, That One Time I Was an Expert Witness",
-        "link": "https://zyghost.com/articles/expert-witness.html",
-        "pubDate": "2026-12-31T20:13:39.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "FOSSY 2026: Copyright is bad, actually, and maybe not all the LLMs are by Matthew Garrett",
-        "link": "https://www.youtube.com/watch?v=ec9bL6xDotI",
-        "pubDate": "2026-12-31T16:59:06.000Z",
+        "title": "Contributing to Firefox in 2026",
+        "link": "https://sajidanwar.com/blog/2026/contributing-to-firefox/",
+        "pubDate": "2026-12-31T21:55:45.000Z",
         "feedId": "lobsters"
       }
     ]
