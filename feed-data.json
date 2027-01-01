@@ -3,9 +3,69 @@
     "id": "hn",
     "items": [
       {
-        "title": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube",
-        "link": "https://henrygetz.github.io/PhotoBomb3D/",
-        "pubDate": "2027-01-01T06:00:27.000Z",
+        "title": "We exposed customer account details on December 30",
+        "link": "https://37signals.com/notice/2026-12-30/post-mortem",
+        "pubDate": "2027-01-01T15:11:12.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Public Domain Day 2027 in Literature",
+        "link": "https://standardebooks.org/blog/public-domain-day-2027",
+        "pubDate": "2027-01-01T15:09:29.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "No Trace Project",
+        "link": "https://www.notrace.how/",
+        "pubDate": "2027-01-01T14:58:04.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "My ears are getting worse and disk space is getting more expensive",
+        "link": "https://shkspr.mobi/blog/2027/01/my-ears-are-getting-worse-and-disk-space-is-getting-more-expensive/",
+        "pubDate": "2027-01-01T12:56:14.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "localhost has automatic subdomains",
+        "link": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+        "pubDate": "2027-01-01T12:46:10.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "How not to release historic source code (2024)",
+        "link": "https://www.os2museum.com/wp/how-not-to-release-historic-source-code/",
+        "pubDate": "2027-01-01T12:23:28.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Tell HN: You can't ever change your Anthropic email",
+        "link": "https://news.ycombinator.com/item?id=51145835",
+        "pubDate": "2027-01-01T12:02:37.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling",
+        "link": "https://github.com/ianchitdas/Cadence",
+        "pubDate": "2027-01-01T10:46:35.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+        "link": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+        "pubDate": "2027-01-01T08:13:18.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+        "link": "https://github.com/openai/codex/issues/71902",
+        "pubDate": "2027-01-01T07:21:10.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+        "link": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+        "pubDate": "2027-01-01T05:54:22.000Z",
         "feedId": "hn"
       },
       {
@@ -15,21 +75,9 @@
         "feedId": "hn"
       },
       {
-        "title": "The Rest Is Noise",
-        "link": "https://blog.coredump.cx/p/the-rest-is-noise",
-        "pubDate": "2027-01-01T01:23:40.000Z",
-        "feedId": "hn"
-      },
-      {
         "title": "Keeping SSH keys off my laptop",
         "link": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
         "pubDate": "2027-01-01T01:13:03.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "The $25B Eigenvector (2006) [pdf]",
-        "link": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
-        "pubDate": "2027-01-01T00:33:49.000Z",
         "feedId": "hn"
       },
       {
@@ -43,54 +91,6 @@
         "link": "https://historyproblems.com/about",
         "pubDate": "2026-12-31T22:28:34.000Z",
         "feedId": "hn"
-      },
-      {
-        "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-        "link": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
-        "pubDate": "2026-12-31T22:05:10.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
-        "link": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
-        "pubDate": "2026-12-31T22:05:00.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Ask HN: Good alternatives to Claude?",
-        "link": "https://news.ycombinator.com/item?id=51139409",
-        "pubDate": "2026-12-31T22:05:00.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Fil-C Forks",
-        "link": "https://fil-c.org/forks",
-        "pubDate": "2026-12-31T21:41:33.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Squid reveal a different evolutionary route to complex nervous systems",
-        "link": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
-        "pubDate": "2026-12-31T21:37:17.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Grok 5",
-        "link": "https://spacexsi.com/news/grok-5",
-        "pubDate": "2026-12-31T20:43:39.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Humans will walk on the moon again before HS2 is finished",
-        "link": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
-        "pubDate": "2026-12-31T19:26:24.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
-        "link": "https://thelastshelf.org/",
-        "pubDate": "2026-12-31T19:19:02.000Z",
-        "feedId": "hn"
       }
     ]
   },
@@ -98,21 +98,21 @@
     "id": "lobsters",
     "items": [
       {
-        "title": "I send HTML email, and you probably should, too",
-        "link": "https://roblillack.net/write-html-email",
-        "pubDate": "2026-12-31T13:38:29.000Z",
-        "feedId": "lobsters"
-      },
-      {
         "title": "The Mac I Want is Linux",
         "link": "https://ignorethecode.net/blog/2026/12/30/the_mac_i_want_is_linux/",
         "pubDate": "2026-12-31T22:35:04.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "NetBSD with hardware 3d acceleration is working on the Wii U",
-        "link": "https://mstdn.ca/@jmcneill/117878391142282560",
-        "pubDate": "2026-12-31T16:48:41.000Z",
+        "title": "I send HTML email, and you probably should, too",
+        "link": "https://roblillack.net/write-html-email",
+        "pubDate": "2026-12-31T13:38:29.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "What are you doing this weekend?",
+        "link": "https://lobste.rs/s/zremyf/what_are_you_doing_this_weekend",
+        "pubDate": "2027-01-01T11:16:13.000Z",
         "feedId": "lobsters"
       },
       {
@@ -122,21 +122,9 @@
         "feedId": "lobsters"
       },
       {
-        "title": "Building a tiny proof checker",
-        "link": "https://bernsteinbear.com/blog/tiny-proof/",
-        "pubDate": "2026-12-31T17:51:55.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Please Do Not Install Code Generated By LLMs Into GNU Packages",
-        "link": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
-        "pubDate": "2026-12-31T07:19:44.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "The Contract Is the DRM, or, That One Time I Was an Expert Witness",
-        "link": "https://zyghost.com/articles/expert-witness.html",
-        "pubDate": "2026-12-31T20:13:39.000Z",
+        "title": "NetBSD with hardware 3d acceleration is working on the Wii U",
+        "link": "https://mstdn.ca/@jmcneill/117878391142282560",
+        "pubDate": "2026-12-31T16:48:41.000Z",
         "feedId": "lobsters"
       },
       {
@@ -146,9 +134,45 @@
         "feedId": "lobsters"
       },
       {
+        "title": "Keeping SSH keys off my laptop",
+        "link": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
+        "pubDate": "2027-01-01T08:25:07.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Building a tiny proof checker",
+        "link": "https://bernsteinbear.com/blog/tiny-proof/",
+        "pubDate": "2026-12-31T17:51:55.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "The Contract Is the DRM, or, That One Time I Was an Expert Witness",
+        "link": "https://zyghost.com/articles/expert-witness.html",
+        "pubDate": "2026-12-31T20:13:39.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Cookies refreshed: RFC 10025",
+        "link": "https://daniel.haxx.se/blog/2027/01/01/cookies-refreshed-rfc-10025/",
+        "pubDate": "2027-01-01T00:34:36.000Z",
+        "feedId": "lobsters"
+      },
+      {
         "title": "Maybe We're All A Bit Liable?",
         "link": "https://leejo.github.io/2026/12/31/liability/",
         "pubDate": "2026-12-31T14:24:59.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Please Do Not Install Code Generated By LLMs Into GNU Packages",
+        "link": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
+        "pubDate": "2026-12-31T07:19:44.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Functor, Applicative, Monad",
+        "link": "https://vitez.me/functor-applicative-monad",
+        "pubDate": "2027-01-01T14:13:39.000Z",
         "feedId": "lobsters"
       },
       {
@@ -162,36 +186,30 @@
         "link": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
         "pubDate": "2026-12-31T00:07:36.000Z",
         "feedId": "lobsters"
-      },
-      {
-        "title": "Cookies refreshed: RFC 10025",
-        "link": "https://daniel.haxx.se/blog/2027/01/01/cookies-refreshed-rfc-10025/",
-        "pubDate": "2027-01-01T00:34:36.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "permacomputing 101 (2025)",
-        "link": "https://100r.co/site/permacomputing_101.html",
-        "pubDate": "2026-12-31T07:19:40.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Ruby 4.1 changes",
-        "link": "https://rubyreferences.github.io/rubychanges/4.1.html",
-        "pubDate": "2026-12-31T18:26:15.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Contributing to Firefox in 2026",
-        "link": "https://sajidanwar.com/blog/2026/contributing-to-firefox/",
-        "pubDate": "2026-12-31T21:55:45.000Z",
-        "feedId": "lobsters"
       }
     ]
   },
   "arstechnica": {
     "id": "arstechnica",
     "items": [
+      {
+        "title": "Disney rings in the new year with full trailer for Ahsoka S2",
+        "link": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/",
+        "pubDate": "2027-01-01T14:11:07.000Z",
+        "feedId": "arstechnica"
+      },
+      {
+        "title": "Strange prehistoric squid was the chunkiest of its kind",
+        "link": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/",
+        "pubDate": "2027-01-01T13:00:00.000Z",
+        "feedId": "arstechnica"
+      },
+      {
+        "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+        "link": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+        "pubDate": "2027-01-01T12:00:59.000Z",
+        "feedId": "arstechnica"
+      },
       {
         "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
         "link": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
@@ -263,30 +281,24 @@
         "link": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
         "pubDate": "2026-12-28T19:35:02.000Z",
         "feedId": "arstechnica"
-      },
-      {
-        "title": "Why zombie-ant corpses linger longer",
-        "link": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
-        "pubDate": "2026-12-28T17:05:07.000Z",
-        "feedId": "arstechnica"
-      },
-      {
-        "title": "Big scientific publisher down for five days due to cybersecurity incident",
-        "link": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
-        "pubDate": "2026-12-28T15:13:05.000Z",
-        "feedId": "arstechnica"
-      },
-      {
-        "title": "Pigeons in mo-cap gear show how attention spreads predator alerts",
-        "link": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
-        "pubDate": "2026-12-28T14:00:34.000Z",
-        "feedId": "arstechnica"
       }
     ]
   },
   "axios": {
     "id": "axios",
     "items": [
+      {
+        "title": "U.S. intelligence chiefs warn of Cuba's growing drone capabilities",
+        "link": "https://www.axios.com/2027/01/01/us-intelligence-chiefs-warn-cubas-drone-capabilities",
+        "pubDate": "2027-01-01T15:30:03.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "Sick people face stress test from Medicaid work rules",
+        "link": "https://www.axios.com/2027/01/01/medicaid-work-rules-illness-stress-test",
+        "pubDate": "2027-01-01T12:20:07.000Z",
+        "feedId": "axios"
+      },
       {
         "title": "Trump revives a Red Scare law that sought to outlaw an American political party",
         "link": "https://www.axios.com/2026/12/31/trump-cuba-communist-control-act-red-scare",
@@ -364,24 +376,24 @@
         "link": "https://www.axios.com/2026/12/30/snap-meta-social-media-settlement",
         "pubDate": "2026-12-30T14:17:40.000Z",
         "feedId": "axios"
-      },
-      {
-        "title": "AI models are teaching themselves to drive real cars",
-        "link": "https://www.axios.com/2026/12/30/ai-language-models-drive-car-test",
-        "pubDate": "2026-12-30T10:20:05.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Medicare for All faces an uncertain 2028 fate among Democrats",
-        "link": "https://www.axios.com/2026/12/30/medicare-for-all-democrats-2028-presidential-primary",
-        "pubDate": "2026-12-30T10:15:06.000Z",
-        "feedId": "axios"
       }
     ]
   },
   "longreads": {
     "id": "longreads",
     "items": [
+      {
+        "title": "Searching for Mr England",
+        "link": "https://longreads.com/2027/01/01/male-pageant-england/",
+        "pubDate": "2027-01-01T14:00:00.000Z",
+        "feedId": "longreads"
+      },
+      {
+        "title": "The New Autodidacts",
+        "link": "https://longreads.com/2027/01/01/autodidacts-yale-review/",
+        "pubDate": "2027-01-01T10:00:00.000Z",
+        "feedId": "longreads"
+      },
       {
         "title": "The Bard of the Rio Grande",
         "link": "https://longreads.com/2026/12/31/profile-adventurer-of-the-rio-grande/",
@@ -458,18 +470,6 @@
         "title": "Unbuilding the Chicken of Tomorrow",
         "link": "https://longreads.com/2026/12/24/unbuilding-the-chicken-of-tomorrow/",
         "pubDate": "2026-12-24T16:00:00.000Z",
-        "feedId": "longreads"
-      },
-      {
-        "title": "In Praise of the Imaginative Writer",
-        "link": "https://longreads.com/2026/12/24/gatekeeping-the-american-scholar/",
-        "pubDate": "2026-12-24T14:00:00.000Z",
-        "feedId": "longreads"
-      },
-      {
-        "title": "The Muggles Who Never Left Hogwarts",
-        "link": "https://longreads.com/2026/12/24/harry-potter-ai-fandom/",
-        "pubDate": "2026-12-24T12:00:00.000Z",
         "feedId": "longreads"
       }
     ]
