@@ -1,112 +1,22 @@
 {
   "hn": {
     "id": "hn",
-    "items": [
-      {
-        "title": "Helios (YC F26) Is Hiring a Founding Engineer in Boston",
-        "link": "https://www.heliosinc.ai/engineer",
-        "pubDate": "2027-01-01T21:00:50.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Detecting speech without AI in just 18 KiB of C",
-        "link": "https://arxiv.org/abs/2612.49265",
-        "pubDate": "2027-01-01T20:54:03.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Fifty EPUB files of materials entering public domain incl. 1931 Joy of Cooking",
-        "link": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
-        "pubDate": "2027-01-01T20:14:16.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Fil-C's Legacy Capability Models",
-        "link": "https://fil-c.org/legacy_capability_models",
-        "pubDate": "2027-01-01T20:03:12.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Tell HN: Cloudflare took our platform offline over one customer's phishing",
-        "link": "https://news.ycombinator.com/item?id=51150910",
-        "pubDate": "2027-01-01T19:22:16.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Tell HN: Travis CI shutting down by July 2027",
-        "link": "https://news.ycombinator.com/item?id=51150413",
-        "pubDate": "2027-01-01T18:48:35.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Ask HN: Print Magazines Worth Supporting?",
-        "link": "https://news.ycombinator.com/item?id=51149801",
-        "pubDate": "2027-01-01T18:06:48.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "SpaceX takes ownership of all inputs to Grok",
-        "link": "https://twitter.com/Senerman/status/2138786177440219534",
-        "pubDate": "2027-01-01T17:37:41.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "TRELLIS.3",
-        "link": "https://microsoft.github.io/TRELLIS.3/",
-        "pubDate": "2027-01-01T17:06:58.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Newer Claude seems more willing to implement user tracking",
-        "link": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
-        "pubDate": "2027-01-01T16:38:30.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Chongqing on Cyberpunk 35mm",
-        "link": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
-        "pubDate": "2027-01-01T16:32:13.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Crusader Kings III and AI Use",
-        "link": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
-        "pubDate": "2027-01-01T16:24:32.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Functor, Applicative, Monad",
-        "link": "https://vitez.me/functor-applicative-monad",
-        "pubDate": "2027-01-01T16:00:09.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "What if the bottleneck is software demand, not supply?",
-        "link": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
-        "pubDate": "2027-01-01T15:43:02.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "The frustrations of Show HN in the AI age",
-        "link": "https://timjansen.id/p/feed/post/21",
-        "pubDate": "2027-01-01T15:42:20.000Z",
-        "feedId": "hn"
-      }
-    ]
+    "error": "The operation was aborted due to timeout",
+    "items": []
   },
   "lobsters": {
     "id": "lobsters",
     "items": [
       {
-        "title": "The Mac I Want is Linux",
-        "link": "https://ignorethecode.net/blog/2026/12/30/the_mac_i_want_is_linux/",
-        "pubDate": "2026-12-31T22:35:04.000Z",
-        "feedId": "lobsters"
-      },
-      {
         "title": "Agents Don’t Hallucinate",
         "link": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/",
         "pubDate": "2027-01-01T15:22:21.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "The Mac I Want is Linux",
+        "link": "https://ignorethecode.net/blog/2026/12/30/the_mac_i_want_is_linux/",
+        "pubDate": "2026-12-31T22:35:04.000Z",
         "feedId": "lobsters"
       },
       {
@@ -116,15 +26,15 @@
         "feedId": "lobsters"
       },
       {
-        "title": "What are you doing this weekend?",
-        "link": "https://lobste.rs/s/zremyf/what_are_you_doing_this_weekend",
-        "pubDate": "2027-01-01T11:16:13.000Z",
-        "feedId": "lobsters"
-      },
-      {
         "title": "Qubes virtio-gpu Technical Preview",
         "link": "https://forum.qubes-os.org/t/qubes-virtio-gpu-technical-preview/44790",
         "pubDate": "2027-01-01T15:49:15.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "What are you doing this weekend?",
+        "link": "https://lobste.rs/s/zremyf/what_are_you_doing_this_weekend",
+        "pubDate": "2027-01-01T11:16:13.000Z",
         "feedId": "lobsters"
       },
       {
@@ -140,6 +50,18 @@
         "feedId": "lobsters"
       },
       {
+        "title": "Lisp interpreter in SQL",
+        "link": "https://explainextended.com/2025/12/31/happy-new-year-17/",
+        "pubDate": "2027-01-01T18:54:41.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "The synthesis of algorithmic systems (1966)",
+        "link": "https://dl.acm.org/doi/10.1145/1283920.1283921",
+        "pubDate": "2027-01-02T00:23:53.000Z",
+        "feedId": "lobsters"
+      },
+      {
         "title": "Sysadmins: Just use RSA-4096 and stop caring",
         "link": "https://just-use-rsa-4096-and-stop-caring.com/",
         "pubDate": "2026-12-31T16:04:45.000Z",
@@ -152,9 +74,9 @@
         "feedId": "lobsters"
       },
       {
-        "title": "Lisp interpreter in SQL",
-        "link": "https://explainextended.com/2025/12/31/happy-new-year-17/",
-        "pubDate": "2027-01-01T18:54:41.000Z",
+        "title": "A Lean introduction to dependent types",
+        "link": "https://eli.thegreenplace.net/2026/a-lean-introduction-to-dependent-types/",
+        "pubDate": "2027-01-01T21:08:58.000Z",
         "feedId": "lobsters"
       },
       {
@@ -170,21 +92,9 @@
         "feedId": "lobsters"
       },
       {
-        "title": "Building a tiny proof checker",
-        "link": "https://bernsteinbear.com/blog/tiny-proof/",
-        "pubDate": "2026-12-31T17:51:55.000Z",
-        "feedId": "lobsters"
-      },
-      {
         "title": "How software development lost its way, and how we can continue to make serious software",
         "link": "https://berthub.eu/articles/posts/how-software-development-lost-its-way-but-we-should-continue-with-serious-software/",
         "pubDate": "2027-01-01T08:33:43.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Solving Advent of Code “Amplification Circuit” in Co",
-        "link": "https://abhinavsarkar.net/posts/solving-aoc19-amp-circuit/",
-        "pubDate": "2027-01-01T11:47:46.000Z",
         "feedId": "lobsters"
       }
     ]
@@ -288,6 +198,42 @@
     "id": "axios",
     "items": [
       {
+        "title": "Trump threatens Iran obliteration as war reignites",
+        "link": "https://www.axios.com/2027/01/01/trump-iran-war-new-strikes",
+        "pubDate": "2027-01-02T02:25:48.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "Israel tries to assassinate Iran Supreme Leader Mojtaba Khamenei, sources say",
+        "link": "https://www.axios.com/2027/01/01/khameni-assassination-attempt-israel",
+        "pubDate": "2027-01-02T02:23:29.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "U.S. drops \"Mother of All Bombs\" on Iran, official says",
+        "link": "https://www.axios.com/2027/01/02/us-iran-strikes-moab-c130",
+        "pubDate": "2027-01-02T01:38:19.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "U.S. and Israel launch major strikes against Iran",
+        "link": "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat",
+        "pubDate": "2027-01-02T01:31:16.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "House Democrats make it much harder to oust Hakeem Jeffries as speaker",
+        "link": "https://www.axios.com/2027/01/01/congress-rules-house-jeffries-speaker-vacate",
+        "pubDate": "2027-01-02T00:57:05.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "Democrats, poised for new power, slam fresh Iran strikes",
+        "link": "https://www.axios.com/2027/01/01/trump-iran-strikes-congress-reaction-war-powers",
+        "pubDate": "2027-01-02T00:18:21.000Z",
+        "feedId": "axios"
+      },
+      {
         "title": "Scoop: Trump, Eisenkot speak ahead of New Year's Day U.S. meeting on Iran",
         "link": "https://www.axios.com/2027/01/01/scoop-eisenkot-call-iran-strikes",
         "pubDate": "2027-01-01T20:51:49.000Z",
@@ -339,42 +285,6 @@
         "title": "Trump's money ban on Somalia, a U.S. partner, goes further than limits on North Korea",
         "link": "https://www.axios.com/2026/12/31/trump-somalia-money-bans-executive-order",
         "pubDate": "2026-12-31T18:09:36.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Trump to Axios: \"We haven't made a decision\" on new Iran strikes",
-        "link": "https://www.axios.com/2026/12/31/trump-iran-war-major-combat-decision",
-        "pubDate": "2026-12-31T17:55:07.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "America's historic homicide decline could change the fortunes of a generation",
-        "link": "https://www.axios.com/2026/12/31/americas-historic-crime-decline-hope-2026",
-        "pubDate": "2026-12-31T10:40:05.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Democrats and Republicans are looking to 2027 with surprisingly similar hope",
-        "link": "https://www.axios.com/2026/12/31/american-optimism-2027-polling",
-        "pubDate": "2026-12-31T10:30:05.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "AI's road to new medical cures",
-        "link": "https://www.axios.com/2026/12/31/ai-medical-cures-discovery-research",
-        "pubDate": "2026-12-31T10:20:05.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Trump meets with national security team to weigh fresh strikes on Iran",
-        "link": "https://www.axios.com/2026/12/30/trump-iran-meeting-national-security-team",
-        "pubDate": "2026-12-31T03:11:43.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Trump signs ban on war and death bets on prediction markets",
-        "link": "https://www.axios.com/2026/12/30/trump-prediction-markets-war-death-bets-ban",
-        "pubDate": "2026-12-30T20:34:38.000Z",
         "feedId": "axios"
       }
     ]
