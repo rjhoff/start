@@ -3,45 +3,57 @@
     "id": "hn",
     "items": [
       {
-        "title": "How to Turn Off Smart TV Snooping Features",
-        "link": "https://www.consumerreports.org/electronics/privacy/how-to-turn-off-smart-tv-snooping-features-a4840102036/",
-        "pubDate": "2027-01-02T15:54:16.000Z",
+        "title": "LastKV is an LLM performance breakthrough (benchmarks)",
+        "link": "https://moritz.so/thoughts/lastkv-is-an-llm-performance-breakthrough-benchmarks/",
+        "pubDate": "2027-01-02T20:21:59.000Z",
         "feedId": "hn"
       },
       {
-        "title": "France Wants More ID Checks. Its ID Agency Just Got Hacked. Again",
-        "link": "https://reclaimthenet.org/france-ants-id-agency-hacked-again-social-media-id-checks",
-        "pubDate": "2027-01-02T15:42:35.000Z",
+        "title": "Podman, Docker, and k3s on unrooted Android via a Linux 7.3 kernel in WASM",
+        "link": "https://njannasch.dev/blog/podman-docker-k3s-unrooted-android/",
+        "pubDate": "2027-01-02T20:00:51.000Z",
         "feedId": "hn"
       },
       {
-        "title": "Old Dell Optiplex running 27B model at 15 tps",
-        "link": "https://blog.georgovassilis.com/2026/12/31/dell-optiplex-9010-as-an-ai-server/",
-        "pubDate": "2027-01-02T15:19:13.000Z",
+        "title": "Andrew Kensler's permute(): stateless, constant-time shuffled iteration (2021)",
+        "link": "https://andrew-helmer.github.io/permute/",
+        "pubDate": "2027-01-02T19:14:09.000Z",
         "feedId": "hn"
       },
       {
-        "title": "Anthropic Apologizes for Sharing Claude Chat and Location Data",
-        "link": "https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data",
-        "pubDate": "2027-01-02T15:07:19.000Z",
+        "title": "China calls for strict controls on AI to curb 'extreme risks' in new draft law",
+        "link": "https://apnews.com/article/china-proposal-ai-regulations-law-security-e34d158cbfe2de7c2b17d6243a0eba77",
+        "pubDate": "2027-01-02T19:05:16.000Z",
         "feedId": "hn"
       },
       {
-        "title": "I don't get the 'Weight-Space Programming' hype",
-        "link": "https://char.lt/blog/2027/01/on-weight-space-programming/",
-        "pubDate": "2027-01-02T14:31:53.000Z",
+        "title": "ElbowsApp: Built for the Canada. Nothing is encrypted and nothing is deleted",
+        "link": "https://elbowsapp.ca/",
+        "pubDate": "2027-01-02T17:43:10.000Z",
         "feedId": "hn"
       },
       {
-        "title": "The Death of the Screen, for the Better",
-        "link": "https://vedtam.go.ro/blog/the-death-of-the-screen/",
-        "pubDate": "2027-01-02T14:11:25.000Z",
+        "title": "Classic 1931 films of 'Dracula' and 'Frankenstein' enter the public domain",
+        "link": "https://www.polygon.com/public-domain-list-2027/",
+        "pubDate": "2027-01-02T17:01:50.000Z",
         "feedId": "hn"
       },
       {
-        "title": "CP/M 2.2 on Physical Hardware",
-        "link": "https://tinycomputers.io/posts/cpm-on-physical-retroshield-z80.html",
-        "pubDate": "2027-01-02T14:10:34.000Z",
+        "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal [video]",
+        "link": "https://media.ccc.de/v/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal",
+        "pubDate": "2027-01-02T16:34:46.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Secret messages in the New York Times",
+        "link": "https://glthr.com/secret-messages-in-the-new-york-times",
+        "pubDate": "2027-01-02T16:34:03.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "The oldest hummus recipe in the world, from a 13th-century Syrian manuscript",
+        "link": "https://nawalcooking.blogspot.com/2015/05",
+        "pubDate": "2027-01-02T16:25:45.000Z",
         "feedId": "hn"
       },
       {
@@ -51,9 +63,9 @@
         "feedId": "hn"
       },
       {
-        "title": "Greece becomes first EU country to ban social media for children under 15",
-        "link": "https://knews.kathimerini.com.cy/en/news/greece-becomes-first-eu-country-to-ban-social-media-for-children-under-15",
-        "pubDate": "2027-01-02T13:19:07.000Z",
+        "title": "Kuna is a self-refining decompiler built to be used by agents",
+        "link": "https://noelo.org/blog/kuna-pipeline/",
+        "pubDate": "2027-01-02T12:43:03.000Z",
         "feedId": "hn"
       },
       {
@@ -63,33 +75,21 @@
         "feedId": "hn"
       },
       {
-        "title": "Ajax is a fine-tuned Qwen 3.5 9B from pewdiepie",
-        "link": "https://data.pewdiepie.com/",
+        "title": "PewDiePie releases ‘uncensored’ AI model he trained at home",
+        "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/pewdiepie-releases-uncensored-ai-model-he-trained-at-home-free-to-run-on-your-own-pc-youtuber-says-openai-banned-him-at-least-a-dozen-more-times",
         "pubDate": "2027-01-02T11:58:16.000Z",
         "feedId": "hn"
       },
       {
-        "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
-        "link": "https://font.subf.dev/?v=8",
-        "pubDate": "2027-01-02T08:15:53.000Z",
+        "title": "Diffusion models embedded in SVG file",
+        "link": "https://twitter.com/daveytea/status/2139314403984244843",
+        "pubDate": "2027-01-02T10:56:12.000Z",
         "feedId": "hn"
       },
       {
-        "title": "Blood language: More sweat and tears than proper benchmarking",
-        "link": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
-        "pubDate": "2027-01-02T05:49:21.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "StarCraft Ghost Full Game Restored (Mostly)",
-        "link": "https://ghost.hack.build",
-        "pubDate": "2027-01-02T04:13:42.000Z",
-        "feedId": "hn"
-      },
-      {
-        "title": "Stewart Brand has died",
-        "link": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
-        "pubDate": "2027-01-02T02:42:33.000Z",
+        "title": "Cozette: A bitmap programming font optimized for coziness",
+        "link": "https://cozette.moonwit.ch/",
+        "pubDate": "2027-01-02T10:06:51.000Z",
         "feedId": "hn"
       }
     ]
@@ -104,21 +104,21 @@
         "feedId": "lobsters"
       },
       {
-        "title": "Agents Don’t Hallucinate",
-        "link": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/",
-        "pubDate": "2027-01-01T15:22:21.000Z",
-        "feedId": "lobsters"
-      },
-      {
         "title": "Gleam wrapped",
         "link": "https://giacomocavalieri.me/writing/gleam-wrapped-2026",
         "pubDate": "2027-01-02T13:56:47.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "Thunderbolt: a runtime for the Bolt scripting language",
-        "link": "https://sr.ht/~sircmpwn/thunderbolt/",
-        "pubDate": "2027-01-02T07:54:58.000Z",
+        "title": "How did Apple Silicon get 50% faster in three years?",
+        "link": "https://lemire.me/blog/2026/09/19/how-did-apple-silicon-get-50-faster-in-three-years/",
+        "pubDate": "2027-01-02T14:10:29.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Agents Don’t Hallucinate",
+        "link": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/",
+        "pubDate": "2027-01-01T15:22:21.000Z",
         "feedId": "lobsters"
       },
       {
@@ -128,9 +128,21 @@
         "feedId": "lobsters"
       },
       {
-        "title": "How did Apple Silicon get 50% faster in three years?",
-        "link": "https://lemire.me/blog/2026/09/19/how-did-apple-silicon-get-50-faster-in-three-years/",
-        "pubDate": "2027-01-02T14:10:29.000Z",
+        "title": "Inbox Zero for Privacy, not Productivity",
+        "link": "https://マリウス.com/inbox-zero-for-privacy-not-productivity/",
+        "pubDate": "2027-01-02T19:01:48.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Please reconsider allowing bare repo links",
+        "link": "https://lobste.rs/s/fnmqe9/please_reconsider_allowing_bare_repo",
+        "pubDate": "2027-01-02T17:25:34.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Owl/ALT Linux mitigated glibc's OUTPUT_CHARSET bug 20 years ago",
+        "link": "https://www.openwall.com/lists/oss-security/2026/12/31/4",
+        "pubDate": "2027-01-02T14:21:12.000Z",
         "feedId": "lobsters"
       },
       {
@@ -152,9 +164,9 @@
         "feedId": "lobsters"
       },
       {
-        "title": "Owl/ALT Linux mitigated glibc's OUTPUT_CHARSET bug 20 years ago",
-        "link": "https://www.openwall.com/lists/oss-security/2026/12/31/4",
-        "pubDate": "2027-01-02T14:21:12.000Z",
+        "title": "Navigating The Future Of Open Source",
+        "link": "https://www.aeracode.org/2027/01/02/navigating-future-open-source/",
+        "pubDate": "2027-01-02T15:15:14.000Z",
         "feedId": "lobsters"
       },
       {
@@ -164,27 +176,15 @@
         "feedId": "lobsters"
       },
       {
-        "title": "Sloppy New Year",
-        "link": "https://aria.dog/barks/sloppy-new-year/",
-        "pubDate": "2027-01-02T13:24:58.000Z",
+        "title": "Why every new programming language is the same",
+        "link": "https://gavinray97.github.io/blog/every-new-language-is-the-same",
+        "pubDate": "2027-01-02T21:00:49.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "The Mac I Want is Linux",
-        "link": "https://ignorethecode.net/blog/2026/12/30/the_mac_i_want_is_linux/",
-        "pubDate": "2026-12-31T22:35:04.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "oss-security - Secureboot bypass using shim >=15.7",
-        "link": "https://www.openwall.com/lists/oss-security/2027/01/02/2",
-        "pubDate": "2027-01-02T13:19:06.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Qubes virtio-gpu Technical Preview",
-        "link": "https://forum.qubes-os.org/t/qubes-virtio-gpu-technical-preview/44790",
-        "pubDate": "2027-01-01T15:49:15.000Z",
+        "title": "Going awk-ward (why use awk at all?)",
+        "link": "https://drewsh.com/going-awk-ward",
+        "pubDate": "2027-01-02T20:58:08.000Z",
         "feedId": "lobsters"
       }
     ]
@@ -288,6 +288,42 @@
     "id": "axios",
     "items": [
       {
+        "title": "Trump rewrites the terms of victory in Iran",
+        "link": "https://www.axios.com/2027/01/02/trump-iran-war-objectives-victory",
+        "pubDate": "2027-01-02T17:53:16.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "Israeli officials announce Iran's supreme leader killed in strike",
+        "link": "https://www.axios.com/2027/01/01/khameni-assassination-attempt-israel",
+        "pubDate": "2027-01-02T17:52:21.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "Iran's supreme leader Mojtaba Khamenei is dead, Trump says",
+        "link": "https://www.axios.com/2027/01/02/iran-khamenei-dead-trump",
+        "pubDate": "2027-01-02T17:48:27.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "Gasoline prices likely to rise again as Middle East war reignites",
+        "link": "https://www.axios.com/2027/01/02/iran-war-strikes-gas-prices-energy-supplies",
+        "pubDate": "2027-01-02T17:09:44.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "Trump faces impeachment, government shutdown threats from Democrats over Iran",
+        "link": "https://www.axios.com/2027/01/02/trump-iran-democrats-congress-impeach-shutdown",
+        "pubDate": "2027-01-02T17:02:40.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "How the U.S. unleashed its firepower on Iran",
+        "link": "https://www.axios.com/2027/01/02/iran-strikes-caine-b1-f35-air-defense",
+        "pubDate": "2027-01-02T16:51:33.000Z",
+        "feedId": "axios"
+      },
+      {
         "title": "U.S. used space strikes in opening wave of Iran attacks",
         "link": "https://www.axios.com/2027/01/02/us-space-strikes-iran-war",
         "pubDate": "2027-01-02T16:35:39.000Z",
@@ -309,12 +345,6 @@
         "title": "Trump says war will continue \"until we have destroyed Iran's war machine\"",
         "link": "https://www.axios.com/2027/01/02/trump-press-conference-iran-war",
         "pubDate": "2027-01-02T15:07:09.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Israeli officials believe Iran's supreme leader killed in strike",
-        "link": "https://www.axios.com/2027/01/01/khameni-assassination-attempt-israel",
-        "pubDate": "2027-01-02T14:27:20.000Z",
         "feedId": "axios"
       },
       {
@@ -345,36 +375,6 @@
         "title": "Iran, AI and Insulin: House Democrats plot their first 25 votes back in power",
         "link": "https://www.axios.com/2027/01/02/house-democrats-2027-congress-legislative-agenda",
         "pubDate": "2027-01-02T03:48:37.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "What to know about the \"Mother of All Bombs\" the U.S. dropped on Iran",
-        "link": "https://www.axios.com/2027/01/02/us-iran-island-moab-c130",
-        "pubDate": "2027-01-02T02:44:31.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Gulf leaders urged Trump not to strike Iran. Now their region faces retaliation.",
-        "link": "https://www.axios.com/2027/01/02/trump-iran-strikes-gulf-allies-retaliation",
-        "pubDate": "2027-01-02T02:32:33.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Trump threatens Iran obliteration as war reignites",
-        "link": "https://www.axios.com/2027/01/01/trump-iran-war-new-strikes",
-        "pubDate": "2027-01-02T02:25:48.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "House Democrats make it much harder to oust Hakeem Jeffries as speaker",
-        "link": "https://www.axios.com/2027/01/01/congress-rules-house-jeffries-speaker-vacate",
-        "pubDate": "2027-01-02T00:57:05.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Democrats, poised for new power, slam fresh Iran strikes",
-        "link": "https://www.axios.com/2027/01/01/trump-iran-strikes-congress-reaction-war-powers",
-        "pubDate": "2027-01-02T00:18:21.000Z",
         "feedId": "axios"
       }
     ]
