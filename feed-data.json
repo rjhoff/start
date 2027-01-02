@@ -1,8 +1,98 @@
 {
   "hn": {
     "id": "hn",
-    "error": "The operation was aborted due to timeout",
-    "items": []
+    "items": [
+      {
+        "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
+        "link": "https://font.subf.dev/?v=8",
+        "pubDate": "2027-01-02T08:15:53.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Blood language: More sweat and tears than proper benchmarking",
+        "link": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+        "pubDate": "2027-01-02T05:49:21.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]",
+        "link": "https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf",
+        "pubDate": "2027-01-02T04:43:15.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "StarCraft Ghost Full Game Restored (Mostly)",
+        "link": "https://ghost.hack.build",
+        "pubDate": "2027-01-02T04:13:42.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Stewart Brand has died",
+        "link": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+        "pubDate": "2027-01-02T02:42:33.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+        "link": "https://www.petervijeh.com/projects/iran-strike",
+        "pubDate": "2027-01-02T01:59:26.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "2026 in LLMs: The year of tools in a loop",
+        "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+        "pubDate": "2027-01-02T01:14:47.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "OpenAudible has been discontinued",
+        "link": "https://openaudible.org/",
+        "pubDate": "2027-01-02T00:52:42.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Outperforming Rust's HashMap with 300 Lines of C",
+        "link": "https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/",
+        "pubDate": "2027-01-01T23:40:58.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Is there anything left in the dream of cold fusion?",
+        "link": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
+        "pubDate": "2027-01-01T22:25:11.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Weirdstuff Warehouse Reopens",
+        "link": "https://weirdstuff.com/",
+        "pubDate": "2027-01-01T22:17:40.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
+        "link": "https://spacexsi.com/legal/terms-of-service",
+        "pubDate": "2027-01-01T21:44:14.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Detecting speech without AI in just 18 KiB of C",
+        "link": "https://arxiv.org/abs/2612.49265",
+        "pubDate": "2027-01-01T20:54:03.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+        "link": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+        "pubDate": "2027-01-01T20:14:16.000Z",
+        "feedId": "hn"
+      },
+      {
+        "title": "Tell HN: Travis CI shutting down by July 2027",
+        "link": "https://news.ycombinator.com/item?id=51150413",
+        "pubDate": "2027-01-01T18:48:35.000Z",
+        "feedId": "hn"
+      }
+    ]
   },
   "lobsters": {
     "id": "lobsters",
@@ -14,45 +104,27 @@
         "feedId": "lobsters"
       },
       {
-        "title": "The Mac I Want is Linux",
-        "link": "https://ignorethecode.net/blog/2026/12/30/the_mac_i_want_is_linux/",
-        "pubDate": "2026-12-31T22:35:04.000Z",
-        "feedId": "lobsters"
-      },
-      {
         "title": "Doing more with less in the age of AI",
         "link": "https://www.paulox.net/2027/01/01/doing-more-with-less-in-the-age-of-ai/",
         "pubDate": "2027-01-01T18:20:05.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "Qubes virtio-gpu Technical Preview",
-        "link": "https://forum.qubes-os.org/t/qubes-virtio-gpu-technical-preview/44790",
-        "pubDate": "2027-01-01T15:49:15.000Z",
+        "title": "meta: Add a neutral \"I disagree\" flag",
+        "link": "https://lobste.rs/s/plbpv3/meta_add_neutral_i_disagree_flag",
+        "pubDate": "2027-01-02T03:37:00.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "What are you doing this weekend?",
-        "link": "https://lobste.rs/s/zremyf/what_are_you_doing_this_weekend",
-        "pubDate": "2027-01-01T11:16:13.000Z",
+        "title": "The Mac I Want is Linux",
+        "link": "https://ignorethecode.net/blog/2026/12/30/the_mac_i_want_is_linux/",
+        "pubDate": "2026-12-31T22:35:04.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "Functor, Applicative, Monad",
-        "link": "https://vitez.me/functor-applicative-monad",
-        "pubDate": "2027-01-01T14:13:39.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "I send HTML email, and you probably should, too",
-        "link": "https://roblillack.net/write-html-email",
-        "pubDate": "2026-12-31T13:38:29.000Z",
-        "feedId": "lobsters"
-      },
-      {
-        "title": "Lisp interpreter in SQL",
-        "link": "https://explainextended.com/2025/12/31/happy-new-year-17/",
-        "pubDate": "2027-01-01T18:54:41.000Z",
+        "title": "a busy three months",
+        "link": "https://bal-e.org/speed/krabby/2027/a-busy-three-months/",
+        "pubDate": "2027-01-02T06:25:11.000Z",
         "feedId": "lobsters"
       },
       {
@@ -62,15 +134,27 @@
         "feedId": "lobsters"
       },
       {
-        "title": "Sysadmins: Just use RSA-4096 and stop caring",
-        "link": "https://just-use-rsa-4096-and-stop-caring.com/",
-        "pubDate": "2026-12-31T16:04:45.000Z",
+        "title": "Qubes virtio-gpu Technical Preview",
+        "link": "https://forum.qubes-os.org/t/qubes-virtio-gpu-technical-preview/44790",
+        "pubDate": "2027-01-01T15:49:15.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "NetBSD with hardware 3d acceleration is working on the Wii U",
-        "link": "https://mstdn.ca/@jmcneill/117878391142282560",
-        "pubDate": "2026-12-31T16:48:41.000Z",
+        "title": "Functor, Applicative, Monad",
+        "link": "https://vitez.me/functor-applicative-monad",
+        "pubDate": "2027-01-01T14:13:39.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "What are you doing this weekend?",
+        "link": "https://lobste.rs/s/zremyf/what_are_you_doing_this_weekend",
+        "pubDate": "2027-01-01T11:16:13.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Lisp interpreter in SQL",
+        "link": "https://explainextended.com/2025/12/31/happy-new-year-17/",
+        "pubDate": "2027-01-01T18:54:41.000Z",
         "feedId": "lobsters"
       },
       {
@@ -80,21 +164,27 @@
         "feedId": "lobsters"
       },
       {
-        "title": "Cookies refreshed: RFC 10025",
-        "link": "https://daniel.haxx.se/blog/2027/01/01/cookies-refreshed-rfc-10025/",
-        "pubDate": "2027-01-01T00:34:36.000Z",
+        "title": "Thunderbolt: a runtime for the Bolt scripting language",
+        "link": "https://sr.ht/~sircmpwn/thunderbolt/",
+        "pubDate": "2027-01-02T07:54:58.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "ChatGPT Desktop uploads local code with training and analytics off",
-        "link": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-        "pubDate": "2026-12-31T16:52:31.000Z",
+        "title": "I send HTML email, and you probably should, too",
+        "link": "https://roblillack.net/write-html-email",
+        "pubDate": "2026-12-31T13:38:29.000Z",
         "feedId": "lobsters"
       },
       {
-        "title": "How software development lost its way, and how we can continue to make serious software",
-        "link": "https://berthub.eu/articles/posts/how-software-development-lost-its-way-but-we-should-continue-with-serious-software/",
-        "pubDate": "2027-01-01T08:33:43.000Z",
+        "title": "Savia 84LP homebrew Z80 trainer",
+        "link": "https://alex-j-lowry.github.io/savia84l.html",
+        "pubDate": "2027-01-02T09:26:46.000Z",
+        "feedId": "lobsters"
+      },
+      {
+        "title": "Sysadmins: Just use RSA-4096 and stop caring",
+        "link": "https://just-use-rsa-4096-and-stop-caring.com/",
+        "pubDate": "2026-12-31T16:04:45.000Z",
         "feedId": "lobsters"
       }
     ]
@@ -198,27 +288,45 @@
     "id": "axios",
     "items": [
       {
-        "title": "Trump threatens Iran obliteration as war reignites",
-        "link": "https://www.axios.com/2027/01/01/trump-iran-war-new-strikes",
-        "pubDate": "2027-01-02T02:25:48.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Israel tries to assassinate Iran Supreme Leader Mojtaba Khamenei, sources say",
-        "link": "https://www.axios.com/2027/01/01/khameni-assassination-attempt-israel",
-        "pubDate": "2027-01-02T02:23:29.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "U.S. drops \"Mother of All Bombs\" on Iran, official says",
-        "link": "https://www.axios.com/2027/01/02/us-iran-strikes-moab-c130",
-        "pubDate": "2027-01-02T01:38:19.000Z",
+        "title": "The road back to war: Inside Trump's decision to strike Iran again",
+        "link": "https://www.axios.com/2027/01/02/trump-eisenkot-decision-strike-iran-war",
+        "pubDate": "2027-01-02T06:44:36.000Z",
         "feedId": "axios"
       },
       {
         "title": "U.S. and Israel launch major strikes against Iran",
         "link": "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat",
-        "pubDate": "2027-01-02T01:31:16.000Z",
+        "pubDate": "2027-01-02T06:27:51.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "Iran, AI and Insulin: House Democrats plot their first 25 votes back in power",
+        "link": "https://www.axios.com/2027/01/02/house-democrats-2027-congress-legislative-agenda",
+        "pubDate": "2027-01-02T03:48:37.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "Israel tells U.S. Khamenei was in building it \"flattened\"",
+        "link": "https://www.axios.com/2027/01/01/khameni-assassination-attempt-israel",
+        "pubDate": "2027-01-02T02:51:19.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "What to know about the \"Mother of All Bombs\" the U.S. dropped on Iran",
+        "link": "https://www.axios.com/2027/01/02/us-iran-island-moab-c130",
+        "pubDate": "2027-01-02T02:44:31.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "Gulf leaders urged Trump not to strike Iran. Now their region faces retaliation.",
+        "link": "https://www.axios.com/2027/01/02/trump-iran-strikes-gulf-allies-retaliation",
+        "pubDate": "2027-01-02T02:32:33.000Z",
+        "feedId": "axios"
+      },
+      {
+        "title": "Trump threatens Iran obliteration as war reignites",
+        "link": "https://www.axios.com/2027/01/01/trump-iran-war-new-strikes",
+        "pubDate": "2027-01-02T02:25:48.000Z",
         "feedId": "axios"
       },
       {
@@ -267,24 +375,6 @@
         "title": "Trump names Lee Zeldin as new UN ambassador",
         "link": "https://www.axios.com/2026/12/31/trump-zeldin-un-ambassador",
         "pubDate": "2026-12-31T22:25:50.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Virginia is the 5th state this month to declare a cyber emergency",
-        "link": "https://www.axios.com/2026/12/31/ai-hacking-cyber-emergency-states-virginia",
-        "pubDate": "2026-12-31T20:41:50.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Trump signs law extending search for answers in hundreds of civil rights cold cases",
-        "link": "https://www.axios.com/2026/12/31/civil-rights-cold-cases-shutdown-trump",
-        "pubDate": "2026-12-31T18:31:44.000Z",
-        "feedId": "axios"
-      },
-      {
-        "title": "Trump's money ban on Somalia, a U.S. partner, goes further than limits on North Korea",
-        "link": "https://www.axios.com/2026/12/31/trump-somalia-money-bans-executive-order",
-        "pubDate": "2026-12-31T18:09:36.000Z",
         "feedId": "axios"
       }
     ]
